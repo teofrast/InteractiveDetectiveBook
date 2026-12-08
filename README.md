@@ -1,22 +1,54 @@
-# Издательский проект: «Осторожно: за углом — я!»
+# Библиотека ветвящихся историй (Арт-проект)
 
-> **Статус:** Все 8 этапов издательского пайплайна завершены! Книга-игра готова в формате Markdown и интерактивного HTML.
+> **Статус:** Изданы все **6 книг** в шести классических жанрах (более 220 интерактивных узлов и 36 финалов). Проект оформлен как готовый статический сайт в папке [build/](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build).
 
 ## Концепция
-- **Название:** «Осторожно: за углом — я!»
-- **Сеттинг:** Порто-Ветро (условный средиземноморско-балканский городок не в сезон).
-- **Главный герой:** Инспектор Бруно Ковачич (патологически не умеет говорить «нет»).
-- **Невеста:** Клара (диспетчер фуникулёра / капитан катера).
-- **Тон:** Комедия абсурда и сатира (Дуглас Адамс / Ильф и Петров).
-- **Твист:** Внезапный панчлайн в каждой концовке — всё расследование и попытки сдаться оказываются оправданием опоздания.
-- **Формат:** Markdown с гиперссылками + интерактивная HTML-версия ([build/index.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/index.html)).
+Интерактивная библиотека в виде книжной полки-диорамы: по одной книге на каждый классический жанр, в едином оформлении «одного художника издательства», с частичной деконструкцией жанровых канонов, собственными игровыми механиками в каждом томе и сквозными пасхалками (Порто-Ветро, «адриатическое масло», медный обол, красный грифель и др.).
 
-## Пайплайн издательства (все итерации сохранены)
-1. **Название, обложка и аннотация:** [v1_proposals.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/01_title_and_blurb/v1_proposals.md) → [v2_approved.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/01_title_and_blurb/v2_approved.md) → [v3_cover_blurb.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/01_title_and_blurb/v3_cover_blurb.md) ([cover.jpg](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/cover.jpg))
-2. **Мир книги и её герои:** [v1_draft.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/02_world_and_characters/v1_draft.md) → [v2_approved.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/02_world_and_characters/v2_approved.md)
-3. **Постоянно расширяющаяся схема сюжета:** [v1_skeleton.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/03_plot_schema/v1_skeleton.md) → [v2_expanded.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/03_plot_schema/v2_expanded.md)
-4. **Наполнение глав (37 узлов):** `04_chapters/v1_draft/` → [04_chapters/v2_revised/N01.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/04_chapters/v2_revised/N01.md)
-5. **Вычитка:** [v1_report.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/05_proofreading/v1_report.md)
-6. **Критика (редактор + фокус-группа):** [v1_review.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/06_critique/v1_review.md) → [v2_focus_group.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/06_critique/v2_focus_group.md)
-7. **Правка:** [v1_changelog.md](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/07_revisions/v1_changelog.md)
-8. **Сборка интерактивной HTML-книги:** [build_book.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/build_book.py) → [index.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/index.html)
+Главный вход сайта — **[build/index.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/index.html)**.
+
+---
+
+## Каталог книг
+
+| № | Жанр | Название | Фишка в ридере | Сборка | Страница |
+|---|------|----------|----------------|--------|----------|
+| 1 | Детектив · Абсурд | **«Осторожно: за углом — я!»** | Отвлечения и улики | [build_book.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/build_book.py) | [detective.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/detective.html) |
+| 2 | Эллинистический миф | **«Тень на солнечных часах»** | Сдвиги Рока и знаки | [build_myth.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/books/02_hellenistic_myth/build_myth.py) | [myth.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/myth.html) |
+| 3 | Вестерн | **«Человек с пустой кобурой»** | Накал города и предметы | [build_western.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/books/03_western/build_western.py) | [western.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/western.html) |
+| 4 | Любовная мелодрама | **«Справочник по разбитым сердцам (издание исправленное)»** | Откровенность и заметки | [build_romance.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/books/04_romance/build_romance.py) | [romance.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/romance.html) |
+| 5 | Научная фантастика | **«Сдвиг по фазе на сорок две минуты»** | Парадокс и артефакты | [build_scifi.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/books/05_scifi/build_scifi.py) | [scifi.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/scifi.html) |
+| 6 | Фэнтези | **«Запасной Избранный»** | Здравый смысл и снаряжение | [build_fantasy.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/books/06_fantasy/build_fantasy.py) | [fantasy.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/fantasy.html) |
+
+---
+
+## Издательский пайплайн
+Каждая книга прошла полный цикл:
+1. **Название и аннотация** (`01_title_and_blurb/`)
+2. **Мир, механика и схема сюжета** (`02_schema/` или `02_world_and_characters/` + `03_plot_schema/` для первой книги)
+3. **Наполнение глав в Markdown** (`v1_draft/`)
+4. **Редактура и критика** (`v1_review.md`)
+5. **Исправление и финальная редакция** (`v2_revised/`, `v1_changelog.md`)
+6. **Генерация обложки и сборка в HTML** (`cover*.jpg`, `build/*.html`)
+
+---
+
+## Структура сайта (`build/`)
+- [index.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/index.html) — главная полка-диорама с трекингом открытых финалов (`0 / 36`) в `localStorage`
+- `detective.html`, `myth.html`, `western.html`, `romance.html`, `scifi.html`, `fantasy.html` — автономные HTML-книги
+- `cover*.jpg` — 6 сгенерированных обложек
+- [favicon.svg](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/favicon.svg), [site.webmanifest](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/site.webmanifest), [404.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/404.html), [robots.txt](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/robots.txt), [sitemap.xml](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/sitemap.xml)
+
+## Локальный запуск и пересборка
+```powershell
+# Локальный предпросмотр сайта
+python -m http.server 8000 --directory build
+
+# Пересборка всех шести книг
+python build/build_book.py
+python books/02_hellenistic_myth/build_myth.py
+python books/03_western/build_western.py
+python books/04_romance/build_romance.py
+python books/05_scifi/build_scifi.py
+python books/06_fantasy/build_fantasy.py
+```
