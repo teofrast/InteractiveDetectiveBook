@@ -39,16 +39,14 @@
 - `cover*.jpg` — 6 сгенерированных обложек
 - [favicon.svg](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/favicon.svg), [site.webmanifest](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/site.webmanifest), [404.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/404.html), [robots.txt](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/robots.txt), [sitemap.xml](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/sitemap.xml)
 
-## Локальный запуск и пересборка
+## Локальный запуск и пересборка (EN / RU / UK)
+Сайт мультиязычный: по умолчанию открывается английская версия (`build/index.html`) с автоопределением языка браузера для `ru` ([build/ru/](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/index.html)) и `uk` ([build/uk/](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/uk/index.html)).
+
 ```powershell
 # Локальный предпросмотр сайта
 python -m http.server 8000 --directory build
 
-# Пересборка всех шести книг
-python build/build_book.py
-python books/02_hellenistic_myth/build_myth.py
-python books/03_western/build_western.py
-python books/04_romance/build_romance.py
-python books/05_scifi/build_scifi.py
-python books/06_fantasy/build_fantasy.py
+# Пересборка полок и всех 18 страниц книг (EN / RU / UK)
+python i18n/build_shelf.py
+python i18n/build_books.py
 ```

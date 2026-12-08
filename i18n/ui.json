@@ -1,0 +1,272 @@
+{
+  "langs": ["en", "ru", "uk"],
+  "default_lang": "en",
+  "ui": {
+    "en": {
+      "html_lang": "en",
+      "site_title": "Library of Branching Stories — Art Project",
+      "eyebrow": "Art Project · Interactive Fiction Collection",
+      "h1": "Library of Branching Stories",
+      "subtitle": "Six classic genres — one interactive book for each. Hover a spine to inspect a volume, or pull it from the shelf.",
+      "books_count": "Volumes on shelf: 6 (6 published)",
+      "endings_total": "Endings unlocked: {n} / 36",
+      "open_book": "Open book",
+      "inspect_desk": "Inspect on desk",
+      "return_shelf": "Return to shelf",
+      "go_to_book": "Start reading",
+      "footer_note": "Art project · Unlocked endings are saved locally in your browser.",
+      "reset_btn": "Reset all progress",
+      "reset_confirm": "Reset unlocked endings across all six books?",
+      "og_title": "Library of Branching Stories",
+      "og_desc": "Six classic genres — one interactive book per genre. 222 nodes and 36 endings.",
+      "not_found_code": "Error 404 · Empty Spine",
+      "not_found_title": "No such volume on the shelf",
+      "not_found_desc": "Perhaps this book hasn't been written yet, or someone moved it to another shelf.",
+      "not_found_back": "← Return to the library",
+      "back_to_library": "← Library",
+      "step_back": "← Step back",
+      "cover_blurb": "Cover & Blurb",
+      "restart": "Restart",
+      "blurb_label": "Blurb",
+      "ending_badge": "Ending unlocked ({found} of 6) • Steps: {steps}",
+      "endings_pill": "Endings: {found} / 6",
+      "translation_soon": "Translation in progress"
+    },
+    "ru": {
+      "html_lang": "ru",
+      "site_title": "Библиотека интерактивных книг — Арт-проект",
+      "eyebrow": "Арт-проект · Коллекция интерактивной прозы",
+      "h1": "Библиотека ветвящихся историй",
+      "subtitle": "Шесть классических жанров — по одной интерактивной книге на каждый. Наведите на корешок, чтобы рассмотреть том, или снимите с полки.",
+      "books_count": "Томов на полке: 6 (издано 6)",
+      "endings_total": "Открыто финалов: {n} / 36",
+      "open_book": "Открыть книгу",
+      "inspect_desk": "Рассмотреть на столе",
+      "return_shelf": "Вернуть на полку",
+      "go_to_book": "Перейти в книгу",
+      "footer_note": "Арт-проект · Прогресс открытых финалов сохраняется локально в вашем браузере.",
+      "reset_btn": "Сбросить весь прогресс",
+      "reset_confirm": "Сбросить открытые финалы во всех шести книгах?",
+      "og_title": "Библиотека ветвящихся историй",
+      "og_desc": "Шесть классических жанров — по одной интерактивной книге на каждый. 222 узла и 36 финалов.",
+      "not_found_code": "Ошибка 404 · Пустой корешок",
+      "not_found_title": "Такого тома на полке нет",
+      "not_found_desc": "Возможно, эту книгу ещё не дописали, или кто-то переставил её на другую полку.",
+      "not_found_back": "← Вернуться в библиотеку",
+      "back_to_library": "← Библиотека",
+      "step_back": "← Шаг назад",
+      "cover_blurb": "Обложка и аннотация",
+      "restart": "Начать заново",
+      "blurb_label": "Аннотация",
+      "ending_badge": "Открыт финал ({found} из 6) • Шагов: {steps}",
+      "endings_pill": "Финалы: {found} / 6",
+      "translation_soon": "Перевод готовится"
+    },
+    "uk": {
+      "html_lang": "uk",
+      "site_title": "Бібліотека інтерактивних книг — Артпроєкт",
+      "eyebrow": "Артпроєкт · Колекція інтерактивної прози",
+      "h1": "Бібліотека розгалужених історій",
+      "subtitle": "Шість класичних жанрів — по одній інтерактивній книзі на кожен. Наведіть на корінець, щоб роздивитися том, або зніміть із полиці.",
+      "books_count": "Томів на полиці: 6 (видано 6)",
+      "endings_total": "Відкрито фіналів: {n} / 36",
+      "open_book": "Відкрити книгу",
+      "inspect_desk": "Роздивитися на столі",
+      "return_shelf": "Повернути на полицю",
+      "go_to_book": "Перейти до книги",
+      "footer_note": "Артпроєкт · Прогрес відкритих фіналів зберігається локально у вашому браузері.",
+      "reset_btn": "Скинути весь прогрес",
+      "reset_confirm": "Скинути відкриті фінали в усіх шести книгах?",
+      "og_title": "Бібліотека розгалужених історій",
+      "og_desc": "Шість класичних жанрів — по одній інтерактивній книзі на кожен. 222 вузли та 36 фіналів.",
+      "not_found_code": "Помилка 404 · Порожній корінець",
+      "not_found_title": "Такого тому на полиці немає",
+      "not_found_desc": "Можливо, цю книгу ще не дописали, або хтось переставив її на іншу полицю.",
+      "not_found_back": "← Повернутися до бібліотеки",
+      "back_to_library": "← Бібліотека",
+      "step_back": "← Крок назад",
+      "cover_blurb": "Обкладинка та анотація",
+      "restart": "Почати знову",
+      "blurb_label": "Анотація",
+      "ending_badge": "Відкрито фінал ({found} із 6) • Кроків: {steps}",
+      "endings_pill": "Фінали: {found} / 6",
+      "translation_soon": "Переклад готується"
+    }
+  },
+  "books": {
+    "detective": {
+      "url": "detective.html",
+      "cover": "cover.jpg",
+      "endings_key": "porto_vetro_endings",
+      "en": {
+        "genre": "Detective · Absurd",
+        "shortGenre": "Detective",
+        "title": "Caution: I'm Around the Corner!",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "Inspector Bruno Kovacic in off-season Porto-Vetro pathologically cannot say \"no\". On his way to meet his fiancée, he tries to investigate a theft, turn himself in, and avoid stepping on a goat — yet every ending turns everything upside down.",
+        "desk_note": "Full edition with clue inventory, step history, and 6 endings."
+      },
+      "ru": {
+        "genre": "Детектив · Абсурд",
+        "shortGenre": "Детектив",
+        "title": "Осторожно: за углом — я!",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "Инспектор Бруно Ковачич в условном Порто-Ветро патологически не умеет говорить «нет». По пути на встречу с невестой он пытается расследовать кражу, сдаться полиции и не наступить на козу — но каждая концовка переворачивает всё с ног на голову.",
+        "desk_note": "Полное издание с инвентарём улик, историей шагов и 6 концовками."
+      },
+      "uk": {
+        "genre": "Детектив · Абсурд",
+        "shortGenre": "Детектив",
+        "title": "Обережно: за рогом — я!",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "Інспектор Бруно Ковачич в умовному Порто-Ветро патологічно не вміє казати «ні». Дорогою на зустріч із нареченою він намагається розслідувати крадіжку, здатися поліції та не наступити на козу — але кожна кінцівка перевертає все догори дриґом.",
+        "desk_note": "Повне видання з інвентарем доказів, історією кроків і 6 кінцівками."
+      }
+    },
+    "myth": {
+      "url": "myth.html",
+      "cover": "cover_myth.jpg",
+      "endings_key": "kalidon_endings",
+      "en": {
+        "genre": "Hellenistic Myth",
+        "shortGenre": "Myth",
+        "title": "Shadow on the Sundial",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "Lame navigator Callist can see another's death three steps ahead, yet has never prevented a single one. When a prophecy points to his own polis, he tries to outwit Fate itself — only to find every detour weaving into the ancient pattern.",
+        "desk_note": "Full edition with Fate Shifts, omen signs, and 6 endings."
+      },
+      "ru": {
+        "genre": "Эллинистический миф",
+        "shortGenre": "Миф",
+        "title": "Тень на солнечных часах",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "Хромой навигатор Каллист умеет видеть на три шага вперёд чужую гибель, но ни разу не смог её отвести. Когда пророчество указывает на его родной полис, он решает обмануть сам Рок — но каждый обходной манёвр складывается в древний узор.",
+        "desk_note": "Полное издание со Сдвигами Рока, знаками судьбы и 6 финалами."
+      },
+      "uk": {
+        "genre": "Елліністичний міф",
+        "shortGenre": "Міф",
+        "title": "Тінь на сонячному годиннику",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "Кульгавий навігатор Калліст уміє бачити на три кроки вперед чужу загибель, але жодного разу не зміг її відвести. Коли пророцтво вказує на його рідний поліс, він вирішує обдурити сам Фатум — та кожен обхідний маневр складається у давній візерунок.",
+        "desk_note": "Повне видання зі Зсувами Фатуму, знаками долі та 6 фіналами."
+      }
+    },
+    "western": {
+      "url": "western.html",
+      "cover": "cover_western.jpg",
+      "endings_key": "red_creek_endings",
+      "en": {
+        "genre": "Western",
+        "shortGenre": "Western",
+        "title": "The Man with the Empty Holster",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "Former bounty hunter Elias Kane rides into dusty Red Creek to collect an old $120 debt. His holster holds only a brass whistle and an IOU — yet the entire town mistakes his silence for a mortal threat.",
+        "desk_note": "Full edition with Town Heat, pocket items, and 6 endings."
+      },
+      "ru": {
+        "genre": "Вестерн",
+        "shortGenre": "Вестерн",
+        "title": "Человек с пустой кобурой",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "Бывший охотник за головами Элиас Кейн въезжает в пыльный Ред-Крик за старым долгом в $120. В кобуре вместо кольта — медный свисток и расписка, вот только весь город упорно принимает его молчание за смертельную угрозу.",
+        "desk_note": "Полное издание со шкалой Накала города, предметами и 6 финалами."
+      },
+      "uk": {
+        "genre": "Вестерн",
+        "shortGenre": "Вестерн",
+        "title": "Чоловік із порожньою кобурою",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "Колишній мисливець за головами Еліас Кейн в'їжджає в запорошений Ред-Крік по старий борг у $120. У кобурі замість кольта — мідний свисток і розписка, ось тільки все місто вперто сприймає його мовчання як смертельну загрозу.",
+        "desk_note": "Повне видання зі шкалою Напруги міста, предметами та 6 фіналами."
+      }
+    },
+    "romance": {
+      "url": "romance.html",
+      "cover": "cover_romance.jpg",
+      "endings_key": "lake_pier_endings",
+      "en": {
+        "genre": "Romantic Melodrama",
+        "shortGenre": "Romance",
+        "title": "Handbook for Broken Hearts",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "An advice columnist who teaches how to \"break up with dignity\" retreats to an autumn lakeside guesthouse to finish his book — and meets a romance translator on the next balcony who despises every single one of his rules.",
+        "desk_note": "Full edition with Sincerity meter, notes, and 6 endings."
+      },
+      "ru": {
+        "genre": "Любовная мелодрама",
+        "shortGenre": "Мелодрама",
+        "title": "Справочник по разбитым сердцам",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "Автор колонок о том, как «достойно пережить расставание», едет в осенний пансион на озере дописывать книгу — и на соседнем балконе встречает переводчицу любовных романов, которая на дух не переносит его правила.",
+        "desk_note": "Полное издание со шкалой Откровенности, заметками и 6 финалами."
+      },
+      "uk": {
+        "genre": "Любовна мелодрама",
+        "shortGenre": "Мелодрама",
+        "title": "Довідник розбитих сердець",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "Автор колонок про те, як «гідно пережити розставання», їде до осіннього пансіонату на озері дописувати книгу — і на сусідньому балконі зустрічає перекладачку любовних романів, яка терпіти не може його правил.",
+        "desk_note": "Повне видання зі шкалою Щирості, нотатками та 6 фіналами."
+      }
+    },
+    "scifi": {
+      "url": "scifi.html",
+      "cover": "cover_scifi.jpg",
+      "endings_key": "enceladus_endings",
+      "en": {
+        "genre": "Science Fiction",
+        "shortGenre": "Sci-Fi",
+        "title": "42 Minutes Out of Phase",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "Duty comms officer Artem in orbit around Enceladus receives a distress packet stamped \"+42 minutes\" and signed with his own key. Together with a grumpy mechanic and an overly polite corporate AI, he must untangle the loop before impact.",
+        "desk_note": "Full edition with Paradox meter, station artifacts, and 6 endings."
+      },
+      "ru": {
+        "genre": "Научная фантастика",
+        "shortGenre": "Фантастика",
+        "title": "Сдвиг по фазе на сорок две минуты",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "Дежурный связист Артём на орбите Энцелада видит входящий сигнал бедствия с меткой «+42 минуты» и собственной подписью. Вместе с угрюмым бортмехаником и предельно вежливым ИИ ему нужно распутать петлю до удара.",
+        "desk_note": "Полное издание со шкалой Парадокса, артефактами и 6 финалами."
+      },
+      "uk": {
+        "genre": "Наукова фантастика",
+        "shortGenre": "Фантастика",
+        "title": "Зсув по фазі на сорок дві хвилини",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "Черговий зв'язківець Артем на орбіті Енцелада бачить вхідний сигнал лиха з міткою «+42 хвилини» та власним підписом. Разом із похмурим бортмеханіком і надто ввічливим ШІ йому треба розплутати петлю до зіткнення.",
+        "desk_note": "Повне видання зі шкалою Парадоксу, артефактами та 6 фіналами."
+      }
+    },
+    "fantasy": {
+      "url": "fantasy.html",
+      "cover": "cover_fantasy.jpg",
+      "endings_key": "spare_chosen_endings",
+      "en": {
+        "genre": "Fantasy",
+        "shortGenre": "Fantasy",
+        "title": "The Spare Chosen One",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "The real Chosen One left to get married, leaving a note: \"Busy with sowing\". An old wizard drafts quiet bookbinder Thomas as a stand-in — no singing sword, just a notebook and a hunch nobody ever tried listening to the Dark Lord.",
+        "desk_note": "Full edition with Common Sense meter, gear, and 6 endings."
+      },
+      "ru": {
+        "genre": "Фэнтези",
+        "shortGenre": "Фэнтези",
+        "title": "Запасной Избранный",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "Настоящий Избранный уехал жениться, оставив записку «у меня посевная». Старый маг берёт на подмену тихого столичного переплётчика Томаса — без поющего меча, но с записной книжкой и подозрением, что тёмного властелина просто никто не слушал.",
+        "desk_note": "Полное издание со шкалой Здравого смысла, снаряжением и 6 финалами."
+      },
+      "uk": {
+        "genre": "Фентезі",
+        "shortGenre": "Фентезі",
+        "title": "Запасний Обраний",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "Справжній Обраний поїхав одружуватися, залишивши записку «у мене посівна». Старий маг бере на заміну тихого столичного палітурника Томаса — без співучого меча, зате із записником і підозрою, що темного володаря просто ніхто не слухав.",
+        "desk_note": "Повне видання зі шкалою Здорового глузду, спорядженням і 6 фіналами."
+      }
+    }
+  }
+}

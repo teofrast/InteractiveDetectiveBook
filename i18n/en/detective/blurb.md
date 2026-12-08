@@ -1,0 +1,9 @@
+> If you're holding this book in your hands, someone actually carried it all the way to the shelf—though personally, if I were the print shop, I would have burned the entire run back at the layout stage.
+>
+> Technically, this is an interactive gamebook about Inspector Bruno Kovacic of the sleepy autumn town of Porto-Vetro—a man with zero immunity to other people's favors, who leaves his house at 11:15 sharp to make it to one very important event, yet along the way manages to get involved in a goat's escape, the collapse of a souvenir sign, and the theft of banquet sardines. Every clue inevitably leads straight back to him, and when he walks into the police station with a sigh of relief to turn himself in, his colleagues applaud him as an unrecognized genius.
+>
+> But let's be honest: who even needs these seaside woes when it's November outside, coffee in the breakroom just went up forty cents, and my cat chewed up my last decent pencil yesterday?
+>
+> **And here's the main confession:** you don't actually have to read this book at all. Seriously. Close the file, go make some tea, watch the pigeons out the window—you'll get more out of it. Because the fictional ghostwriter who sat here crafting all thirty-seven scenes, commas, goats, and pickled sardines **still hasn't been paid a single cent by the deadbeat author**. Not a royalty, not an advance, not even a dolphin fridge magnet! He promised "right after layout," then said "once it goes to print," and yesterday he stopped answering his phone altogether and sent a postcard of an olive grove.
+>
+> So if you do decide to click the hyperlinks anyway, do it without an ounce of respect for the author. And if you run into Bruno on the Square of the Three Fountains, tell him to at least ask Commissioner Dragan for an advance on my behalf.

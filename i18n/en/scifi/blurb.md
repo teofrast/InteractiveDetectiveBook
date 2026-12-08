@@ -1,0 +1,2 @@
+> At a remote relay station orbiting Enceladus, duty communications officer Artem spots a strange anomaly in the logs: an incoming distress signal arrives forty-two minutes before it is ever sent—and it is signed with his own personal key.
+> Together with a grumpy flight engineer and an overly polite autopilot, Artem tries to figure out where physics broke down in the system—or whether someone is simply trying to warn him about a crash that hasn't started yet. Every attempt to "fix" the log only closes the loop more tightly.
