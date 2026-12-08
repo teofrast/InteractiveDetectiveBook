@@ -5,7 +5,7 @@ import html
 
 SRC_DIR = os.path.join(os.path.dirname(__file__), "..", "04_chapters", "v2_revised")
 BLURB_FILE = os.path.join(os.path.dirname(__file__), "..", "01_title_and_blurb", "v3_cover_blurb.md")
-OUT_FILE = os.path.join(os.path.dirname(__file__), "index.html")
+OUT_FILE = os.path.join(os.path.dirname(__file__), "detective.html")
 
 
 def md_inline_to_html(text: str) -> str:
@@ -125,6 +125,13 @@ def main():
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Осторожно: за углом — я! | Интерактивная книга-игра</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<meta name="description" content="Интерактивный абсурдистский детектив про инспектора Бруно Ковачича в Порто-Ветро.">
+<meta property="og:type" content="book">
+<meta property="og:title" content="Осторожно: за углом — я!">
+<meta property="og:description" content="Интерактивный детектив-комедия абсурда. 37 узлов, улики и 6 неожиданных финалов.">
+<meta property="og:image" content="cover.jpg">
 <style>
   :root {{
     --bg: #f6f1e7;
@@ -327,6 +334,7 @@ def main():
   <main class="card" id="scene"></main>
 
   <div class="toolbar">
+    <a class="link-btn" href="index.html">← Библиотека</a>
     <button class="link-btn" id="back-btn" onclick="goBack()">← Шаг назад</button>
     <button class="link-btn" onclick="goCover()">Обложка и аннотация</button>
     <button class="link-btn" onclick="restart()">Начать расследование заново</button>

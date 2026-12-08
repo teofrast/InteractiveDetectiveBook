@@ -1,0 +1,16 @@
+{
+  "name": "Библиотека ветвящихся историй",
+  "short_name": "Библиотека",
+  "description": "Арт-проект: шесть интерактивных книг в шести классических жанрах.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#181411",
+  "theme_color": "#181411",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
