@@ -5,75 +5,44 @@ ROOT = os.path.dirname(os.path.dirname(__file__))
 I18N_FILE = os.path.join(ROOT, "i18n", "ui.json")
 BUILD_DIR = os.path.join(ROOT, "build")
 
-BOOK_STYLES = {
-    "detective": {
-        "width": "68px", "height": "305px",
-        "spineBg": "linear-gradient(135deg, #9d3e20 0%, #6e2712 100%)",
-        "spineInk": "#fdf3e4", "ribbon": "#e0b354", "badge": "#8be098",
-        "glow": "rgba(184, 74, 39, 0.30)", "accent": "#e08956",
-        "artifactSvg": """<svg viewBox="0 0 44 52" width="44" height="52" fill="none">
-      <circle cx="19" cy="20" r="11" stroke="#d6b26e" stroke-width="2.5" fill="rgba(214,178,110,0.14)"/>
-      <line x1="27" y1="28" x2="38" y2="41" stroke="#b87b48" stroke-width="4" stroke-linecap="round"/>
-      <rect x="6" y="38" width="18" height="10" rx="1.5" fill="#efe2c8" transform="rotate(-8 6 38)"/>
-      <line x1="9" y1="42" x2="20" y2="41" stroke="#9d3e20" stroke-width="1.2"/>
-    </svg>""",
+BOOK_ORDER = [
+    "detective", "scifi", "myth", "romance", "western", "fantasy",
+    "gothic", "spy", "cyberpunk", "adventure", "historical",
+    "postapoc", "psychthriller", "magicrealism",
+]
+
+BROADSHEET_LOCALES = {
+    "en": {
+        "topbar_brand": "Porto-Vetro Press · Complete 14-Volume Edition",
+        "featured_badge": "Featured Finale · Vol. {num} · {genre}",
+        "open_vol": "Open Volume {num} →",
+        "catalog_title": "Complete Catalog (Vol. 01 — 14)",
+        "catalog_hint": "Click any cover to read",
+        "vol_prefix": "VOL.",
+        "endings_short": "Endings: {n} / 6",
+        "read_short": "Read →",
     },
-    "scifi": {
-        "width": "58px", "height": "286px",
-        "spineBg": "linear-gradient(135deg, #1b3a4b 0%, #0d1f29 100%)",
-        "spineInk": "#cdeff7", "ribbon": "#4dd0e1", "badge": "#8be098",
-        "glow": "rgba(77, 208, 225, 0.28)", "accent": "#4dd0e1",
-        "artifactSvg": """<svg viewBox="0 0 44 52" width="44" height="52" fill="none">
-      <polygon points="22,8 37,17 37,35 22,44 7,35 7,17" stroke="#4dd0e1" stroke-width="2" fill="rgba(77,208,225,0.12)"/>
-      <polygon points="22,15 31,20 31,32 22,37 13,32 13,20" stroke="#9be7f2" stroke-width="1.2"/>
-      <circle cx="22" cy="26" r="3" fill="#4dd0e1"/>
-    </svg>""",
+    "ru": {
+        "topbar_brand": "Издательство «Порто-Ветро» · Полное собрание из 14 томов",
+        "featured_badge": "Финал серии · Том {num} · {genre}",
+        "open_vol": "Открыть том {num} →",
+        "catalog_title": "Полный каталог (Тома 01 — 14)",
+        "catalog_hint": "Нажмите на любую книгу, чтобы читать",
+        "vol_prefix": "ТОМ",
+        "endings_short": "Финалы: {n} / 6",
+        "read_short": "Читать →",
     },
-    "myth": {
-        "width": "66px", "height": "316px",
-        "spineBg": "linear-gradient(135deg, #274046 0%, #142226 100%)",
-        "spineInk": "#ece4d4", "ribbon": "#c99749", "badge": "#8be098",
-        "glow": "rgba(201, 151, 73, 0.28)", "accent": "#c99749",
-        "artifactSvg": """<svg viewBox="0 0 44 52" width="44" height="52" fill="none">
-      <ellipse cx="22" cy="40" rx="14" ry="5" fill="#2c383d" stroke="#c99749" stroke-width="1.5"/>
-      <polygon points="22,12 27,39 17,39" fill="#c99749"/>
-      <circle cx="22" cy="12" r="5" fill="#151b1e" stroke="#c99749" stroke-width="1.5"/>
-    </svg>""",
-    },
-    "romance": {
-        "width": "60px", "height": "284px",
-        "spineBg": "linear-gradient(135deg, #7d3246 0%, #3e1722 100%)",
-        "spineInk": "#f7e6ea", "ribbon": "#e295a7", "badge": "#8be098",
-        "glow": "rgba(226, 149, 167, 0.28)", "accent": "#e295a7",
-        "artifactSvg": """<svg viewBox="0 0 44 52" width="44" height="52" fill="none">
-      <rect x="8" y="20" width="28" height="20" rx="2" fill="#f3e6e8" stroke="#8a4b5d" stroke-width="1.5"/>
-      <path d="M8 21L22 32L36 21" stroke="#8a4b5d" stroke-width="1.5"/>
-      <circle cx="22" cy="31" r="4" fill="#b84a5e"/>
-    </svg>""",
-    },
-    "western": {
-        "width": "62px", "height": "292px",
-        "spineBg": "linear-gradient(135deg, #7c4a26 0%, #3d2211 100%)",
-        "spineInk": "#f3e3c9", "ribbon": "#d69852", "badge": "#8be098",
-        "glow": "rgba(214, 152, 82, 0.28)", "accent": "#d69852",
-        "artifactSvg": """<svg viewBox="0 0 44 52" width="44" height="52" fill="none">
-      <polygon points="22,10 25,20 35,20 27,26 30,36 22,30 14,36 17,26 9,20 19,20" fill="#d6b26e" stroke="#7a582b" stroke-width="1.2"/>
-    </svg>""",
-    },
-    "fantasy": {
-        "width": "74px", "height": "296px",
-        "spineBg": "linear-gradient(135deg, #2d513e 0%, #172d22 100%)",
-        "spineInk": "#f4e8c1", "ribbon": "#d6b26e", "badge": "#8be098",
-        "glow": "rgba(130, 178, 120, 0.28)", "accent": "#9bd18b",
-        "artifactSvg": """<svg viewBox="0 0 44 52" width="44" height="52" fill="none">
-      <circle cx="22" cy="28" r="14" stroke="#d6b26e" stroke-width="2.5" fill="rgba(214,178,110,0.12)"/>
-      <polygon points="22,17 25,28 22,39 19,28" fill="#d6b26e"/>
-      <circle cx="22" cy="11" r="3" stroke="#d6b26e" stroke-width="1.8"/>
-    </svg>""",
+    "uk": {
+        "topbar_brand": "Видавництво «Порто-Ветро» · Повне зібрання з 14 томів",
+        "featured_badge": "Фінал серії · Том {num} · {genre}",
+        "open_vol": "Відкрити том {num} →",
+        "catalog_title": "Повний каталог (Томи 01 — 14)",
+        "catalog_hint": "Натисніть на будь-яку книжку, щоб читати",
+        "vol_prefix": "ТОМ",
+        "endings_short": "Фінали: {n} / 6",
+        "read_short": "Читати →",
     },
 }
-
-BOOK_ORDER = ["detective", "scifi", "myth", "romance", "western", "fantasy"]
 
 
 def build_lang_links(lang: str) -> str:
@@ -95,14 +64,15 @@ def build_lang_links(lang: str) -> str:
 
 def render_shelf(data: dict, lang: str) -> str:
     u = data["ui"][lang]
+    loc = BROADSHEET_LOCALES[lang]
     asset_prefix = "" if lang == "en" else "../"
 
     books_list = []
-    for bid in BOOK_ORDER:
+    for idx, bid in enumerate(BOOK_ORDER, 1):
         bmeta = data["books"][bid]
         bl = bmeta[lang]
-        st = BOOK_STYLES[bid]
         books_list.append({
+            "num": f"{idx:02d}",
             "id": bid,
             "genre": bl["genre"],
             "shortGenre": bl["shortGenre"],
@@ -112,11 +82,11 @@ def render_shelf(data: dict, lang: str) -> str:
             "coverImg": asset_prefix + bmeta["cover"],
             "blurb": bl["blurb"],
             "deskNote": bl["desk_note"],
-            **st,
+            "endingsKey": bmeta["endings_key"],
         })
 
     books_json = json.dumps(books_list, ensure_ascii=False)
-    endings_keys_json = json.dumps([data["books"][bid]["endings_key"] for bid in BOOK_ORDER])
+    ui_json = json.dumps({**u, **loc}, ensure_ascii=False)
 
     auto_detect_script = ""
     if lang == "en":
@@ -137,7 +107,6 @@ def render_shelf(data: dict, lang: str) -> str:
 </script>"""
 
     lang_links = build_lang_links(lang)
-    endings_total_tpl = u["endings_total"]
 
     return f"""<!DOCTYPE html>
 <html lang="{u['html_lang']}">
@@ -147,7 +116,7 @@ def render_shelf(data: dict, lang: str) -> str:
 <title>{u['site_title']}</title>
 <link rel="icon" href="{asset_prefix}favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="{asset_prefix}site.webmanifest">
-<meta name="theme-color" content="#181411">
+<meta name="theme-color" content="#f6f1e7">
 <meta name="description" content="{u['og_desc']}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{u['og_title']}">
@@ -155,254 +124,408 @@ def render_shelf(data: dict, lang: str) -> str:
 <meta property="og:image" content="{asset_prefix}cover.jpg">{auto_detect_script}
 <style>
   :root {{
-    --wall: #181411;
-    --wall-top: #231d18;
-    --shelf-top: #5c3f28;
-    --shelf-front: #3b2617;
-    --shelf-edge: #745034;
-    --ink: #f3ece1;
-    --muted: #b3a594;
-    --gold: #d6b26e;
-    --room-glow: rgba(214, 152, 82, 0.22);
-    --room-accent: #d69852;
-    --book-scale: 1;
+    --paper: #f6f1e7;
+    --ink: #1a1815;
+    --muted: #6c6358;
+    --accent: #b84a27;
+    --rule: #d5cbb8;
+    --card: #fffdf8;
   }}
   * {{ box-sizing: border-box; }}
   body {{
     margin: 0;
-    min-height: 100vh;
-    background:
-      radial-gradient(ellipse 75% 55% at 50% 18%, var(--room-glow), transparent 70%),
-      linear-gradient(180deg, var(--wall-top) 0%, var(--wall) 65%, #100d0b 100%);
+    background: var(--paper);
     color: var(--ink);
     font-family: Georgia, "Times New Roman", serif;
-    transition: background 0.6s ease;
-    overflow-x: hidden;
+    line-height: 1.55;
   }}
-  .gallery-wrap {{ max-width: 1120px; margin: 0 auto; padding: 32px 24px 72px; }}
   .topbar {{
-    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
-    gap: 16px; padding-bottom: 20px; border-bottom: 1px solid rgba(255, 240, 220, 0.1);
+    border-bottom: 1px solid var(--ink);
+    padding: 10px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    background: var(--card);
   }}
-  .eyebrow {{
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px;
-  }}
-  h1.site-title {{ margin: 0; font-size: clamp(26px, 3.6vw, 38px); font-weight: 400; letter-spacing: 0.01em; color: var(--ink); }}
-  .site-sub {{ margin: 6px 0 0; color: var(--muted); font-size: 15px; max-width: 560px; line-height: 1.5; }}
-  .topbar-right {{ display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }}
-  .lang-switch {{
-    display: inline-flex; gap: 4px; padding: 3px; border-radius: 999px;
-    background: rgba(255, 248, 238, 0.05); border: 1px solid rgba(255, 248, 238, 0.12);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11.5px;
+  .lang-switcher {{
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
   }}
   .lang-pill {{
-    padding: 4px 10px; border-radius: 999px; color: var(--muted); text-decoration: none; font-weight: 600;
+    display: inline-block;
+    padding: 4px 10px;
+    border: 1px solid var(--rule);
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
   }}
-  .lang-pill:hover {{ color: var(--ink); }}
-  .lang-pill.active {{ background: var(--gold); color: #16120f; }}
-  .library-stats {{
+  .lang-pill:hover {{
+    border-color: var(--ink);
+  }}
+  .lang-pill.active {{
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #fff;
+  }}
+  .wrap {{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }}
+  .masthead {{
+    border-bottom: 3px double var(--ink);
+    padding-bottom: 24px;
+    margin-bottom: 32px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 20px;
+    align-items: end;
+  }}
+  .kicker {{
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }}
+  h1 {{
+    margin: 0;
+    font-size: clamp(30px, 5vw, 54px);
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+  }}
+  .sub {{
+    margin: 12px 0 0;
+    max-width: 660px;
+    color: var(--muted);
+    font-size: 17px;
+  }}
+  .stats-box {{
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12px;
+    border: 1px solid var(--ink);
+    padding: 12px 16px;
+    background: var(--card);
+    white-space: nowrap;
+  }}
+  .stats-box div + div {{
+    margin-top: 4px;
+    color: var(--accent);
+    font-weight: 700;
+  }}
+  .hero {{
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 32px;
+    padding: 28px;
+    background: var(--card);
+    border: 1px solid var(--ink);
+    margin-bottom: 40px;
+    align-items: center;
+  }}
+  .hero img {{
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+    border: 1px solid var(--rule);
+  }}
+  .hero-badge {{
+    display: inline-block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #fff;
+    background: var(--accent);
+    padding: 4px 10px;
+    margin-bottom: 12px;
+  }}
+  .hero h2 {{
+    margin: 0 0 10px;
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.15;
+  }}
+  .hero p {{
+    margin: 0 0 14px;
+    color: #3c362f;
+    font-size: 16px;
+  }}
+  .hero-note {{
+    font-size: 13.5px !important;
+    color: var(--muted) !important;
+    font-style: italic;
+    margin-bottom: 20px !important;
+  }}
+  .btn {{
+    display: inline-block;
+    padding: 12px 22px;
+    background: var(--ink);
+    color: #fff;
+    text-decoration: none;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-size: 13px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    transition: background 0.18s ease;
   }}
-  .stat-pill {{
-    padding: 6px 12px; border-radius: 999px;
-    background: rgba(255, 248, 238, 0.05); border: 1px solid rgba(255, 248, 238, 0.12);
+  .btn:hover {{
+    background: var(--accent);
   }}
-  .diorama-stage {{ margin-top: 42px; position: relative; }}
-  .shelf-scene {{ position: relative; padding: 36px 28px 0; }}
-  .shelf-unit + .shelf-unit {{ margin-top: 48px; }}
-  .books-row {{
-    display: flex; align-items: flex-end; justify-content: center; gap: 22px;
-    flex-wrap: nowrap; position: relative; z-index: 2; padding-bottom: 2px;
+  .section-head {{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 8px;
+    margin-bottom: 24px;
   }}
-  .book-slot {{ display: flex; align-items: flex-end; gap: 10px; position: relative; }}
-  .book-spine {{
+  .section-head h3 {{
+    margin: 0;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }}
+  .section-hint {{
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+  }}
+  .grid {{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+    gap: 24px;
+  }}
+  .card {{
+    background: var(--card);
+    border: 1px solid var(--rule);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+  }}
+  .card:hover {{
+    transform: translateY(-4px);
+    border-color: var(--ink);
+  }}
+  .card-img-wrap {{
     position: relative;
-    width: calc(var(--w, 64px) * var(--book-scale));
-    height: calc(var(--h, 290px) * var(--book-scale));
-    border-radius: 4px 5px 3px 3px; cursor: pointer; border: none; padding: 18px 8px;
-    color: var(--spine-ink, #f7efe2); background: var(--spine-bg, #7c3520);
-    box-shadow: inset 4px 0 8px rgba(255, 255, 255, 0.14), inset -6px 0 12px rgba(0, 0, 0, 0.42), -6px 8px 18px rgba(0, 0, 0, 0.55);
-    display: flex; flex-direction: column; align-items: center; justify-content: space-between;
-    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
-    transform-origin: bottom center;
+    overflow: hidden;
+    border-bottom: 1px solid var(--rule);
+    background: #23201c;
   }}
-  .book-spine::before, .book-spine::after {{
-    content: ""; position: absolute; left: 4px; right: 4px; height: 3px;
-    border-top: 1px solid rgba(255, 255, 255, 0.22); border-bottom: 1px solid rgba(0, 0, 0, 0.35); pointer-events: none;
+  .card img {{
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
   }}
-  .book-spine::before {{ top: 26px; }}
-  .book-spine::after {{ bottom: 26px; }}
-  .book-spine:hover, .book-spine:focus-visible, .book-spine.is-active {{
-    transform: translateY(-16px) scale(1.03);
-    box-shadow: inset 4px 0 10px rgba(255, 255, 255, 0.22), inset -6px 0 14px rgba(0, 0, 0, 0.48), 0 20px 34px rgba(0, 0, 0, 0.68), 0 0 24px var(--spine-glow, rgba(214, 152, 82, 0.25));
-    outline: none;
+  .card-num {{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(26, 24, 21, 0.88);
+    color: #fff;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    padding: 3px 8px;
   }}
-  .spine-genre {{
+  .card-body {{
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }}
+  .card-genre {{
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }}
+  .card-title {{
+    margin: 0 0 8px;
+    font-size: 19px;
+    line-height: 1.25;
+  }}
+  .card-blurb {{
+    margin: 0 0 14px;
+    font-size: 14px;
+    color: var(--muted);
+    flex: 1;
+  }}
+  .card-foot {{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    border-top: 1px solid var(--rule);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    color: var(--muted);
+  }}
+  .site-footer {{
+    margin-top: 48px;
+    padding-top: 18px;
+    border-top: 1px solid var(--ink);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.78;
-    writing-mode: vertical-rl; transform: rotate(180deg);
+    font-size: 13px;
+    color: var(--muted);
   }}
-  .spine-title {{
-    writing-mode: vertical-rl; transform: rotate(180deg);
-    font-size: 14px; font-weight: 700; letter-spacing: 0.04em; line-height: 1.25;
-    text-align: center; max-height: 165px; overflow: hidden; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  .reset-btn {{
+    background: transparent;
+    border: 1px solid var(--rule);
+    color: var(--ink);
+    padding: 6px 12px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
   }}
-  .spine-badge {{
-    width: 10px; height: 10px; border-radius: 50%;
-    background: var(--badge-color, #d6b26e); box-shadow: 0 0 8px var(--badge-color, transparent); flex-shrink: 0;
-  }}
-  .ribbon {{
-    position: absolute; bottom: -22px; left: 50%; transform: translateX(-50%);
-    width: 10px; height: 24px; background: var(--ribbon-color, #b84a27);
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.45); pointer-events: none; transition: height 0.3s ease;
-  }}
-  .book-spine:hover .ribbon {{ height: 30px; }}
-  .artifact {{
-    width: 44px; height: 52px; display: flex; align-items: flex-end; justify-content: center;
-    filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.65)); transition: transform 0.35s ease; pointer-events: none;
-  }}
-  .book-slot:hover .artifact {{ transform: translateY(-4px) rotate(-3deg); }}
-  .shelf-plank {{
-    position: relative; height: 22px; margin: 0 -10px;
-    background: linear-gradient(180deg, var(--shelf-edge) 0%, var(--shelf-top) 25%, var(--shelf-front) 100%);
-    border-radius: 3px; box-shadow: 0 14px 30px rgba(0, 0, 0, 0.75), inset 0 2px 3px rgba(255, 225, 190, 0.18); z-index: 1;
-  }}
-  .focus-plaque {{
-    margin: 34px auto 0; max-width: 820px; background: rgba(28, 23, 19, 0.85);
-    border: 1px solid rgba(255, 240, 220, 0.12); border-radius: 14px; padding: 24px 28px;
-    display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center;
-    backdrop-filter: blur(8px); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
-  }}
-  .plaque-meta {{
-    display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px;
-  }}
-  .genre-tag {{ text-transform: uppercase; letter-spacing: 0.12em; font-weight: 700; color: var(--room-accent); }}
-  .status-chip {{
-    padding: 3px 9px; border-radius: 999px; font-size: 11px;
-    border: 1px solid rgba(126, 203, 137, 0.45); color: #9be0a5; background: rgba(126, 203, 137, 0.08);
-  }}
-  .plaque-title {{ margin: 0 0 8px; font-size: 24px; font-weight: 400; color: var(--ink); }}
-  .plaque-desc {{ margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.6; }}
-  .plaque-actions {{ display: flex; flex-direction: column; gap: 10px; min-width: 200px; }}
-  .btn-primary {{
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    padding: 13px 20px; border-radius: 8px; border: 1px solid var(--room-accent);
-    background: var(--room-accent); color: #16120f;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-size: 14px; font-weight: 700; text-decoration: none; cursor: pointer;
-  }}
-  .btn-primary:hover {{ filter: brightness(1.08); }}
-  .btn-ghost {{
-    display: inline-flex; align-items: center; justify-content: center;
-    padding: 10px 16px; border-radius: 8px; border: 1px solid rgba(255, 240, 220, 0.18);
-    background: transparent; color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; cursor: pointer;
-  }}
-  .btn-ghost:hover {{ border-color: rgba(255, 240, 220, 0.4); background: rgba(255, 255, 255, 0.05); }}
-  .modal-backdrop {{
-    position: fixed; inset: 0; background: rgba(10, 8, 7, 0.78); backdrop-filter: blur(6px);
-    display: none; align-items: center; justify-content: center; padding: 20px; z-index: 50;
-  }}
-  .modal-backdrop.open {{ display: flex; }}
-  .desk-spread {{
-    width: 100%; max-width: 780px; background: #221c17;
-    border: 1px solid rgba(255, 240, 220, 0.15); border-radius: 16px;
-    overflow: hidden; box-shadow: 0 28px 70px rgba(0, 0, 0, 0.75);
-    display: grid; grid-template-columns: 260px 1fr;
-  }}
-  .spread-cover {{
-    padding: 28px 24px; display: flex; flex-direction: column; justify-content: space-between;
-    position: relative; min-height: 360px; background: var(--cover-bg, #6b2e1b); color: #fff8ee;
-  }}
-  .spread-cover img {{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.88; }}
-  .spread-cover-overlay {{ position: relative; z-index: 2; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7); }}
-  .spread-body {{ padding: 28px 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }}
-  .spread-body h2 {{ margin: 4px 0 12px; font-size: 26px; font-weight: 400; }}
-  .spread-body p {{ margin: 0 0 12px; color: var(--muted); line-height: 1.65; font-size: 15.5px; }}
-  .spread-footer {{
-    display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
-    padding-top: 14px; border-top: 1px solid rgba(255, 240, 220, 0.1);
+  .reset-btn:hover {{
+    border-color: var(--accent);
+    color: var(--accent);
   }}
   @media (max-width: 760px) {{
-    :root {{ --book-scale: 0.74; }}
-    .gallery-wrap {{ padding: 20px 14px 48px; }}
-    .topbar-right {{ align-items: flex-start; }}
-    .diorama-stage {{ margin-top: 24px; }}
-    .shelf-scene {{ padding: 18px 10px 0; }}
-    .shelf-unit + .shelf-unit {{ margin-top: 38px; }}
-    .books-row {{ gap: 14px; }}
-    .book-slot {{ gap: 6px; }}
-    .book-spine {{ padding: 10px 4px; gap: 6px; }}
-    .book-spine::before {{ top: 18px; }}
-    .book-spine::after {{ bottom: 18px; }}
-    .spine-genre {{ font-size: 7px; letter-spacing: 0.1em; }}
-    .spine-title {{ font-size: 10.5px; line-height: 1.15; max-height: 110px; }}
-    .spine-badge {{ width: 7px; height: 7px; }}
-    .artifact {{ width: 30px; height: 36px; }}
-    .artifact svg {{ width: 30px; height: 36px; }}
-    .ribbon {{ width: 8px; height: 18px; bottom: -16px; }}
-    .focus-plaque {{ grid-template-columns: 1fr; padding: 18px; margin-top: 28px; }}
-    .plaque-actions {{ min-width: 0; width: 100%; }}
-    .desk-spread {{ grid-template-columns: 1fr; max-height: 90vh; overflow-y: auto; }}
-    .spread-cover {{ min-height: 180px; }}
-    .spread-body {{ padding: 20px; }}
-    .spread-footer {{ flex-direction: column; align-items: stretch; }}
+    .topbar {{
+      padding: 10px 16px;
+    }}
+    .wrap {{
+      padding: 22px 16px 48px;
+    }}
+    .masthead {{
+      grid-template-columns: 1fr;
+      gap: 14px;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }}
+    .sub {{
+      font-size: 15px;
+    }}
+    .stats-box {{
+      text-align: left;
+      white-space: normal;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }}
+    .stats-box div + div {{
+      margin-top: 0;
+    }}
+    .hero {{
+      grid-template-columns: 1fr;
+      gap: 18px;
+      padding: 18px;
+      margin-bottom: 28px;
+    }}
+    .hero img {{
+      max-width: 220px;
+      margin: 0 auto;
+    }}
+    .hero .btn {{
+      display: block;
+      text-align: center;
+    }}
+  }}
+  @media (max-width: 540px) {{
+    .grid {{
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }}
+    .card {{
+      display: grid;
+      grid-template-columns: 112px 1fr;
+    }}
+    .card:hover {{
+      transform: none;
+    }}
+    .card-img-wrap {{
+      border-bottom: none;
+      border-right: 1px solid var(--rule);
+    }}
+    .card img {{
+      height: 100%;
+      aspect-ratio: 3 / 4;
+    }}
+    .card-num {{
+      top: 6px;
+      left: 6px;
+      font-size: 10px;
+      padding: 2px 6px;
+    }}
+    .card-body {{
+      padding: 12px 14px;
+    }}
+    .card-title {{
+      font-size: 17px;
+      margin-bottom: 6px;
+    }}
+    .card-blurb {{
+      font-size: 13px;
+      margin-bottom: 10px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }}
   }}
 </style>
 </head>
 <body>
-<div class="gallery-wrap">
-  <header class="topbar">
-    <div>
-      <div class="eyebrow">{u['eyebrow']}</div>
-      <h1 class="site-title">{u['h1']}</h1>
-      <p class="site-sub">{u['subtitle']}</p>
-    </div>
-    <div class="topbar-right">
-      <nav class="lang-switch" aria-label="Language">{lang_links}</nav>
-      <div class="library-stats">
-        <span class="stat-pill">{u['books_count']}</span>
-        <span class="stat-pill" id="total-progress"></span>
-      </div>
-    </div>
-  </header>
-
-  <section class="diorama-stage">
-    <div class="shelf-scene" id="shelf-scene"></div>
-    <div class="focus-plaque" id="focus-plaque">
+  <div class="topbar">
+    <span>{loc['topbar_brand']}</span>
+    <div class="lang-switcher">{lang_links}</div>
+  </div>
+  <div class="wrap">
+    <header class="masthead">
       <div>
-        <div class="plaque-meta">
-          <span class="genre-tag" id="plaque-genre"></span>
-          <span class="status-chip" id="plaque-status"></span>
-        </div>
-        <h2 class="plaque-title" id="plaque-title"></h2>
-        <p class="plaque-desc" id="plaque-desc"></p>
+        <div class="kicker">{u['eyebrow']}</div>
+        <h1>{u['h1']}</h1>
+        <p class="sub">{u['subtitle']}</p>
       </div>
-      <div class="plaque-actions" id="plaque-actions"></div>
+      <div class="stats-box">
+        <div>{u['books_count']}</div>
+        <div id="total-progress">{u['endings_total'].replace('{n}', '0')}</div>
+      </div>
+    </header>
+
+    <section class="hero" id="hero"></section>
+
+    <div class="section-head">
+      <h3>{loc['catalog_title']}</h3>
+      <span class="section-hint">{loc['catalog_hint']}</span>
     </div>
-  </section>
+    <section class="grid" id="grid"></section>
 
-  <footer style="margin-top:40px; padding-top:18px; border-top:1px solid rgba(255,240,220,0.08); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size:12.5px; color:var(--muted);">
-    <span>{u['footer_note']}</span>
-    <button class="btn-ghost" style="padding:6px 12px; font-size:12px;" onclick="resetAllProgress()">{u['reset_btn']}</button>
-  </footer>
-</div>
-
-<div class="modal-backdrop" id="desk-modal" role="dialog" aria-modal="true">
-  <div class="desk-spread" id="desk-spread"></div>
-</div>
-
+    <footer class="site-footer">
+      <span>{u['footer_note']}</span>
+      <button class="reset-btn" onclick="resetAllProgress()">{u['reset_btn']}</button>
+    </footer>
+  </div>
 <script>
 const BOOKS = {books_json};
-const ENDINGS_KEYS = {endings_keys_json};
-const UI = {json.dumps(u, ensure_ascii=False)};
-
-let activeBookId = BOOKS[0].id;
-let lastShelfCols = null;
+const UI = {ui_json};
 
 function setLang(code) {{
   try {{ localStorage.setItem('library_lang', code); }} catch {{}}
@@ -410,120 +533,59 @@ function setLang(code) {{
 
 function getBookEndingsCount(key) {{
   try {{
-    const arr = JSON.parse(localStorage.getItem(key) || '[]');
+    const raw = localStorage.getItem(key);
+    const arr = raw ? JSON.parse(raw) : [];
     return Array.isArray(arr) ? arr.length : 0;
   }} catch {{ return 0; }}
 }}
 
-function renderBookSlot(b) {{
-  return `
-    <div class="book-slot" onmouseenter="focusBook('${{b.id}}')">
-      <button
-        class="book-spine ${{b.id === activeBookId ? 'is-active' : ''}}"
-        style="--w:${{b.width}}; --h:${{b.height}}; --spine-bg:${{b.spineBg}}; --spine-ink:${{b.spineInk}}; --spine-glow:${{b.glow}}; --ribbon-color:${{b.ribbon}}; --badge-color:${{b.badge}};"
-        onclick="openDeskModal('${{b.id}}')"
-        aria-label="${{b.genre}}: ${{b.title}}"
-      >
-        <span class="spine-genre">${{b.shortGenre}}</span>
-        <span class="spine-title">${{b.title}}</span>
-        <span class="spine-badge" title="${{b.status}}"></span>
-        <span class="ribbon"></span>
-      </button>
-      <div class="artifact" aria-hidden="true">${{b.artifactSvg}}</div>
-    </div>
-  `;
-}}
-
-function renderShelf() {{
-  const perShelf = window.innerWidth < 920 ? 3 : 6;
-  lastShelfCols = perShelf;
-  const shelves = [];
-  for (let i = 0; i < BOOKS.length; i += perShelf) {{
-    shelves.push(BOOKS.slice(i, i + perShelf));
-  }}
-  document.getElementById('shelf-scene').innerHTML = shelves.map(group => `
-    <div class="shelf-unit">
-      <div class="books-row">${{group.map(renderBookSlot).join('')}}</div>
-      <div class="shelf-plank"></div>
-    </div>
-  `).join('');
-
-  const totalEndings = ENDINGS_KEYS.reduce((sum, k) => sum + getBookEndingsCount(k), 0);
+function renderPage() {{
+  const totalEndings = BOOKS.reduce((sum, b) => sum + getBookEndingsCount(b.endingsKey), 0);
   document.getElementById('total-progress').textContent = UI.endings_total.replace('{{n}}', totalEndings);
-  focusBook(activeBookId);
-}}
 
-function focusBook(id) {{
-  activeBookId = id;
-  const book = BOOKS.find(b => b.id === id);
-  if (!book) return;
-  document.documentElement.style.setProperty('--room-glow', book.glow);
-  document.documentElement.style.setProperty('--room-accent', book.accent);
-  document.querySelectorAll('.book-spine').forEach((el, idx) => {{
-    el.classList.toggle('is-active', BOOKS[idx].id === id);
-  }});
-  document.getElementById('plaque-genre').textContent = book.genre;
-  document.getElementById('plaque-status').textContent = book.status;
-  document.getElementById('plaque-title').textContent = book.title;
-  document.getElementById('plaque-desc').textContent = book.blurb;
-  document.getElementById('plaque-actions').innerHTML = `
-    <a class="btn-primary" href="${{book.url}}">${{UI.open_book}}</a>
-    <button class="btn-ghost" onclick="openDeskModal('${{book.id}}')">${{UI.inspect_desk}}</button>
-  `;
-}}
-
-function openDeskModal(id) {{
-  const book = BOOKS.find(b => b.id === id);
-  if (!book) return;
-  focusBook(id);
-  document.getElementById('desk-spread').innerHTML = `
-    <div class="spread-cover" style="--cover-bg:${{book.spineBg}}">
-      <img src="${{book.coverImg}}" alt="${{book.title}}">
-      <div class="spread-cover-overlay">
-        <div class="eyebrow" style="color:#f3dfc1">${{book.genre}}</div>
-      </div>
-      <div class="spread-cover-overlay">
-        <h3 style="margin:0; font-size:24px; line-height:1.25;">${{book.title}}</h3>
-      </div>
-    </div>
-    <div class="spread-body">
-      <div>
-        <div class="plaque-meta"><span class="status-chip">${{book.status}}</span></div>
-        <h2>${{book.title}}</h2>
-        <p>${{book.blurb}}</p>
-        <p style="font-size:13.5px; opacity:0.85;">${{book.deskNote}}</p>
-      </div>
-      <div class="spread-footer">
-        <button class="btn-ghost" onclick="closeDeskModal()">${{UI.return_shelf}}</button>
-        <a class="btn-primary" href="${{book.url}}">${{UI.go_to_book}}</a>
-      </div>
+  const featured = BOOKS[BOOKS.length - 1];
+  const badge = UI.featured_badge.replace('{{num}}', featured.num).replace('{{genre}}', featured.genre);
+  const openBtn = UI.open_vol.replace('{{num}}', featured.num);
+  document.getElementById('hero').innerHTML = `
+    <img src="${{featured.coverImg}}" alt="${{featured.title}}">
+    <div>
+      <span class="hero-badge">${{badge}}</span>
+      <h2>${{featured.title}}</h2>
+      <p>${{featured.blurb}}</p>
+      <p class="hero-note">${{featured.deskNote}}</p>
+      <a class="btn" href="${{featured.url}}">${{openBtn}}</a>
     </div>
   `;
-  document.getElementById('desk-modal').classList.add('open');
-}}
 
-function closeDeskModal() {{
-  document.getElementById('desk-modal').classList.remove('open');
+  document.getElementById('grid').innerHTML = BOOKS.map(b => {{
+    const cnt = getBookEndingsCount(b.endingsKey);
+    return `
+      <a class="card" href="${{b.url}}">
+        <div class="card-img-wrap">
+          <img src="${{b.coverImg}}" alt="${{b.title}}" loading="lazy">
+          <span class="card-num">${{UI.vol_prefix}} ${{b.num}}</span>
+        </div>
+        <div class="card-body">
+          <div class="card-genre">${{b.genre}}</div>
+          <h4 class="card-title">${{b.title}}</h4>
+          <p class="card-blurb">${{b.blurb}}</p>
+          <div class="card-foot">
+            <span>${{UI.endings_short.replace('{{n}}', cnt)}}</span>
+            <span>${{UI.read_short}}</span>
+          </div>
+        </div>
+      </a>
+    `;
+  }}).join('');
 }}
 
 function resetAllProgress() {{
   if (!confirm(UI.reset_confirm)) return;
-  ENDINGS_KEYS.forEach(k => {{ try {{ localStorage.removeItem(k); }} catch {{}} }});
-  renderShelf();
+  BOOKS.forEach(b => {{ try {{ localStorage.removeItem(b.endingsKey); }} catch {{}} }});
+  renderPage();
 }}
 
-document.getElementById('desk-modal').addEventListener('click', (e) => {{
-  if (e.target.id === 'desk-modal') closeDeskModal();
-}});
-document.addEventListener('keydown', (e) => {{
-  if (e.key === 'Escape') closeDeskModal();
-}});
-window.addEventListener('resize', () => {{
-  const nextCols = window.innerWidth < 920 ? 3 : 6;
-  if (nextCols !== lastShelfCols) renderShelf();
-}});
-
-renderShelf();
+renderPage();
 </script>
 </body>
 </html>

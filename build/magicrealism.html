@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Book Where Someone Turned in Time | Magical Realism</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<meta name="description" content="In Porto-Vetro, the notary floats two inches off the stones and olive oil ages backward. Bring your red-marked notebook to an unmarked bookbinder before sunset.">
+<meta property="og:type" content="book">
+<meta property="og:title" content="The Book Where Someone Turned in Time">
+<meta property="og:description" content="In Porto-Vetro, the notary floats two inches off the stones and olive oil ages backward. Bring your red-marked notebook to an unmarked bookbinder before sunset.">
+<meta property="og:image" content="cover_magicrealism.jpg">
+<style>
+  :root {
+    --bg: #1e1612;
+    --card: #fdf7ec;
+    --ink: #261c15;
+    --muted: #d4c1ab;
+    --accent: #b56522;
+    --border: #e5d5c0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    background: radial-gradient(ellipse at top, #36251a 0%, #1e1612 72%);
+    color: var(--ink);
+    font-family: Georgia, "Palatino Linotype", serif;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 740px; margin: 0 auto; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 12px; padding-bottom: 14px; margin-bottom: 22px;
+    border-bottom: 1px solid rgba(253,247,236,0.2);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px; color: #dfd0bc;
+  }
+  .brand { font-weight: 700; color: #fdf7ec; font-size: 15px; letter-spacing: 0.02em; }
+  .stats { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .pill {
+    background: rgba(253,247,236,0.1); border: 1px solid rgba(253,247,236,0.2);
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .lang-switch {
+    display: inline-flex; gap: 3px; padding: 2px; border-radius: 999px;
+    border: 1px solid rgba(253,247,236,0.2); font-size: 11px;
+  }
+  .lang-pill { padding: 2px 8px; border-radius: 999px; color: inherit; text-decoration: none; font-weight: 600; opacity: 0.75; }
+  .lang-pill:hover { opacity: 1; }
+  .lang-pill.active { background: var(--accent); color: #fff; opacity: 1; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 32px 34px; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+  }
+  h1 {
+    margin-top: 0; font-size: 25px; line-height: 1.3; color: var(--ink);
+    border-bottom: 1px solid var(--border); padding-bottom: 12px;
+  }
+  p { margin: 0 0 15px; font-size: 18px; }
+  p.bullet { padding-left: 14px; }
+  ol { margin: 0 0 16px; padding-left: 24px; font-size: 17px; }
+  li { margin-bottom: 6px; }
+  .ending-badge {
+    display: inline-block; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 8px;
+  }
+  .choices {
+    margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--border);
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  button.choice-btn {
+    text-align: left; background: #fffbf3; border: 1px solid var(--border);
+    border-radius: 8px; padding: 13px 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 15px; line-height: 1.45; color: var(--ink); cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  button.choice-btn:hover {
+    background: var(--accent); border-color: var(--accent); color: #fff;
+    transform: translateY(-1px);
+  }
+  .toolbar {
+    margin-top: 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px; color: #dfd0bc;
+  }
+  .link-btn { background: none; border: none; color: inherit; cursor: pointer; padding: 4px 0; text-decoration: underline; }
+  .link-btn:hover { color: var(--accent); }
+  .cover-wrap {
+    position: relative; margin: -32px -34px 24px; border-radius: 12px 12px 0 0;
+    overflow: hidden; border-bottom: 1px solid var(--border);
+  }
+  .cover-wrap img { display: block; width: 100%; max-height: 460px; object-fit: cover; object-position: center 25%; }
+  .cover-title {
+    position: absolute; top: 0; left: 0; right: 0; padding: 26px 28px 38px;
+    background: linear-gradient(to bottom, rgba(30,22,18,0.82), transparent); color: #fdf7ec;
+  }
+  .cover-title h1 { margin: 0; padding: 0; border: none; color: #fdf7ec; font-size: 28px; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+  .cover-subtitle {
+    margin-top: 6px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #ebb34d;
+  }
+  .blurb-label {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 10px;
+  }
+  @media (max-width: 600px) {
+    .card { padding: 22px 18px; }
+    .cover-wrap { margin: -22px -18px 20px; }
+    .cover-title h1 { font-size: 22px; }
+    p { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">The Book Where Someone Turned in Time</div>
+    <div class="stats">
+      <span class="pill" id="stat-pill"></span>
+      <span class="pill" id="items-pill"></span>
+      <span class="pill" id="endings-pill"></span>
+      <nav class="lang-switch" aria-label="Language"><a class="lang-pill active" href="magicrealism.html" onclick="setLang('en')">EN</a><a class="lang-pill" href="ru/magicrealism.html" onclick="setLang('ru')">RU</a><a class="lang-pill" href="uk/magicrealism.html" onclick="setLang('uk')">UK</a></nav>
+    </div>
+  </header>
+
+  <main class="card" id="scene"></main>
+
+  <div class="toolbar">
+    <a class="link-btn" href="index.html">← Library</a>
+    <button class="link-btn" id="back-btn" onclick="goBack()">← Step back</button>
+    <button class="link-btn" onclick="goCover()">Cover & Blurb</button>
+    <button class="link-btn" onclick="restart()">Restart</button>
+  </div>
+</div>
+
+<script>
+const NODES = {"A01": {"id": "A01", "title": "A01. Señora Sofia's Shop", "body": "<p>In Señora Sofia&#x27;s dim shop, bundles of dried oregano hung from the ceiling, and rows of clay jugs and glass bottles stood on the oak counter. The proprietress herself, in a linen apron, was perplexedly pouring thick golden-green oil from a jug into a glass and shaking her head.</p>\n<p>&quot;Something strange has been going on since last week,&quot; she sighed, holding out a spoon to you. &quot;My old oil from the cellar has started growing younger. The longer it sits, the brighter it smells of fresh June pressing, as if time itself had begun running backward.&quot;</p>\n<p>In the back of the shop, behind a glass partition, stood a shelf of ledgers and a narrow table with spare carafes.</p>", "choices": [{"text": "Smell the golden oil on the spoon and ask Señora Sofia about the miracle with the harvest", "target": "A02"}, {"text": "Step behind the partition toward the shelf with spare carafes and old drawers", "target": "A03"}], "isEnding": false}, "A02": {"id": "A02", "title": "A02. Oil of Reversed Time", "body": "<p>The aroma from the spoon struck straight into memory—clean, slightly bitter, and alive as the wind over the Adriatic groves at the start of summer. Señora Sofia threw up her hands and complained that the harbor inspector had refused yesterday to record her bottles as &quot;last year&#x27;s stock&quot;: according to the paperwork, it turned out these olives had not even ripened yet, and white blossoms had sprouted again on the old branch in the courtyard.</p>\n<p>On the edge of the counter lay a ledger bound in thick leather, missing a single spine.</p>", "choices": [{"text": "Smile and believe Sofia that time in the bottle truly has turned backward", "target": "A04", "delta": 1}, {"text": "Ask Señora Sofia for the spare stitched spine from the old ledger for your binding", "target": "A05"}], "isEnding": false}, "A03": {"id": "A03", "title": "A03. The Back Shelf", "body": "<p>Behind the partition it smelled of cedar shavings and sunlight. On the very top shelf stood a small, bellied carafe with a paper label: <em>&quot;Adriatic Olive Oil. First Press&quot;</em>—the cork trembled slightly from a barely perceptible warmth, as if it were not oil fermenting inside, but last summer itself. Señora Sofia called out from the front room that you could take the carafe if you promised to return it empty.</p>\n<p>Nearby, in a half-open counter drawer, ledgers and a stack of old papers were visible.</p>\n<p><em>(Item received: Adriatic Olive Oil)</em></p>", "choices": [{"text": "Ask Señora Sofia for the stitched leather spine from a retired ledger", "target": "A05"}, {"text": "Peek into the half-open counter drawer among the old invoices", "target": "A06"}], "isEnding": false}, "A04": {"id": "A04", "title": "A04. Taste of the First Summer", "body": "<p>You nodded with a light smile, accepting this quiet miracle without a single question: if notaries could float from successful deals, why shouldn&#x27;t oil remember the taste of the first of June? Señora Sofia exhaled in relief, took out a pencil, and recorded the spoonful in her debt book as &quot;time shrinkage,&quot; after which she tucked the spoon into a drawer away from prying eyes.</p>\n<p>Outside, the wicket gate banged—a warm wind smelling of seaweed rose from the bay.</p>", "choices": [{"text": "Say goodbye to the proprietress and step out onto the embankment into the warm breeze from the bay", "target": "A07"}], "isEnding": false}, "A05": {"id": "A05", "title": "A05. The Stitched Spine", "body": "<p>Señora Sofia took a sturdy leather spine from an old ledger off the lower shelf—clean, without gilt letters, as if made for a new cover. She carefully tied it with twine and handed it to you:</p>\n<p>&quot;There isn&#x27;t a single numeral on it yet,&quot; she said. &quot;Let Don Aurelio write in the volume number himself.&quot;</p>\n<p>You tucked the spine into your bag and stepped out into the street to meet the sea breeze.</p>\n<p><em>(Item received: Fourteenth Spine)</em></p>", "choices": [{"text": "Step out of the shop into the alley, where a warm evening breeze was already drifting from the bay", "target": "A07"}], "isEnding": false}, "A06": {"id": "A06", "title": "A06. The Counter Drawer", "body": "<p>In the drawer, beneath a bundle of last year&#x27;s invoices, lay a smooth yellow paper bookmark with an uneven torn edge—the exact kind that had fallen on Porto-Vetro instead of rain thirteen years ago. There was not a word on it, only the faint imprint of a sunbeam and the scent of dry grass.</p>\n<p>You slipped the bookmark between the pages of your notebook, thanked Señora Sofia, and stepped out onto the threshold.</p>\n<p><em>(Item received: Yellow Bookmark of Rain)</em></p>", "choices": [{"text": "Step onto the warm pavement to meet the breeze from the bay", "target": "A07"}], "isEnding": false}, "A07": {"id": "A07", "title": "A07. Wind from the Bay", "body": "<p>A warm wind from the sea dispersed the afternoon stuffiness, carrying from the breakwater the cries of gulls and the chime of rigging on fishing boats. Past the embankment, at elbow height, that same notary Mateo drifted solemnly through the air, pressing his hat to his chest and dictating a shopping list to his clerk trailing behind. Boys sailed paper boats along the pavement, and old men calmly laid out dominoes.</p>\n<p>The whole town seemed to be preparing for some quiet, long-postponed holiday.</p>", "choices": [{"text": "Walk along the stone embankment beneath the quiet evening chime of the bell tower", "target": "A08"}], "isEnding": false}, "A08": {"id": "A08", "title": "A08. Evening Bell on the Embankment", "body": "<p>The bronze bell of the old church struck six times, and its sound rolled across the tiled roofs, brushing clotheslines and geraniums on the balconies. From the last window, a neighbor leaned out with a copper saltcellar, calling to her son not to step on the freshly washed stair, and you caught yourself, for the first time in three years, not rushing to outrun the ringing of the bells.</p>\n<p>The long shadow of the lighthouse already lay across the embankment, pointing toward Old Alley.</p>", "choices": [{"text": "Turn off the embankment back into Old Alley toward the bookbinder's shop", "target": "A09"}], "isEnding": false}, "A09": {"id": "A09", "title": "A09. Threshold of the Bindery", "body": "<p>Beside the unmarked door, a warm oil lantern was already burning, and dry salt from the pier swirled in its light. Through the fogged glass, Don Aurelio&#x27;s bent silhouette was visible, smoothing a clean sheet of parchment with a bone folder.</p>\n<p>You took hold of the cold brass handle—it was time to learn what this evening would be bound into.</p>", "choices": [{"text": "Enter the workshop and lay the notebook on Don Aurelio's workbench", "target": "F01"}], "isEnding": false}, "B01": {"id": "B01", "title": "B01. Café on the Pier", "body": "<p>In Café &quot;At the Anchor,&quot; beneath a striped awning, stood only four marble tables, and at the farthest one, right by the edge of the pier, the air still smelled of cardamom and bitter almond. Catching sight of you, the café owner reached under the counter and with visible relief pressed a bellied carafe into your hands bearing the label <em>&quot;Adriatic Olive Oil. First Press&quot;</em>—take it against an old debt, he meant, because it was growing younger right before their eyes in the cellar, and his wife was afraid to fry fish in it.</p>\n<p>At the corner table, in that very instant, a spoon clinked softly against porcelain, though no one could be seen sitting there.</p>\n<p><em>(Item received: Adriatic Olive Oil)</em></p>", "choices": [{"text": "Sit at the corner table and listen to the strange chiming of the porcelain cup", "target": "B02"}, {"text": "Walk up to the bartender's counter and inspect the old copper sugar bowl filled with good-luck coins", "target": "B03"}], "isEnding": false}, "B02": {"id": "B02", "title": "B02. Echo of an Unspoken Conversation", "body": "<p>Hardly had you lowered yourself into the wicker chair when, in the warm air above the empty cup, Lucia&#x27;s quiet, slightly teasing voice surfaced—the very one you had arrived too late to hear three years ago when you ran onto the pier:</p>\n<p>&quot;I knew you&#x27;d turn down the wrong alley,&quot; the air above the sugar spoke. &quot;Still, if you had come on time, we would simply have ordered two coffees and never boarded any ferry at all.&quot;</p>\n<p>Nearby, on the café windowsill, lay someone&#x27;s forgotten stitched cover of soft calfskin.</p>", "choices": [{"text": "Close your eyes and answer the voice aloud, as though three years had never passed", "target": "B04", "delta": 1}, {"text": "Pick up the left-behind stitched spine from the windowsill and ask the bartender whose it is", "target": "B05"}], "isEnding": false}, "B03": {"id": "B03", "title": "B03. The Old Sugar Bowl", "body": "<p>At the bottom of the copper sugar bowl, where the sailors of Porto-Vetro tossed small change before a long voyage, lay a cracked copper obol. The bartender said some captain had left that coin many years ago on the condition that it be given to whoever meant to recover a lost hour. You laid the obol on your palm—the copper was warm, like a sun-heated deck.</p>\n<p>At that moment, from the direction of the bay came the drawn-out whistle of the evening ferry.</p>\n<p><em>(Item received: Cracked Copper Obol)</em></p>", "choices": [{"text": "Take the stitched spine forgotten on the windowsill and thank the bartender", "target": "B05"}, {"text": "Step out to the edge of the pier and follow the lights of the departing ferry with your eyes", "target": "B06"}], "isEnding": false}, "B04": {"id": "B04", "title": "B04. Voice at the Next Table", "body": "<p>You spoke aloud those very simple words you had carried in your pocket for so long—and the chiming of the spoon fell silent at once. In the neighboring empty cup, the cooled coffee stopped trembling in the draft, and the sugar in the bowl ceased clumping, as if the dry, calm air of a clear morning had passed through the corner of the café.</p>\n<p>The bartender smiled from behind the counter, not even surprised by your conversation with an empty chair: in Porto-Vetro people were used to respecting other folks&#x27; talks with the past.</p>", "choices": [{"text": "Pay for the coffee and step out onto the pier, where the evening lanterns were already being lit", "target": "B07"}], "isEnding": false}, "B05": {"id": "B05", "title": "B05. The Forgotten Spine", "body": "<p>The bartender waved a hand: a visiting bookman had left the stitched leather spine yesterday, leaving orders to give it to the first person who brought a notebook with red markings. The binding was crafted in earnest—even, supple, without a single inscription, ready to receive the town&#x27;s fourteenth story.</p>\n<p>You slipped the find into your bag and stepped onto the wooden planking of the pier.</p>\n<p><em>(Item received: Fourteenth Spine)</em></p>", "choices": [{"text": "Walk along the wooden planking toward the harbor lanterns", "target": "B07"}], "isEnding": false}, "B06": {"id": "B06", "title": "B06. The Departing Ferry", "body": "<p>The white two-funneled ferry turned slowly at the entrance to the bay, leaving behind its stern a lace of foam the color of evening milk. You stood by the bollard and for the first time in three years watched its lights without bitterness—as if you had understood that no ship ever carries away anyone who has chosen to remain in town.</p>\n<p>Along the embankment, the first cast-iron lanterns flickered on.</p>", "choices": [{"text": "Walk slowly beneath the lighting harbor lanterns", "target": "B07"}], "isEnding": false}, "B07": {"id": "B07", "title": "B07. Harbor Lanterns", "body": "<p>The lamplighter with a long bamboo pole was lighting the gas jets along the pier, arguing all the while with a launch skipper about how many minutes late the evening tide was today. Above each flame, white night moths gathered at once, and the water in the harbor mirrored the yellow windows of the taverns.</p>\n<p>It was time to return from the pier into town before Don Aurelio bolted the workshop door.</p>", "choices": [{"text": "Stroll along the stone breakwater toward the way back into town", "target": "B08"}], "isEnding": false}, "B08": {"id": "B08", "title": "B08. Walk Along the Breakwater", "body": "<p>The stone breakwater still held the day&#x27;s warmth, and tiny shells snapped crisply underfoot. You squeezed the notebook in your hand: the red note <em>&quot;check on site&quot;</em> still jutted out in the margins like a stubborn splinter, yet it no longer felt like a verdict—more like a comical reminder of your own clumsiness.</p>\n<p>Around the corner of the tobacconist&#x27;s shop, the narrow entrance to Old Alley was already in sight.</p>", "choices": [{"text": "Follow Old Alley all the way to its dead end", "target": "B09"}], "isEnding": false}, "B09": {"id": "B09", "title": "B09. Turning into the Alley", "body": "<p>Warm light fell across the cobblestones of the dead end in a golden path, and from beneath the threshold drifted the scent of fresh wax, beeswax glue, and dry linen thread. Inside, someone was softly humming an old harbor song, tapping a spine into shape with a wooden mallet.</p>\n<p>You pushed the door open—Don Aurelio was already waiting for you at the workbench.</p>", "choices": [{"text": "Enter the workshop and lay the notebook on Don Aurelio's workbench", "target": "F01"}], "isEnding": false}, "C01": {"id": "C01", "title": "C01. Clock Tower Under a Dry Rain", "body": "<p>Over the little square by the clock tower hung a warm, windless stillness—and straight out of a clear sky, yellow paper bookmarks floated gently down onto the roof tiles and cobblestones like dry autumn leaves. The town had long ago adapted to this phenomenon: the baker wrapped hot flatbreads in them, customs officers had yellow strips sticking out of every pocket, and the old watchmaker sat by his threshold laughing as he recalled the famous mix-up with letters thirteen years ago.</p>\n<p>One smooth yellow bookmark drifted down onto your sleeve. You tucked it carefully into your notebook.</p>\n<p><em>(Item received: Yellow Bookmark of Rain)</em></p>", "choices": [{"text": "Catch a saffron sheet folded like an accordion and peer into its faded fibers", "target": "C02"}, {"text": "Walk over to the stone rim of the fountain, where something glinted in a crack between the stones", "target": "C03"}], "isEnding": false}, "C02": {"id": "C02", "title": "C02. The Falling Page", "body": "<p>You caught in your palm a saffron-colored sheet folded like an accordion, resembling a torn-out page. There were no letters on it, yet no sooner did you press it to your temple than you heard the distant rustle of conversation, the tap of heels on pavement, and someone&#x27;s clear laughter by the parapet—as if all of today&#x27;s paper rain had been stitched together from the town&#x27;s unfulfilled rendezvous.</p>\n<p>Nearby, in a wall niche, gleamed the unlocked mailbox of the old watchmaker.</p>", "choices": [{"text": "Slip the warm yellow page into your notebook as the memory of someone else's happy day", "target": "C04", "delta": 1}, {"text": "Peek into the watchmaker's open mailbox by the tower entrance", "target": "C05"}], "isEnding": false}, "C03": {"id": "C03", "title": "C03. Rim of the Fountain", "body": "<p>In a dry crevice on the sunny side of the rim, where the fountain&#x27;s spray never reached, lay a cracked copper obol—coated in the green patina of time, yet possessing a remarkably clear ring. You took out the coin and flipped it on your finger: according to an old Porto-Vetro belief, such an obol was left by the water by those who wished to buy themselves the right to one more chance.</p>\n<p>Nearby stood the watchmaker&#x27;s open mailbox and a faded wooden pillar with an old theater playbill.</p>\n<p><em>(Item received: Cracked Copper Obol)</em></p>", "choices": [{"text": "Peek into the watchmaker's mailbox, where a leather binding is peeking out", "target": "C05"}, {"text": "Walk over to the pillar and read the old playbill of a traveling theater", "target": "C06"}], "isEnding": false}, "C04": {"id": "C04", "title": "C04. Warmth of Another's Memory", "body": "<p>No sooner had the yellow sheet settled between the pages of your notebook than the red markings in the margins seemed to fade and stop stinging the eyes. In Porto-Vetro they said the memory of paper was kinder than human memory: it preserved not only mistakes, but the very possibility of starting a conversation anew.</p>\n<p>The paper rain over the square subsided, and in the sky above the rooftops curved a pale, dry rainbow.</p>", "choices": [{"text": "Step out from beneath the tower toward the tiled roofs under the dry rainbow", "target": "C07"}], "isEnding": false}, "C05": {"id": "C05", "title": "C05. The Watchmaker's Mailbox", "body": "<p>Inside the mailbox, instead of letters, lay a neat stitched leather spine—clean, smooth, without a single letter of text, accompanied by a note from the watchmaker: <em>&quot;For Don Aurelio—for the fourteenth volume.&quot;</em> You tucked the spine carefully into your bag: the bookbinder was clearly waiting for this exact piece for your notebook.</p>\n<p>One last yellow bookmark drifted down from above, and a pale rainbow appeared over the town.</p>\n<p><em>(Item received: Fourteenth Spine)</em></p>", "choices": [{"text": "Follow the rainbow with your eyes above the tiled roofs", "target": "C07"}], "isEnding": false}, "C06": {"id": "C06", "title": "C06. Playbill of a Traveling Theater", "body": "<p>The sun-bleached playbill announced that the traveling theater <em>The Golden Eye</em> had staged <em>The Book with the Wrong Page</em> here exactly thirteen years ago—and that every spectator had their ticket refunded at the exit if they promised to come to a different crossroads tomorrow. Someone had added at the bottom in chalk: <em>&quot;Ticket still valid.&quot;</em></p>\n<p>You smiled, and above the tower at that moment an evening rainbow began to glow.</p>", "choices": [{"text": "Turn toward the rooftops over which the dry rainbow was brightening", "target": "C07"}], "isEnding": false}, "C07": {"id": "C07", "title": "C07. Rainbow Over the Tiles", "body": "<p>A colorless golden rainbow arched from the clock tower straight to the distant lighthouse, like a weightless bridge of pollen and sea light. Housewives on the balconies immediately brought out freshly washed sheets to dry—everyone knew that under such a rainbow, laundry dried in ten minutes—while boys gathered yellow bookmarks from the pavement to kindle the stoves.</p>\n<p>From below, through open kitchen windows, drifted the aroma of roasted coffee and warm sweet bread.</p>", "choices": [{"text": "Walk through the quiet lanes, breathing in the evening scent of coffee from open windows", "target": "C08"}], "isEnding": false}, "C08": {"id": "C08", "title": "C08. Scent of Coffee from the Windows", "body": "<p>From every house in this lane came the clink of cups, quiet laughter, and the turning of pages—Porto-Vetro was having supper unhurriedly, like a town with nowhere left to be late. The red note <em>&quot;check on site&quot;</em> on your notebook now looked more like an amusing whim than a reproach.</p>\n<p>Ahead, the workshop window was already glowing at the very end of the dead end.</p>", "choices": [{"text": "Walk up to the warm window of the bindery shop at the end of the alley", "target": "C09"}], "isEnding": false}, "C09": {"id": "C09", "title": "C09. The Workshop Window", "body": "<p>Don Aurelio had already lit a tall wax candle and laid out his bone folder, awl, and brass ruler. Seeing you on the threshold, he merely raised an eyebrow slightly and nodded toward the stool by the workbench—as if you had returned right on the chime of that very tower clock.</p>\n<p>You opened the door and stepped into the quiet candlelight.</p>", "choices": [{"text": "Lay the notebook and your gathered finds on Don Aurelio's workbench", "target": "F01"}], "isEnding": false}, "E01": {"id": "E01", "title": "E01. Ending 1: The Fourteenth Volume on the Shelf", "body": "<p>Don Aurelio threaded the linen strand through a long needle, stitched the notebook with seven even stitches, and clamped it into the walnut press beneath the sewn fourteenth spine. When the press was released, a slender volume lay before you, smelling of wax and sea salt—the last in the long row of stories along this coast.</p>\n<p>The master placed the book on the high wooden shelf, and it shifted slightly on its own, making room at the edge of the timber—beside thirteen other volumes: detective case files, ship&#x27;s logs, love letters, and chronicles of storms, where every hero had once sought the truth or a ticket home. Not a single gilt letter appeared on the binding, yet everyone who took it in hand felt that the library of Porto-Vetro was finally complete.</p>", "choices": [], "isEnding": true}, "E02": {"id": "E02", "title": "E02. Ending 2: The Street Where They Turned in Time", "body": "<p>You closed your eyes and entrusted the binding to the very memory of ink—to all that quiet magic of Porto-Vetro that asks for no proof. Don Aurelio tied the final knot, and in that same second the wind outside the workshop window shifted: the tower bell chimed in reverse, the neighbor across the street swung open a shutter he had already latched, and the ginger cat unhurriedly leaped back onto the same stone bollard.</p>\n<p>Time stepped back by exactly five minutes—without thunder, without solemn fanfare. You walked out of the dead end into the warm dusk, turned onto the embankment, and already knew where to go next.</p>", "choices": [], "isEnding": true}, "E03": {"id": "E03", "title": "E03. Ending 3: Taste of the First Summer", "body": "<p>Don Aurelio uncorked the carafe and carefully let a drop of young Adriatic olive oil fall into the warm bookbinding glue. At once, a thick, sunlit scent of June groves drifted through the workshop—so alive that the notary, the café owner, and neighbors from the balconies peered through the doorway.</p>\n<p>That evening, the bindery never bolted its door: warm bread, bowls of greens, and that very carafe were set out on the workbench, while your notebook dried peacefully on the windowsill. In Porto-Vetro everyone knew that sometimes the best correction to the past is simply sharing a fresh supper with whoever happens to be nearby.</p>", "choices": [], "isEnding": true}, "E04": {"id": "E04", "title": "E04. Ending 4: Bookmark Between Yesterday and Tomorrow", "body": "<p>You did not sew the last page shut for good—instead, you slipped the smooth yellow bookmark from the paper rain onto the blank spread, nudging it slightly toward the upper corner. Don Aurelio nodded in approval: real books never end with the final period if space has been left inside them for a bookmark.</p>\n<p>You stepped out onto the embankment carrying the light binding under your arm, and each time the sea breeze stirred the yellow edge of paper, it seemed the whole story of Porto-Vetro could still continue from any point—if only you opened the page anew.</p>", "choices": [], "isEnding": true}, "E05": {"id": "E05", "title": "E05. Ending 5: Notebook with Margins", "body": "<p>You looked at the open press and suddenly realized you did not want to stitch the old pages into a clean copy. You thanked Don Aurelio and took the notebook just as it was—with scuffed cardboard, battered corners, and notes in red editorial pencil in the margins: <em>&quot;check on site.&quot;</em></p>\n<p>The master saw you to the threshold without the slightest reproach. On the way back through sleeping Porto-Vetro, you carried under your arm a light, living stack of sheets into which one could still paste a ticket, tear out a spare page, or jot down the price of anchovies in the margin right beside Lucia&#x27;s name.</p>", "choices": [], "isEnding": true}, "E06": {"id": "E06", "title": "E06. Ending 6: Payment for the Turn", "body": "<p>You laid the cracked copper obol on the oak workbench—the exact payment for the right to turn in time. Don Aurelio barely touched the coin, and it gave off a clear, lingering ring: outside the window the evening bell fell silent, and time in the harbor quietly stepped back half an hour. Without waiting for the glue to set beneath the press, you ran out of the alley toward the pier.</p>\n<p>The white two-funneled ferry stood at the wooden pier once more, and right by the gangplank, gazing out at the lights of the bay, stood Lucia with a small traveling bag in her hand—and she looked at you with that same earthly half-smile, as if you had still come running without a ticket and with glue-smudged fingers.</p>", "choices": [], "isEnding": true}, "F01": {"id": "F01", "title": "F01. Don Aurelio's Workbench", "body": "<p>Above the oak workbench, a wax candle burned steadily. The walnut press stood open, and beside the spool of linen thread lay your evening finds. Don Aurelio picked up the battered notebook with its red markings, stroked the frayed edge of the paper, and smiled beneath his gray mustache:</p>\n<p>&quot;The sheets are ready, the thread is waxed. Just keep in mind, neighbor: binding does not mend a character; it only stitches together neatly the mistakes a person has chosen to keep. What exactly shall we sew into this book today?&quot;</p>\n<p>Outside the window, the evening sea of Porto-Vetro lapped quietly—and it seemed the whole town held its breath, waiting for the final stitch.</p>", "choices": [{"text": "Take out the stitched fourteenth spine and bind your story onto the shelf beside the thirteen earlier volumes", "target": "E01", "req": ["fourteenth_spine"]}, {"text": "Trust the memory of ink and step out into the town, where second chances still wait around every corner", "target": "E02", "req": ["high_ink"]}, {"text": "Add a drop of young Adriatic olive oil to the bookbinding glue and share the taste of the first summer with the town", "target": "E03", "req": ["adriatic_oil"]}, {"text": "Slip the yellow bookmark of rain onto the last blank page, leaving the ending open for the reader", "target": "E04", "req": ["yellow_bookmark"]}, {"text": "Lay the cracked copper obol on the workbench in payment for the turn and hurry to the evening ferry", "target": "E06", "req": ["copper_obol"]}, {"text": "Leave the notebook unbound and carry it home with the old red editorial pencil marks in the margins", "target": "E05"}], "isEnding": false}, "N01": {"id": "N01", "title": "N01. Dead End of Old Alley", "body": "<p>At the very end of Old Alley in Porto-Vetro, where on Thursdays the air smells of roasted coffee, dried basil, and the salt of the surf, the workshop of the gray-haired bookbinder Don Aurelio had opened without any signboard at all. Inside stood a walnut press, the room smelled of linen glue and old paper, and on the shelves lay slender, untitled volumes—in which, as people in town said, they bound not the days that had already passed, but the ones in which someone had turned the corner in time.</p>\n<p>You laid your battered notebook on the workbench: in its margins, for three years now—ever since that very evening when you missed the ferry to Lucia by only five minutes—there had been notes written in red editorial pencil and the brief phrase <em>&quot;check on site.&quot;</em> Don Aurelio adjusted his spectacles on the tip of his nose, ran a finger along the loose spine, and said:</p>\n<p>&quot;The paper still remembers where you never arrived. Walk through the town before sunset and bring back whatever can hold the thread: a little freshness, a little weight, or at least a single borrowed page.&quot;</p>", "choices": [{"text": "Step out of the dead end onto the sunny square beneath the plane trees, taking the notebook with red edits along", "target": "N02"}], "isEnding": false}, "N02": {"id": "N02", "title": "N02. Square Beneath the Plane Trees", "body": "<p>On the square beneath the old plane trees, the town notary Señor Mateo stood by the fountain in his Sunday frock coat reading a letter from the capital—while the heels of his patent-leather shoes hovered exactly two fingers above the sun-warmed cobblestones. So as not to be blown out to sea by gusts of the mistral, the notary held onto a cast-iron bench with his left hand and carried a brass scale weight in his pocket, while passersby calmly drank lemonade and from time to time handed him papers to sign: &quot;Sign it in midair, Señor Mateo, while your handwriting is steadier.&quot;</p>\n<p>Seeing you, the notary cleared his throat in embarrassment, but could not manage to lower himself to the ground: a breeze nudged the tail of his frock coat toward the watchmaker&#x27;s shop.</p>", "choices": [{"text": "Calmly walk up, straighten the notary's coat tail, and wish him a pleasant flight without marveling at the miracle", "target": "N03", "delta": 1}, {"text": "Glance at the cobblestones beneath his heels, looking for an optical illusion or a shadow from the plane tree", "target": "N03"}], "isEnding": false}, "N03": {"id": "N03", "title": "N03. Crossroads of Three Scents", "body": "<p>Around the corner of the square, the bookbinder&#x27;s apprentice caught up with you and silently handed you a skein of sturdy waxed linen thread—without it, Don Aurelio never began a single binding. From the stone well, three familiar streets of Porto-Vetro branched out: from the first drifted the scent of warm olive oil and spices, from the second came strong coffee and the wet ropes of the pier, and above the third, by the clock tower, yellow paper slips drifted slowly in the dry golden air.</p>\n<p>Two hours remained until sunset, and each alley promised its own thread leading back to the old notebook.</p>\n<p><em>(Item received: Bookbinder&#x27;s Linen Thread)</em></p>", "choices": [{"text": "Turn into Señora Sofia's shop, where the scent of fresh olive oil is drifting from", "target": "A01"}, {"text": "Go down to the café on the pier, where that very ferry departed three years ago", "target": "B01"}, {"text": "Walk toward the clock tower, where yellow paper bookmarks are circling above the pavement", "target": "C01"}], "isEnding": false}, "COVER": {"id": "COVER", "title": "The Book Where Someone Turned in Time", "body": "<p>In Porto-Vetro, everyone is used to small miracles: the notary sometimes floats two inches above the cobblestones when in good spirits, and olive oil in the grocer&#x27;s cellar ages backward.</p>\n<p>Yet when an unmarked bookbinder&#x27;s shop opens at the end of the alley, stitching lost chapters of human lives with linen thread, the whole town brings him torn letters and unused tickets. In your hands lies a battered notebook marked in red pencil—and one evening to decide which turns belong in the binding.</p>", "choices": [{"text": "Step into the dead-end alley of Porto-Vetro", "target": "N01"}], "isEnding": false, "isCover": true}};
+const ITEM_TRIGGERS = {"N03": ["linen_thread"], "A03": ["adriatic_oil"], "A05": ["fourteenth_spine"], "A06": ["yellow_bookmark"], "B01": ["adriatic_oil"], "B03": ["copper_obol"], "B05": ["fourteenth_spine"], "C01": ["yellow_bookmark"], "C03": ["copper_obol"], "C05": ["fourteenth_spine"]};
+const STAT_NODES = new Set([]);
+const INIT_ITEMS = ["red_notebook"];
+const ENDINGS_KEY = "porto_vetro_alley_endings";
+const STAT_TYPE = "ink";
+const HIGH_KEY = "high_ink";
+const STAT_LABEL = "Ink Memory";
+const INV_LABEL = "Keepsakes";
+const ENDING_BADGE_TPL = "Ending unlocked ({found} of 6) • Steps: {steps}";
+const ENDINGS_PILL_TPL = "Endings: {found} / 6";
+const GENRE_LABEL = "Magical Realism";
+const BLURB_LABEL = "Blurb";
+const COVER_SRC = "cover_magicrealism.jpg";
+
+let state = {
+  current: 'COVER',
+  history: [],
+  items: new Set(INIT_ITEMS),
+  stat: 0,
+  steps: 0
+};
+
+function setLang(code) {
+  try { localStorage.setItem('library_lang', code); } catch {}
+}
+
+function loadEndings() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(ENDINGS_KEY) || '[]'));
+  } catch { return new Set(); }
+}
+
+function saveEnding(eid) {
+  const s = loadEndings();
+  s.add(eid);
+  try { localStorage.setItem(ENDINGS_KEY, JSON.stringify([...s])); } catch {}
+  return s;
+}
+
+function render() {
+  const node = NODES[state.current];
+  if (ITEM_TRIGGERS[state.current]) {
+    ITEM_TRIGGERS[state.current].forEach(it => state.items.add(it));
+  }
+
+  let endingsSet = loadEndings();
+  let endingBadge = '';
+  if (node.isEnding) {
+    endingsSet = saveEnding(node.id);
+    const msg = ENDING_BADGE_TPL.replace('{found}', endingsSet.size).replace('{steps}', state.steps);
+    endingBadge = `<div class="ending-badge">${msg}</div>`;
+  }
+
+  const statVal = STAT_TYPE === 'steps' ? state.steps : state.stat;
+  document.getElementById('stat-pill').textContent = `${STAT_LABEL}: ${statVal}`;
+  document.getElementById('items-pill').textContent = `${INV_LABEL}: ${state.items.size}`;
+  document.getElementById('endings-pill').textContent = ENDINGS_PILL_TPL.replace('{found}', endingsSet.size);
+  document.getElementById('back-btn').style.visibility = state.history.length ? 'visible' : 'hidden';
+
+  const visibleChoices = node.choices.filter(c => {
+    if (!c.req) return true;
+    return c.req.some(r => (HIGH_KEY && r === HIGH_KEY) ? state.stat >= 2 : state.items.has(r));
+  });
+
+  const choicesHtml = visibleChoices.map(c =>
+    `<button class="choice-btn" onclick="choose('${c.target}', ${c.delta || 0})">${c.text}</button>`
+  ).join('');
+
+  const headerHtml = node.isCover ? `
+    <div class="cover-wrap">
+      <img src="${COVER_SRC}" alt="${node.title}">
+      <div class="cover-title">
+        <div class="cover-subtitle">${GENRE_LABEL}</div>
+        <h1>${node.title}</h1>
+      </div>
+    </div>
+    <div class="blurb-label">${BLURB_LABEL}</div>
+  ` : `
+    ${endingBadge}
+    <h1>${node.title}</h1>
+  `;
+
+  document.getElementById('scene').innerHTML = `
+    ${headerHtml}
+    ${node.body}
+    <div class="choices">${choicesHtml}</div>
+  `;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function choose(target, extraDelta = 0) {
+  if (target === 'N01' && (NODES[state.current].isEnding || state.current === 'COVER' || state.current === 'TEA_BREAK')) {
+    restart();
+    return;
+  }
+  state.history.push({
+    current: state.current,
+    items: new Set(state.items),
+    stat: state.stat,
+    steps: state.steps
+  });
+  state.current = target;
+  if (target !== 'COVER' && target !== 'TEA_BREAK') {
+    state.steps += 1;
+  }
+  state.stat += extraDelta;
+  if (STAT_NODES.has(target)) {
+    state.stat += 1;
+  }
+  render();
+}
+
+function goBack() {
+  if (!state.history.length) return;
+  const prev = state.history.pop();
+  state.current = prev.current;
+  state.items = prev.items;
+  state.stat = prev.stat;
+  state.steps = prev.steps;
+  render();
+}
+
+function goCover() {
+  state = { current: 'COVER', history: [], items: new Set(INIT_ITEMS), stat: 0, steps: 0 };
+  render();
+}
+
+function restart() {
+  state = { current: 'N01', history: [], items: new Set(INIT_ITEMS), stat: 0, steps: 0 };
+  render();
+}
+
+render();
+</script>
+</body>
+</html>

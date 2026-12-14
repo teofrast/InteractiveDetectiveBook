@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Case of the Unreturned Key (Room IV) | Gothic Horror</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<meta name="description" content="In a quiet coastal hotel off-season, nobody raises their voice — they simply refuse to accept your room key at checkout. According to the ledger, you have occupied Room IV since November 1921.">
+<meta property="og:type" content="book">
+<meta property="og:title" content="The Case of the Unreturned Key (Room IV)">
+<meta property="og:description" content="In a quiet coastal hotel off-season, nobody raises their voice — they simply refuse to accept your room key at checkout. According to the ledger, you have occupied Room IV since November 1921.">
+<meta property="og:image" content="cover_gothic.jpg">
+<style>
+  :root {
+    --bg: #120e12;
+    --card: #1b151b;
+    --ink: #ebe0d6;
+    --muted: #9e8a98;
+    --accent: #c95b6b;
+    --border: #3a2a38;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    background: radial-gradient(ellipse at top, #1f1620 0%, #120e12 72%);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 740px; margin: 0 auto; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 12px; padding-bottom: 14px; margin-bottom: 22px;
+    border-bottom: 1px solid #3a2a38;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px; color: #9e8a98;
+  }
+  .brand { font-weight: 700; color: #ebe0d6; font-size: 15px; letter-spacing: 0.02em; }
+  .stats { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .pill {
+    background: #1b151b; border: 1px solid #3a2a38;
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .lang-switch {
+    display: inline-flex; gap: 3px; padding: 2px; border-radius: 999px;
+    border: 1px solid #3a2a38; font-size: 11px;
+  }
+  .lang-pill { padding: 2px 8px; border-radius: 999px; color: inherit; text-decoration: none; font-weight: 600; opacity: 0.75; }
+  .lang-pill:hover { opacity: 1; }
+  .lang-pill.active { background: var(--accent); color: #120e12; opacity: 1; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 32px 34px; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+  }
+  h1 {
+    margin-top: 0; font-size: 25px; line-height: 1.3; color: var(--ink);
+    border-bottom: 1px solid var(--border); padding-bottom: 12px;
+  }
+  p { margin: 0 0 15px; font-size: 18px; }
+  p.bullet { padding-left: 14px; }
+  ol { margin: 0 0 16px; padding-left: 24px; font-size: 17px; }
+  li { margin-bottom: 6px; }
+  .ending-badge {
+    display: inline-block; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 8px;
+  }
+  .choices {
+    margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--border);
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  button.choice-btn {
+    text-align: left; background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+    border-radius: 8px; padding: 13px 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 15px; line-height: 1.45; color: var(--ink); cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  button.choice-btn:hover {
+    background: var(--accent); border-color: var(--accent); color: #120e12;
+    transform: translateY(-1px);
+  }
+  .toolbar {
+    margin-top: 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px; color: #9e8a98;
+  }
+  .link-btn { background: none; border: none; color: inherit; cursor: pointer; padding: 4px 0; text-decoration: underline; }
+  .link-btn:hover { color: var(--accent); }
+  .cover-wrap {
+    position: relative; margin: -32px -34px 24px; border-radius: 12px 12px 0 0;
+    overflow: hidden; border-bottom: 1px solid var(--border);
+  }
+  .cover-wrap img { display: block; width: 100%; max-height: 460px; object-fit: cover; object-position: center 25%; }
+  .cover-title {
+    position: absolute; top: 0; left: 0; right: 0; padding: 26px 28px 38px;
+    background: linear-gradient(to bottom, rgba(18,14,18,0.86), transparent); color: #f2e7dd;
+  }
+  .cover-title h1 { margin: 0; padding: 0; border: none; color: #f2e7dd; font-size: 28px; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+  .cover-subtitle {
+    margin-top: 6px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #c95b6b;
+  }
+  .blurb-label {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 10px;
+  }
+  @media (max-width: 600px) {
+    .card { padding: 22px 18px; }
+    .cover-wrap { margin: -22px -18px 20px; }
+    .cover-title h1 { font-size: 22px; }
+    p { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">The Case of the Unreturned Key (Room IV)</div>
+    <div class="stats">
+      <span class="pill" id="stat-pill"></span>
+      <span class="pill" id="items-pill"></span>
+      <span class="pill" id="endings-pill"></span>
+      <nav class="lang-switch" aria-label="Language"><a class="lang-pill active" href="gothic.html" onclick="setLang('en')">EN</a><a class="lang-pill" href="ru/gothic.html" onclick="setLang('ru')">RU</a><a class="lang-pill" href="uk/gothic.html" onclick="setLang('uk')">UK</a></nav>
+    </div>
+  </header>
+
+  <main class="card" id="scene"></main>
+
+  <div class="toolbar">
+    <a class="link-btn" href="index.html">← Library</a>
+    <button class="link-btn" id="back-btn" onclick="goBack()">← Step back</button>
+    <button class="link-btn" onclick="goCover()">Cover & Blurb</button>
+    <button class="link-btn" onclick="restart()">Restart</button>
+  </div>
+</div>
+
+<script>
+const NODES = {"A01": {"id": "A01", "title": "A01. Mr. Pratt's Counting-House", "body": "<p>The narrow room behind the reception desk smelled of old paste, dry parchment, and the faint sulfurous tang of a gas lamp. The accountant, Mr. Pratt—a man with unnaturally protuberant, unblinking eyes—sat at a high clerk&#x27;s desk amid stacks of gray ledgers.</p>\n<p>&quot;Ah, Number Four,&quot; he said in a rasping voice, without looking up from his columns of figures. &quot;Come in. We have just finished reconciling your October shoal-observation statements.&quot;</p>\n<p>Two objects lay at the edge of the desk: a stitched sheaf of yellow receipts and a long rolled sheet ruled with astronomical notations.</p>", "choices": [{"text": "Demand to see the receipts for seven years of residence and inspect the signatures", "target": "A02"}, {"text": "Unroll the long sheet of astronomical and tidal tables", "target": "A03"}], "isEnding": false}, "A02": {"id": "A02", "title": "A02. The Laundry Receipt", "body": "<p>Pratt handed me the sheaf of yellow slips without protest. They were hotel laundry bills, filed in strict chronological order from November 1921 up to last evening. Every line bore the same entry: <em>&quot;Bedsheets, two shirts, removal of salt crust from cuffs.&quot;</em></p>\n<p>My sense of unreality deepened when I noticed my own abbreviated signature in the lower corner of each receipt. I slipped the top form into my pocket as material evidence: no provincial swindler could have forged a hundred signatures while accounting for the gradual shift in letter slant over seven years.</p>\n<p><em>(Clue obtained: <strong>Laundry Receipt (1921–1928)</strong>)</em></p>", "choices": [{"text": "Acknowledge the resemblance in handwriting and ask who settled these bills previously (+1 Registry Entry)", "target": "A04", "delta": 1}, {"text": "Push the bills aside and turn to the tide tables on Pratt's desk", "target": "A05"}], "isEnding": false}, "A03": {"id": "A03", "title": "A03. Table of Impossible Tides", "body": "<p>Unrolling the sheet, I felt a chill of professional bewilderment from the very first lines. As a cartographer, I knew the laws of lunar phases; yet here the columns of ebb and flow defied all celestial mechanics. The intervals between high water were not twelve hours, but forty-seven minutes, and the margin notes read <em>&quot;Deep ebb; exposure of the third step.&quot;</em></p>\n<p>&quot;Those are your own calculations, sir,&quot; Pratt remarked with icy composure. &quot;You draw them up every autumn before going down to the shore.&quot;</p>\n<p>I rolled the heavy parchment and tucked it inside my coat. It appeared this entire establishment rested not upon common extortion, but upon some perverse schedule of the bay itself.</p>\n<p><em>(Clue obtained: <strong>Table of Impossible Tides</strong>)</em></p>", "choices": [{"text": "Question Pratt about what exactly occurs on the \"third step\" at low tide", "target": "A04"}, {"text": "Step into the archive corridor and inspect the old guest registers prior to 1921", "target": "A05"}], "isEnding": false}, "A04": {"id": "A04", "title": "A04. The Observer's Column", "body": "<p>&quot;You see, sir,&quot; Pratt said, raising his fixed gaze to me for the first time, &quot;the hotel does not stand here for tourists. In November the road always goes underwater, and the train stops only on signal. You yourself were hired in 1921 to keep record of what remains on the shoal when the sea recedes farther than it ought.&quot;</p>\n<p>I felt the dry paper dust thicken in my throat. There was neither malice nor any wish to frighten in the accountant&#x27;s words—only a chillingly mundane statement of official duty.</p>", "choices": [{"text": "Try to recall why you came to these parts at all (+1 Registry Entry)", "target": "A06", "delta": 1}, {"text": "Break off the conversation and examine the side cabinet holding the letter archive", "target": "A07"}], "isEnding": false}, "A05": {"id": "A05", "title": "A05. Ledgers Before 1921", "body": "<p>At the back of the office stood an oak shelving unit holding the earlier registration volumes. Leafing through the 1918–1920 ledger, I was relieved not to find my name there. The entire seven-year record began strictly on a single date: November 14, 1921.</p>\n<p>Yet on the final leaf of the old volume, just before the transition to the new seven-year span, someone had pasted a clipping from a maritime gazette about a geographer who had vanished along these coasts—and the date of the notice had been scraped away with a razor.</p>", "choices": [{"text": "Return to Pratt's desk and examine the current ledger", "target": "A06"}, {"text": "Leave the counting-house by the rear corridor leading toward the old wing", "target": "A08"}], "isEnding": false}, "A06": {"id": "A06", "title": "A06. The Unclosed Line", "body": "<p>Pratt turned the open page of the current year toward me. In the column for yesterday&#x27;s date stood a neat blank line awaiting my signature.</p>\n<p>&quot;We have no need of your money, sir,&quot; the accountant said quietly. &quot;We need a closed ledger. Until the observer in Room Four records the night ebb, the watch is not deemed complete, and your key remains in force.&quot;</p>\n<p>Beyond the office window, in the thickening fog, a distant bell on the headland tolled dully.</p>", "choices": [{"text": "Look inside the office's side cabinet before returning to the lobby", "target": "A07"}, {"text": "Exit the archive into the rear corridor toward the main staircase", "target": "A08"}], "isEnding": false}, "A07": {"id": "A07", "title": "A07. Scent of Old Ink", "body": "<p>Inside the side cabinet lay nothing but empty bottles of iron-gall ink and a bundle of unsealed, unstamped envelopes addressed to the capital. On one of them, at the very bottom, showed the half-faded postmark of Porto-Vetro—a distant southern bay to which, by all appearances, these letters had never been dispatched.</p>\n<p>Little more than an hour remained until the morning train, and the silence inside the hotel was growing ever more viscous.</p>", "choices": [{"text": "Return to the main lobby of the *Salt Lighthouse*", "target": "M01"}], "isEnding": false}, "A08": {"id": "A08", "title": "A08. The Rear Corridor", "body": "<p>The narrow corridor behind the counting-house led past the blind doors of storerooms back toward the main staircase. Here the floorboards gave beneath my feet with a dull, sodden creak, as though not earth but the stagnant water of the bay lapped beneath the planks.</p>\n<p>In the lobby, Mr. Corwin&#x27;s even footsteps could already be heard. It was time to decide precisely how to break free of this polite trap.</p>", "choices": [{"text": "Enter the main lobby where Mr. Corwin is waiting", "target": "M01"}], "isEnding": false}, "B01": {"id": "B01", "title": "B01. Second Inspection of Room IV", "body": "<p>Returning to the second floor, I locked the door from within and surveyed the room in daylight. Yesterday&#x27;s cramped proportions seemed even more unnatural: the angle between the north wall and the window was distinctly more acute than a right angle, though from outside the building appeared rectangular.</p>\n<p>The room held only a tall wardrobe of dark oak and a narrow writing desk covered in worn green baize. Along the windowsill lay a thin rim of dried sea salt, though I remembered clearly that I had not opened the casement.</p>", "choices": [{"text": "Open the oak wardrobe and inspect its contents", "target": "B02"}, {"text": "Search the drawers of the writing desk and the space behind it", "target": "B03"}], "isEnding": false}, "B02": {"id": "B02", "title": "B02. Someone Else's Clothes to My Measure", "body": "<p>Throwing open the wardrobe doors, I felt my first truly cold prickle of alarm. On the hangers hung three threadbare wool suits of my exact height and cut, a pair of worn-down boots stained with whitish rims of sea salt, and an old mackintosh.</p>\n<p>In the breast pocket of one jacket my fingers found a yellow paper folded in quarters. It was a <strong>laundry receipt</strong> spanning seven years—since November 1921—neatly fastened with a brass pin. From the garments rose a faint yet unmistakable odor of ozone and deep-water silt.</p>\n<p><em>(Clue obtained: <strong>Laundry Receipt (1921–1928)</strong>)</em></p>", "choices": [{"text": "Try on the old mackintosh, yielding involuntarily to the sensation that it truly belongs to you (+1 Registry Entry)", "target": "B04", "delta": 1}, {"text": "Shut the wardrobe and immediately inspect the writing desk", "target": "B03"}], "isEnding": false}, "B03": {"id": "B03", "title": "B03. The Secret Desk Drawer", "body": "<p>The writing desk proved empty, save for an old red editorial pencil and a phial of dried ink. Yet upon pulling the top drawer all the way out, I felt a narrow wooden latch behind its back panel.</p>\n<p>Inside the concealed compartment lay a thick notebook bound in black buckram, its first page roughly torn out. The <strong>torn page</strong> itself lay on top, folded into a triangle. In my own hand it bore the words: <em>&quot;November 14, 1921. I have agreed to stay one week to sketch the shoal. Above all, do not go down to the water after moonset.&quot;</em></p>\n<p><em>(Clue obtained: <strong>Torn Diary Page</strong>)</em></p>", "choices": [{"text": "Read the following leaves of the notebook to learn what happened after 1921", "target": "B04"}, {"text": "Step into the corridor and catch up with the maid whose footsteps just rustled outside the door", "target": "B05"}], "isEnding": false}, "B04": {"id": "B04", "title": "B04. Handwriting of Seven Years", "body": "<p>I turned several pages of the notebook. The entries for 1922, 1923, and 1925 were brief, dry, and morbidly matter-of-fact: <em>&quot;Ebb shifted by seventeen minutes,&quot; &quot;Lower step appeared in the fog,&quot; &quot;Corwin replaced the candles in the cellar again.&quot;</em></p>\n<p>With each year the handwriting grew ever more uniform and impersonal, as though the hand were ceasing to belong to a living man. The final entry was dated yesterday—three hours before I had supposedly arrived at the hotel in a carriage for the first time.</p>", "choices": [{"text": "Go out onto the landing and speak with the maid Agatha", "target": "B05"}, {"text": "Climb the narrow stairs to the attic above Room IV", "target": "B06"}], "isEnding": false}, "B05": {"id": "B05", "title": "B05. The Maid in the Corridor", "body": "<p>On the narrow landing by the linen closet stood the maid Agatha—an elderly woman with a pale face that looked as though it had been steeped in brine. She was folding fresh sheets into a basket, from which drifted that same bitter scent of iodine.</p>\n<p>&quot;Excuse me, Agatha,&quot; I said, striving to keep my tone calm. &quot;Do you truly remember me from 1921?&quot;</p>\n<p>She froze, not lifting her eyes from the linen.</p>\n<p>&quot;I change your bed every Tuesday, sir. And every November you wake and ask when the train leaves. Nothing new. Only do not go into Number Four after midnight—we do not enter there ourselves when the water retreats too far.&quot;</p>", "choices": [{"text": "Involuntarily agree with her advice not to enter Number Four after midnight and climb up to the attic (+1 Registry Entry)", "target": "B06", "delta": 1}, {"text": "Ask Agatha whether she still has her copy of yesterday's train schedule", "target": "B07"}], "isEnding": false}, "B06": {"id": "B06", "title": "B06. The Attic Above Number Four", "body": "<p>A narrow ladder led directly beneath the slate roof. The attic held none of the usual lumber—only old brass sextants, bundles of nautical charts, and a long worktable beside a dormer window overlooking the black bay.</p>\n<p>Stepping up to the glass, I went rigid. From up here, the shoreline appeared unnaturally curved, and beneath the turbid water right by the hotel&#x27;s foundation, regular rows of stone steps could be discerned descending into the dark. On the table lay a <strong>table of impossible tides</strong>, filled with calculations up to the year 1935.</p>\n<p><em>(Clue obtained: <strong>Table of Impossible Tides</strong>)</em></p>", "choices": [{"text": "Go back down to the corridor and question Agatha about the train", "target": "B07"}, {"text": "Descend the back stairs directly to the lobby door", "target": "B08"}], "isEnding": false}, "B07": {"id": "B07", "title": "B07. Yesterday's Ticket", "body": "<p>Agatha silently pointed to an old sideboard at the end of the corridor where guests left unwanted travel odds and ends. There, weighed down by a brass candlestick, lay a neatly punched <strong>morning train ticket</strong>—bearing yesterday&#x27;s date and the very same series number as the ticket in my pocket, only its paper had long since yellowed at the edges.</p>\n<p>&quot;The train runs, sir,&quot; the maid said quietly, starting down the stairs. &quot;But those who have gone down to the shoal seldom reach the platform in time.&quot;</p>\n<p><em>(Clue obtained: <strong>Yesterday&#x27;s Morning Train Ticket</strong>)</em></p>", "choices": [{"text": "Go down to the main lobby of the *Salt Lighthouse*", "target": "M01"}], "isEnding": false}, "B08": {"id": "B08", "title": "B08. Creak of the Back Stairs", "body": "<p>I descended the narrow spiral servants&#x27; staircase. The air here was cold and damp as a coastal vault, while from the direction of the lobby came the measured ticking of the clock that had stopped—running once more, though it seemed to me in reverse.</p>\n<p>Less than an hour remained until the train&#x27;s departure, and Mr. Corwin was already waiting below.</p>", "choices": [{"text": "Enter the main lobby of the *Salt Lighthouse*", "target": "M01"}], "isEnding": false}, "C01": {"id": "C01", "title": "C01. The Stone Kitchen", "body": "<p>Passing beneath a low archway behind the stairs, I entered a spacious yet deserted hotel kitchen. Peat barely smoldered in the cast-iron range, while copper coffeepots and a wooden crate of provisions stood upon an oak table.</p>\n<p>Set apart from the crate stood a green tin bearing a foreign label—<em>&quot;Porto-Vetro, First Press, Adriatic&quot;</em>—as though some sailor had carried it here from a distant southern shore, far from these leaden northern fogs. At the far end of the kitchen, a heavy oak door opened directly onto a stone terrace above the black bay.</p>", "choices": [{"text": "Search the kitchen and take the tin of foreign oil just in case", "target": "C02"}, {"text": "Push open the terrace door at once and look out over the bay's shore", "target": "C03"}], "isEnding": false}, "C02": {"id": "C02", "title": "C02. The Tin from the Adriatic", "body": "<p>I pried open the tin&#x27;s lid. Inside was indeed thick, golden Adriatic olive oil—utterly alive and warm in scent, in sharp contrast to the dead odor of the salt flats. At the bottom of the crate beneath the tin lay a stitched master <strong>laundry receipt</strong> for 1921–1928, made out in my surname.</p>\n<p>Taking the small tin of oil with me, I headed for the door onto the shore.</p>\n<p><em>(Clues obtained: <strong>Tin of Adriatic Olive Oil</strong> and <strong>Laundry Receipt (1921–1928)</strong>)</em></p>", "choices": [{"text": "Step out onto the stone terrace above the black bay", "target": "C03"}, {"text": "Look into the cellar beneath the kitchen, from which a dry draft is blowing", "target": "C04"}], "isEnding": false}, "C03": {"id": "C03", "title": "C03. The Impossible Ebb", "body": "<p>No sooner had I stepped onto the terrace than a sense of geographical error seized me. Last evening the water had lapped against the very base of the wall; now the sea had retreated nearly half a mile, exposing a dead-flat bottom blackened with silt, without a single shell or strand of kelp.</p>\n<p>Along the wet basalt, vanishing straight into the gray fog, ran a series of broad steps carved into the stone. They could not have belonged to a pier—their pitch and tread were proportioned for something far more massive and deliberate than a man.</p>", "choices": [{"text": "Descend several steps to the edge of the ebb to measure their tread (+1 Registry Entry)", "target": "C05", "delta": 1}, {"text": "Inspect the old wooden cellar beneath the hotel terrace", "target": "C04"}], "isEnding": false}, "C04": {"id": "C04", "title": "C04. The Observer's Cellar", "body": "<p>In the stone cellar beneath the terrace, amid empty casks, stood a field easel and a tin box of surveying instruments—my own, only of an older pattern I had used seven years ago.</p>\n<p>Upon the lid of the box lay a rolled <strong>table of impossible tides</strong>, and beside it a crumpled yet untorn <strong>morning train ticket</strong> from yesterday, with the date cut away.</p>\n<p><em>(Clues obtained: <strong>Table of Impossible Tides</strong> and <strong>Yesterday&#x27;s Morning Train Ticket</strong>)</em></p>", "choices": [{"text": "Leave the cellar for the basalt steps on the shoal", "target": "C05"}, {"text": "Check the old road leading from the shore toward the railway station", "target": "C06"}], "isEnding": false}, "C05": {"id": "C05", "title": "C05. The Third Step", "body": "<p>On the third basalt step, half filmed over with salt, lay a sodden leather binding. Inside, only a single leaf had survived—a <strong>torn diary page</strong>, covered in my handwriting: <em>&quot;November 14, 1921. I have agreed to stay a week, and I no longer argue with Corwin. If one does not leave before nine, the ebb itself will close the road over the pass.&quot;</em></p>\n<p>From the fog in the direction of the retreated sea came a low, drawn-out sound—less like surf than the slow shifting of an immense mass beneath the silt.</p>\n<p><em>(Clue obtained: <strong>Torn Diary Page</strong>)</em></p>", "choices": [{"text": "Climb quickly back to the shore and check the road to the railway station", "target": "C06"}, {"text": "Return to the hotel through the seaside wicket gate", "target": "C07"}], "isEnding": false}, "C06": {"id": "C06", "title": "C06. Road in the Fog", "body": "<p>Skirting the hotel on its western side, I reached the old barrier by the country lane. The road by which the carriage had brought me last night did indeed exist, yet the iron gate in the stone wall was jammed fast with salt and rust, and beyond in the white mist the tall arm of a railway semaphore could be dimly made out.</p>\n<p>Forty minutes remained until the morning train. Yet to leave without one last look at the registration book in the lobby felt strangely wrong—like leaving behind an unclosed portion of one&#x27;s own name.</p>", "choices": [{"text": "Admit that the dry hotel lobby feels safer than this fog by the semaphore (+1 Registry Entry)", "target": "C07", "delta": 1}, {"text": "Return to the hotel's side door to collect your belongings and key", "target": "C08"}], "isEnding": false}, "C07": {"id": "C07", "title": "C07. The Salt Gate", "body": "<p>At the side door I was met by the faint clinking of table silver—judging by the sound, breakfast was already being laid in the lobby, though I had seen no other guests all morning. Fog pressed flush against the panes, turning the light of the gas jets into turbid yellow blurs.</p>\n<p>It was time to step inside and bring this strange affair to a close.</p>", "choices": [{"text": "Enter the main lobby of the *Salt Lighthouse*", "target": "M01"}], "isEnding": false}, "C08": {"id": "C08", "title": "C08. Return Beneath the Roof", "body": "<p>The raw cold of the shoal chilled me to the bone. Stepping back into the hotel corridor, I felt a strange, almost painful relief at its dry warmth and the scent of old paper—as though the house truly were the sole familiar refuge for many miles around.</p>\n<p>Mr. Corwin already stood behind his counter with the leather-bound book open before him.</p>", "choices": [{"text": "Approach the reception counter in the main lobby", "target": "M01"}], "isEnding": false}, "E01": {"id": "E01", "title": "E01. Ending: The Settled Account", "body": "<p>I laid the yellow laundry receipt upon the polished counter, wrote out a bank draft for the exact sum of the seven-year account, and placed beside it a token copper coin for the archive fee.</p>\n<p>Mr. Pratt received the papers with care, stamped the form with a dry violet seal reading &quot;PAID IN FULL,&quot; and for the first time all morning bowed slightly—as though fulfilling an obligatory formal rite closing a fiscal period.</p>\n<p>&quot;Thank you, sir. The account for Number Four is closed. You may collect your old luggage from the storeroom.&quot;</p>\n<p>When Corwin brought out a dusty leather valise bearing my initials in the style of 1921, inside lay only a bundle of unpublished charts of this bay and a note written in my hand: <em>&quot;I remain of my own free will. It is quieter here than in the capital.&quot;</em> I took the key back and calmly climbed to the second floor—the train departed without me.</p>", "choices": [{"text": "Begin a new entry from the evening of November 14", "target": "N01"}], "isEnding": true}, "E02": {"id": "E02", "title": "E02. Ending: Departure Without the Key", "body": "<p>I flung the heavy brass key `IV` onto the wooden counter—the sound rang out like a gunshot in the dead silence of the lobby—and, without waiting for Corwin&#x27;s reply, shoved open the front door into the fog.</p>\n<p>No one gave chase. Only the porter&#x27;s even, polite voice followed at my back: <em>&quot;A pleasant journey, sir. Your room will remain yours until next November.&quot;</em> Running half a mile along the wet country lane, I managed to leap onto the footboard of the departing morning train.</p>\n<p>Only in the warm carriage, when the conductor asked for my ticket and I thrust my hand into my deep coat pocket, did my fingers strike heavy, cold metal damp with salt. Resting upon my knees once more lay the brass key marked with the Roman numeral `IV`.</p>", "choices": [{"text": "Begin a new entry from the evening of November 14", "target": "N01"}], "isEnding": true}, "E03": {"id": "E03", "title": "E03. Ending: The Torn Chapter", "body": "<p>I placed the torn page dated November 1921 before Corwin, struck a bold line through it with the steel pen from the counter, and slammed shut the thick registration book.</p>\n<p>At that very instant every gas jet in the lobby flickered and went out together. The scent of wax and paper vanished, giving way to a raw draft. When my eyes adjusted to the gray daylight filtering through a broken window, neither Corwin, nor Pratt, nor Agatha&#x27;s fresh sheets remained in the hall.</p>\n<p>I stood in the middle of an abandoned coastal hotel with fallen plaster and rotted floorboards, empty—to judge by the moss on the counter—for at least ten years. Only a damp notebook with a single torn page remained in my hands, and behind me sounded the ordinary, unremarkable morning surf.</p>", "choices": [{"text": "Begin a new entry from the evening of November 14", "target": "N01"}], "isEnding": true}, "E04": {"id": "E04", "title": "E04. Ending: The Ebb Table", "body": "<p>Comparing the rolled tide table against the fallen needle of the barometer, I understood: in seven minutes it was not the third, but the seventh—the lowest—step of the basalt staircase that would lie exposed, an event occurring once in seven years. It was precisely to record this that I had been kept in Room Four.</p>\n<p>I did not argue with Corwin. Taking my surveying notebook, I stepped out onto the stone terrace and descended toward the black, wet silt. There, where the sea had withdrawn beyond the horizon, cyclopean basalt arches rose from the water, carved with constellations unknown to me.</p>\n<p>As I drew out my pencil and began sketching the proportions of the stone with cold precision, the lighthouse lantern of the hotel softly kindled on the shore behind me—the staff were calmly waiting for me to finish my report.</p>", "choices": [{"text": "Begin a new entry from the evening of November 14", "target": "N01"}], "isEnding": true}, "E05": {"id": "E05", "title": "E05. Ending: The Morning Express", "body": "<p>Without entering into a pointless dispute with the archivists, I slipped out through the side door toward the lane running along the shore to the embankment. The iron latch of the outer gate yielded to a thrust of my boot and the salt damp, and after a quarter-hour&#x27;s run through the fog I reached the semaphore at the exact moment the locomotive of the morning express sent up a plume of white steam.</p>\n<p>Inside the carriage, catching my breath, I presented my return ticket to the conductor—and to my relief received the dry, indifferent nod of an ordinary railway servant who knew nothing of any tides.</p>\n<p>Past the window glided the black salt flats and the stone silhouette of the <em>Salt Lighthouse</em>. I crossed the name of that shore out of my notebook, firmly resolved henceforth to lodge only in places with no cellars beside the water.</p>", "choices": [{"text": "Begin a new entry from the evening of November 14", "target": "N01"}], "isEnding": true}, "E06": {"id": "E06", "title": "E06. Ending: Seventh Year in the Column", "body": "<p>Too many of my own signatures already stared back at me from the pages of that archive. Arguing against polite certainty had become futile. I picked up the steel pen, dipped it into the inkwell, and without a tremor in my hand inscribed my name in the final column for November 1928.</p>\n<p>Mr. Corwin exhaled in relief—for the first time in all this time, human weariness sounded in his voice. He removed his dark porter&#x27;s frock coat, laid it neatly across the counter, and handed me a ring of keys for every room except the fourth.</p>\n<p>&quot;My watch is over, sir. Now it is your turn to receive guests in the storm.&quot;</p>\n<p>When darkness fell once more outside the windows and cold November rain beat against the roof, I took my place behind the polished counter, awaiting the next traveler who would knock at the door and ask for a room for a single night.</p>", "choices": [{"text": "Begin a new entry from the evening of November 14", "target": "N01"}], "isEnding": true}, "M01": {"id": "M01", "title": "M01. The Lobby at Eight-Thirty", "body": "<p>In the lobby of the <em>Salt Lighthouse</em>, every gas jet burned, making the polished wood of the counter gleam like dull amber. The wall clock stood at precisely eight-thirty—thirty minutes remained until the morning train.</p>\n<p>Mr. Corwin stood motionless behind the desk; beside him, arms folded across his chest, the accountant Pratt kept silent, while at the foot of the stairs showed the pale silhouette of the maid Agatha. They did not bar my way to the doors—there was no need, so long as the heavy brass key bearing the Roman numeral `IV` rested in my pocket.</p>\n<p>&quot;Have you gathered your papers, sir?&quot; Corwin inquired with a gentle, almost paternal courtesy. &quot;Your line in the register is still open.&quot;</p>", "choices": [{"text": "Confess that there is far too much of your own handwriting in their archive (+1 Registry Entry)", "target": "M02", "delta": 1}, {"text": "Demand a final settlement and lay out upon the counter what you have found", "target": "M02"}], "isEnding": false}, "M02": {"id": "M02", "title": "M02. The Barometer's Second Hand", "body": "<p>The needle of the barometer above the counter suddenly quivered and crept downward past the red mark labeled &quot;Storm,&quot; though not a single shrub stirred outside. From the bay, through the closed shutters, seeped the heavy, wet murmur of retreating water.</p>\n<p>&quot;The ebb is unusually deep today,&quot; Mr. Pratt observed imperturbably, adjusting his spectacles. &quot;The bay awaits the observer&#x27;s entry. And the train, to be sure, runs every day… provided the track is not silted over.&quot;</p>\n<p>Corwin placed a steel pen upon the leather binding of the register. The choice remained mine—and upon it depended which reality I would acknowledge as genuine.</p>", "choices": [{"text": "Carefully cross-check the open page of the register against your clues before the final step", "target": "M03"}, {"text": "Proceed at once to the final decision at the reception desk", "target": "M04"}], "isEnding": false}, "M03": {"id": "M03", "title": "M03. Between Two Dates", "body": "<p>I leaned over the open registration book. On the left-hand page stood November 1921; on the right, today&#x27;s date, November 15, 1928. Between them there was not a single gap, not a single unfamiliar name—as though the entire hotel had existed for seven years solely for one guest in Room Four.</p>\n<p>Remarkably, fear was gradually giving way to a strange, chilling clarity. Whether it was a conspiracy, a lapse of reason, or an ancient coastal order that ignored the calendar, it fell to me to close this column.</p>", "choices": [{"text": "Take the final step and decide the fate of Key IV", "target": "M04"}], "isEnding": false}, "M04": {"id": "M04", "title": "M04. The Case of the Unreturned Key", "body": "<p>Outside in the salt mist sounded the distant, muffled whistle of the approaching train. Mr. Corwin did not stir; he merely nudged the brass inkwell slightly closer to me.</p>", "choices": [{"text": "Lay the laundry receipt on the counter, pay the seven-year bill, and demand the archive be closed", "target": "E01", "req": ["laundry_bill"]}, {"text": "Toss the brass key onto the counter, fling open the door, and walk to the station without a single signature", "target": "E02"}, {"text": "Produce the torn page bearing your own signature and strike through the first entry in the book", "target": "E03", "req": ["torn_page"]}, {"text": "Compare the tide table with the barometer and descend the basalt steps into the ebb", "target": "E04", "req": ["tide_table"]}, {"text": "Slip out through the side exit toward the embankment and catch the morning express", "target": "E05", "req": ["train_ticket", "olive_tin"]}, {"text": "Silently take the pen and sign the final column for the seventh year of observation", "target": "E06", "req": ["high_registry"]}], "isEnding": false}, "N01": {"id": "N01", "title": "N01. Arrival in the Storm (November 14)", "body": "<p>I must record these events with utmost precision while memory still holds the sequence of facts. On the evening of November 14, when the coastal road beyond the salt flats finally went underwater, my carriage set me down at the stone hotel <em>Salt Lighthouse</em>. The establishment looked deserted, save for a dim gas jet above the threshold and the heavy odor of iodine permeating the very lime of the walls.</p>\n<p>The night porter, Mr. Corwin—a spare man in an impeccable dark frock coat, with eyes devoid of any trace of fatigue—handed me without unnecessary words a heavy brass key marked with the Roman numeral `IV`. The room on the second floor proved dry, though disproportionately narrow; the pendulum of the wall clock had been stopped at precisely half past three. Checking the return ticket in my pocket for the morning express to the capital, I lay down to sleep beneath the measured, almost rhythmic drone of the tide.</p>", "choices": [{"text": "Go down to the lobby in the morning to turn in the key and set out for the station", "target": "N02"}], "isEnding": false}, "N02": {"id": "N02", "title": "N02. Refusal at the Reception Desk", "body": "<p>The morning of November 15 broke gray, with a motionless veil of salt fog beyond the narrow lancet windows. Coming down to the lobby at seven o&#x27;clock sharp, I placed the brass key `IV` upon the polished counter and asked for my bill for one night.</p>\n<p>Mr. Corwin did not even touch the key. He neatly turned a thick leather-bound register toward me and pointed a pale finger at a line near the bottom of the page.</p>\n<p>&quot;I beg your pardon, sir, but with all due respect we cannot accept the key until the account is settled. According to our ledger, you have occupied Room Four continuously since November 1921.&quot;</p>\n<p>I peered at the faded ink. Opposite the date `14.11.1921` did indeed stand my surname—written in a hand frighteningly close to my own, though seven years ago I had never set foot in these latitudes. Above the counter, in the silence, only the barometer ticked.</p>", "choices": [{"text": "Doubt your own memory and ask him to clarify what exactly the debt consists of (+1 Registry Entry)", "target": "N03", "delta": 1}, {"text": "Coldly declare it a forgery and demand to inspect the hotel archive at once", "target": "N03"}], "isEnding": false}, "N03": {"id": "N03", "title": "N03. Three Lines of Inquiry", "body": "<p>Corwin replied with that imperturbable, almost academic courtesy which alarms more deeply than an open threat:</p>\n<p>&quot;No misunderstanding, sir. Perhaps the recent storm brought on another brief lapse of memory—you yourself asked in 1924 not to be troubled with unnecessary reminders. The morning train departs in three hours. Until then, you are quite free to inspect your own papers.&quot;</p>\n<p>Such assurance could not rest upon mere servants&#x27; trickery. Mechanically slipping the unaccepted brass key `IV` back into my coat pocket, I realized I must either find material refutation in the accountant&#x27;s office, search my own room for planted belongings, or go down through the kitchen to the shore to see whether a road to the station existed at all.</p>", "choices": [{"text": "Enter Mr. Pratt's counting-house and examine the archival ledgers for 1921–1928", "target": "A01"}, {"text": "Return to Room IV and thoroughly search the wardrobe and writing desk", "target": "B01"}, {"text": "Go down through the kitchen to the black bay and check the hour of the morning ebb", "target": "C01"}], "isEnding": false}, "COVER": {"id": "COVER", "title": "The Case of the Unreturned Key (Room IV)", "body": "<p>On a rainy autumn evening in a desolate seaside hotel, no one raises their voice or hides in the cellar—they simply refuse, with impeccable politeness, to accept your key at checkout. According to the hotel&#x27;s archives, you have occupied Room No. 4 since November 1921, owe seven years&#x27; worth of laundry bills, and personally requested not to be disturbed after midnight. With every hour remaining until the morning train, the tide tables outside your window shift further out of phase, and inside the desk drawer you discover your own diaries, written in an unfamiliar, unnervingly precise hand.</p>", "choices": [{"text": "Check into Room IV on the stormy evening of November 14", "target": "N01"}], "isEnding": false, "isCover": true}};
+const ITEM_TRIGGERS = {"A02": ["laundry_bill"], "A03": ["tide_table"], "B02": ["laundry_bill"], "B03": ["torn_page"], "B06": ["tide_table"], "B07": ["train_ticket"], "C02": ["olive_tin", "laundry_bill"], "C04": ["tide_table", "train_ticket"], "C05": ["torn_page"]};
+const STAT_NODES = new Set([]);
+const INIT_ITEMS = ["key_iv"];
+const ENDINGS_KEY = "salt_lighthouse_endings";
+const STAT_TYPE = "reg";
+const HIGH_KEY = "high_registry";
+const STAT_LABEL = "Registry Entries";
+const INV_LABEL = "Clues";
+const ENDING_BADGE_TPL = "Ending unlocked ({found} of 6) • Steps: {steps}";
+const ENDINGS_PILL_TPL = "Endings: {found} / 6";
+const GENRE_LABEL = "Gothic Horror";
+const BLURB_LABEL = "Blurb";
+const COVER_SRC = "cover_gothic.jpg";
+
+let state = {
+  current: 'COVER',
+  history: [],
+  items: new Set(INIT_ITEMS),
+  stat: 0,
+  steps: 0
+};
+
+function setLang(code) {
+  try { localStorage.setItem('library_lang', code); } catch {}
+}
+
+function loadEndings() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(ENDINGS_KEY) || '[]'));
+  } catch { return new Set(); }
+}
+
+function saveEnding(eid) {
+  const s = loadEndings();
+  s.add(eid);
+  try { localStorage.setItem(ENDINGS_KEY, JSON.stringify([...s])); } catch {}
+  return s;
+}
+
+function render() {
+  const node = NODES[state.current];
+  if (ITEM_TRIGGERS[state.current]) {
+    ITEM_TRIGGERS[state.current].forEach(it => state.items.add(it));
+  }
+
+  let endingsSet = loadEndings();
+  let endingBadge = '';
+  if (node.isEnding) {
+    endingsSet = saveEnding(node.id);
+    const msg = ENDING_BADGE_TPL.replace('{found}', endingsSet.size).replace('{steps}', state.steps);
+    endingBadge = `<div class="ending-badge">${msg}</div>`;
+  }
+
+  const statVal = STAT_TYPE === 'steps' ? state.steps : state.stat;
+  document.getElementById('stat-pill').textContent = `${STAT_LABEL}: ${statVal}`;
+  document.getElementById('items-pill').textContent = `${INV_LABEL}: ${state.items.size}`;
+  document.getElementById('endings-pill').textContent = ENDINGS_PILL_TPL.replace('{found}', endingsSet.size);
+  document.getElementById('back-btn').style.visibility = state.history.length ? 'visible' : 'hidden';
+
+  const visibleChoices = node.choices.filter(c => {
+    if (!c.req) return true;
+    return c.req.some(r => (HIGH_KEY && r === HIGH_KEY) ? state.stat >= 2 : state.items.has(r));
+  });
+
+  const choicesHtml = visibleChoices.map(c =>
+    `<button class="choice-btn" onclick="choose('${c.target}', ${c.delta || 0})">${c.text}</button>`
+  ).join('');
+
+  const headerHtml = node.isCover ? `
+    <div class="cover-wrap">
+      <img src="${COVER_SRC}" alt="${node.title}">
+      <div class="cover-title">
+        <div class="cover-subtitle">${GENRE_LABEL}</div>
+        <h1>${node.title}</h1>
+      </div>
+    </div>
+    <div class="blurb-label">${BLURB_LABEL}</div>
+  ` : `
+    ${endingBadge}
+    <h1>${node.title}</h1>
+  `;
+
+  document.getElementById('scene').innerHTML = `
+    ${headerHtml}
+    ${node.body}
+    <div class="choices">${choicesHtml}</div>
+  `;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function choose(target, extraDelta = 0) {
+  if (target === 'N01' && (NODES[state.current].isEnding || state.current === 'COVER' || state.current === 'TEA_BREAK')) {
+    restart();
+    return;
+  }
+  state.history.push({
+    current: state.current,
+    items: new Set(state.items),
+    stat: state.stat,
+    steps: state.steps
+  });
+  state.current = target;
+  if (target !== 'COVER' && target !== 'TEA_BREAK') {
+    state.steps += 1;
+  }
+  state.stat += extraDelta;
+  if (STAT_NODES.has(target)) {
+    state.stat += 1;
+  }
+  render();
+}
+
+function goBack() {
+  if (!state.history.length) return;
+  const prev = state.history.pop();
+  state.current = prev.current;
+  state.items = prev.items;
+  state.stat = prev.stat;
+  state.steps = prev.steps;
+  render();
+}
+
+function goCover() {
+  state = { current: 'COVER', history: [], items: new Set(INIT_ITEMS), stat: 0, steps: 0 };
+  render();
+}
+
+function restart() {
+  state = { current: 'N01', history: [], items: new Set(INIT_ITEMS), stat: 0, steps: 0 };
+  render();
+}
+
+render();
+</script>
+</body>
+</html>

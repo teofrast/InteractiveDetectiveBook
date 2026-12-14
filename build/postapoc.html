@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fragment II of the Clearance Apocrypha | Post-Apocalypse</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<meta name="description" content="Three centuries after the Great Shutoff, monks illuminate a torn supermarket receipt in gold leaf. Descend into ruined Porto-Vetro Plaza to recover the missing Total line.">
+<meta property="og:type" content="book">
+<meta property="og:title" content="Fragment II of the Clearance Apocrypha">
+<meta property="og:description" content="Three centuries after the Great Shutoff, monks illuminate a torn supermarket receipt in gold leaf. Descend into ruined Porto-Vetro Plaza to recover the missing Total line.">
+<meta property="og:image" content="cover_postapoc.jpg">
+<style>
+  :root {
+    --bg: #1a1815;
+    --card: #f4ede0;
+    --ink: #24201a;
+    --muted: #bfb39f;
+    --accent: #b0722c;
+    --border: #d6cbb8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    background: radial-gradient(ellipse at top, #2e2922 0%, #1a1815 72%);
+    color: var(--ink);
+    font-family: Georgia, "Palatino Linotype", serif;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 740px; margin: 0 auto; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 12px; padding-bottom: 14px; margin-bottom: 22px;
+    border-bottom: 1px solid rgba(244,237,224,0.2);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px; color: #d4cab8;
+  }
+  .brand { font-weight: 700; color: #f4ede0; font-size: 15px; letter-spacing: 0.02em; }
+  .stats { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .pill {
+    background: rgba(244,237,224,0.1); border: 1px solid rgba(244,237,224,0.2);
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .lang-switch {
+    display: inline-flex; gap: 3px; padding: 2px; border-radius: 999px;
+    border: 1px solid rgba(244,237,224,0.2); font-size: 11px;
+  }
+  .lang-pill { padding: 2px 8px; border-radius: 999px; color: inherit; text-decoration: none; font-weight: 600; opacity: 0.75; }
+  .lang-pill:hover { opacity: 1; }
+  .lang-pill.active { background: var(--accent); color: #fff; opacity: 1; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 32px 34px; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+  }
+  h1 {
+    margin-top: 0; font-size: 25px; line-height: 1.3; color: var(--ink);
+    border-bottom: 1px solid var(--border); padding-bottom: 12px;
+  }
+  p { margin: 0 0 15px; font-size: 18px; }
+  p.bullet { padding-left: 14px; }
+  ol { margin: 0 0 16px; padding-left: 24px; font-size: 17px; }
+  li { margin-bottom: 6px; }
+  .ending-badge {
+    display: inline-block; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 8px;
+  }
+  .choices {
+    margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--border);
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  button.choice-btn {
+    text-align: left; background: #faf5eb; border: 1px solid var(--border);
+    border-radius: 8px; padding: 13px 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 15px; line-height: 1.45; color: var(--ink); cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  button.choice-btn:hover {
+    background: var(--accent); border-color: var(--accent); color: #fff;
+    transform: translateY(-1px);
+  }
+  .toolbar {
+    margin-top: 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px; color: #d4cab8;
+  }
+  .link-btn { background: none; border: none; color: inherit; cursor: pointer; padding: 4px 0; text-decoration: underline; }
+  .link-btn:hover { color: var(--accent); }
+  .cover-wrap {
+    position: relative; margin: -32px -34px 24px; border-radius: 12px 12px 0 0;
+    overflow: hidden; border-bottom: 1px solid var(--border);
+  }
+  .cover-wrap img { display: block; width: 100%; max-height: 460px; object-fit: cover; object-position: center 25%; }
+  .cover-title {
+    position: absolute; top: 0; left: 0; right: 0; padding: 26px 28px 38px;
+    background: linear-gradient(to bottom, rgba(26,24,21,0.84), transparent); color: #f4ede0;
+  }
+  .cover-title h1 { margin: 0; padding: 0; border: none; color: #f4ede0; font-size: 28px; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+  .cover-subtitle {
+    margin-top: 6px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #e0a958;
+  }
+  .blurb-label {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 10px;
+  }
+  @media (max-width: 600px) {
+    .card { padding: 22px 18px; }
+    .cover-wrap { margin: -22px -18px 20px; }
+    .cover-title h1 { font-size: 22px; }
+    p { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Fragment II of the Clearance Apocrypha</div>
+    <div class="stats">
+      <span class="pill" id="stat-pill"></span>
+      <span class="pill" id="items-pill"></span>
+      <span class="pill" id="endings-pill"></span>
+      <nav class="lang-switch" aria-label="Language"><a class="lang-pill active" href="postapoc.html" onclick="setLang('en')">EN</a><a class="lang-pill" href="ru/postapoc.html" onclick="setLang('ru')">RU</a><a class="lang-pill" href="uk/postapoc.html" onclick="setLang('uk')">UK</a></nav>
+    </div>
+  </header>
+
+  <main class="card" id="scene"></main>
+
+  <div class="toolbar">
+    <a class="link-btn" href="index.html">← Library</a>
+    <button class="link-btn" id="back-btn" onclick="goBack()">← Step back</button>
+    <button class="link-btn" onclick="goCover()">Cover & Blurb</button>
+    <button class="link-btn" onclick="restart()">Restart</button>
+  </div>
+</div>
+
+<script>
+const NODES = {"A01": {"id": "A01", "title": "A01. Gallery of Registers and Tablets", "body": "<p>The left gallery proved to be the domain of the Brotherhood of the Scanner. Twenty people in aprons bearing a faded logo sat in a semicircle before a long row of gray metal pedestals with glass windows — the &quot;Altars of Self-Service.&quot; Presiding over them was a stern woman wearing lensless eyeglass frames — Priestess of Register No. 3 Martha.</p>\n<p>Spotting your monastic hood, two guards armed with broken aluminum mop handles barred your way to the main counter. Nearby, behind a crooked door marked &quot;Staff Only,&quot; lay a dark backroom.</p>", "choices": [{"text": "Step forward with your lantern and enter a theological debate with the Priestess of Register No. 3", "target": "A02"}, {"text": "Slip unnoticed into the side backroom marked \"Staff Only\"", "target": "A03"}], "isEnding": false}, "A02": {"id": "A02", "title": "A02. Debate at Register No. 3", "body": "<p>Priestess Martha solemnly laid her palm upon the dead terminal screen and proclaimed:</p>\n<p>&quot;Only he who holds an offering to the Eye of the Laser and hears the sacred <em>beep</em> is worthy to behold the second half of the List!&quot;</p>\n<p>You lowered your gaze to the dusty wall socket and the unplugged cable lying at your feet. By every sign, the &quot;Eye of the Laser&quot; had been silent for the past three hundred years, and the fearsome altar itself bore a striking resemblance to an ordinary calculating scale on which ancient people simply weighed vegetables. The guards by the counter tightened their grip on their aluminum shafts, waiting to hear your reply.</p>", "choices": [{"text": "Loudly prove to the congregation that the \"Altar\" is just an unpowered weighing machine used for potatoes", "target": "A04", "delta": 1}, {"text": "Bow respectfully, show the \"Club Guest\" card, and offer Martha an honest trade of relics", "target": "A05"}], "isEnding": false}, "A03": {"id": "A03", "title": "A03. Cashier's Backroom", "body": "<p>The cramped backroom smelled of dust and dry paper. Inside a sealed polymer case beneath a steel desk, untouched by the sea damp, stood a remarkably well-preserved tin bearing an olive branch on its side and the label: <em>&quot;Adriatic olive oil. First cold press.&quot;</em> The lid was crimped shut tight — a priceless find in the wasteland, and especially for monks seeking &quot;incorruptible chrism.&quot;</p>\n<p>Beside it, in a sturdy plastic binder, lay a thick folder labeled &quot;Write-Offs and Returns,&quot; while beyond the wall voices were already rising: the Brotherhood of the Scanner was concluding its evening service.</p>\n<p><em>(Item obtained: Tin of &quot;Adriatic&quot; Olive Oil)</em></p>", "choices": [{"text": "Go out to Priestess Martha with the \"Club Guest\" card and trade for surviving receipts", "target": "A05"}, {"text": "Open the \"Write-Offs and Returns\" folder on the desk and examine the archived sheets", "target": "A06"}], "isEnding": false}, "A04": {"id": "A04", "title": "A04. Collapse of Dogma", "body": "<p>Your speech about potatoes and an unplugged outlet rang out like a blasphemous alarm bell: two novices of the Brotherhood clapped their hands over their ears in horror, while Martha herself shrieked &quot;Heretic!&quot; and ordered you seized. While the guards tangled themselves in their aprons, you vaulted over the conveyor belt and dashed for the emergency exit leading to the upper gallery.</p>\n<p>Behind you, the congregation split in two: some shouted that the wires ought to be checked, while others demanded the discount card be burned.</p>", "choices": [{"text": "Burst out onto the stairwell beneath the glass dome, where twilight is already gathering", "target": "A07"}], "isEnding": false}, "A05": {"id": "A05", "title": "A05. Exchange at the Conveyor", "body": "<p>You bowed respectfully to the Priestess and held out the gleaming &quot;Club Guest&quot; card. Martha&#x27;s eyes shone with rapture behind her empty frames: the Brotherhood had not seen a relic with an intact magnetic stripe in fifty years. In return, she unlocked a dry steel cash drawer and solemnly presented you with the <em>Second Half of the Receipt</em>, sealed inside a clear plastic sleeve and torn cleanly along a serrated edge.</p>\n<p>You tucked the scroll into your leather tube, thanked Martha, and hurried toward the exit before nightfall.</p>\n<p><em>(Item obtained: Second Half of the Receipt)</em></p>", "choices": [{"text": "Climb the frozen escalator toward the central glass dome", "target": "A07"}], "isEnding": false}, "A06": {"id": "A06", "title": "A06. The Write-Offs Folder", "body": "<p>Inside the &quot;Write-Offs and Returns&quot; folder, slipped into a clear sleeve atop faded spreadsheets, lay a copy of the very same receipt kept at your abbey — except in the wide margin someone had jotted a neat note in red editorial pencil: <em>&quot;Register error: discount applied twice, verify on site.&quot;</em> Judging by the handwriting, the note had been made back in the old world, the day before the Great Shutoff.</p>\n<p>You carefully extracted the sheet and placed it in your scroll tube: for Abbot Jerome, such a marginal gloss would mean more than any speculation. Outside, glass chimed as an old stained-glass pane rained down from the roof.</p>\n<p><em>(Item obtained: Archivist&#x27;s Red Gloss)</em></p>", "choices": [{"text": "Slip out of the backroom toward the central hall beneath the glass dome", "target": "A07"}], "isEnding": false}, "A07": {"id": "A07", "title": "A07. Collapse of the Glass Dome", "body": "<p>Just as you stepped into the central atrium, a gusty sea wind tore the remnants of the old glass dome from its steel truss. Shards crashed down onto the frozen escalator, raising a cloud of lime dust. You managed to dive beneath a concrete ceiling beam, shielding the tube of papers.</p>\n<p>Five minutes later the thunder died away, but the main entrance was buried under broken glass and rebar. You had to find a detour upward.</p>", "choices": [{"text": "Climb over the steps of the frozen escalator into the service corridor", "target": "A08"}], "isEnding": false}, "A08": {"id": "A08", "title": "A08. Night by the Frozen Escalator", "body": "<p>On the upper landing of the second floor, you made a brief camp behind an overturned mannequin clad in the tatters of a nylon jacket. You uncorked your canteen, checked that your scroll tube was intact, and by the light of the tin lantern reread your notes: this dead temple of commerce revealed itself as ever more complex and human the longer you studied its traces.</p>\n<p>Before dawn, the wind subsided, and through a breach in the wall appeared the gray ribbon of the road leading back toward the hills.</p>", "choices": [{"text": "Climb down the exterior fire escape and head back toward the abbey", "target": "A09"}], "isEnding": false}, "A09": {"id": "A09", "title": "A09. Return Along the Ash Highway", "body": "<p>On the second day of the return journey, the concrete superstructure of the bunker-monastery appeared on the horizon, crowned with a cross of copper busbar. Two novice scouts were already walking down the road to meet you, watching for news from the wasteland: rumors of your expedition had reached the abbey ahead of you.</p>\n<p>At the heavy blast door, the entire chapter stood waiting — the time had come to present the outcome of your quest.</p>", "choices": [{"text": "Enter the Chapter House of the Abbey of St. Electric", "target": "F01"}], "isEnding": false}, "B01": {"id": "B01", "title": "B01. Underground Cart Parking", "body": "<p>Descending the concrete ramp into the damp gloom of the underground garage, you beheld a strange sight: amid peeling yellow pillars stood dozens of rusted metal shopping carts, arranged in a war circle around a barrel of burning plastic crates. This was the camp of the Scavenger-Gatherers, who revered the &quot;Iron Chariots&quot; as the sacred transport of the ancients.</p>\n<p>Two sentries in tarpaulin cloaks hailed you and escorted you to their chieftain, nicknamed Mole — a stocky man with an adjustable wrench tucked into his belt. Nearby, in a corner behind a pillar, gleamed a long chain of interlocked carts, glinting with old metal.</p>", "choices": [{"text": "Approach Mole's campfire and try to bargain for the ancient scrolls from his stash", "target": "B02"}, {"text": "Pretend to inspect your pack and slip over to the chain of interlocked carts", "target": "B03"}], "isEnding": false}, "B02": {"id": "B02", "title": "B02. Interrogation by the Scavenger Chief", "body": "<p>Mole sat on an overturned plastic bucket and, with the gravity of a high priest, examined the fold-down child seat of one of the carts.</p>\n<p>&quot;Heard you monks collect scraps of the Great Ribbons,&quot; he grunted, tapping his wrench against the grate. &quot;We&#x27;ve got the second half of your scroll in our stash. But first tell me straight: is it true that on these iron chariots the ancient heroes hauled the gifts of golden shelves and the sacred cargo of plenty?&quot;</p>\n<p>You looked at the rotting plastic placard depicting a loaf of bread and a carton of milk and realized everything hung on your answer.</p>", "choices": [{"text": "Chuckle and explain to Mole that the \"sacred chariot\" is just an ordinary pushcart for hauling food down the aisles", "target": "B04", "delta": 1}, {"text": "Nod respectfully toward the \"chariot\" and offer Mole an intact \"Club Guest\" card in exchange for the scroll", "target": "B05"}], "isEnding": false}, "B03": {"id": "B03", "title": "B03. Chain of Interlocked Carts", "body": "<p>While Mole argued with his men around the barrel, you walked over to the long row of carts shackled together by short metal chains with coin-slot locks. In the very first lock, jammed with age, protruded a dull disk of metal. You pried it loose with the tip of your staff and held it up to the lantern: it turned out to be an ancient cracked copper obol, which someone from the old world had used instead of a coin to unlock the cart.</p>\n<p>The mechanism clicked, freeing the end cart, and you slipped the obol into your pouch — even back at the abbey they knew the legend of the &quot;Key of Chariots.&quot; Behind you, heavy footsteps of the Gatherers drew near.</p>\n<p><em>(Item obtained: Cart Obol)</em></p>", "choices": [{"text": "Step out to the campfire with the \"Club Guest\" plastic card and trade with Mole for the paper scroll", "target": "B05"}, {"text": "Dive into the low opening of the ventilation shaft before the scavengers notice the missing coin", "target": "B06"}], "isEnding": false}, "B04": {"id": "B04", "title": "B04. Debunking the Chariot", "body": "<p>Your words about loaves of bread and cartons of milk provoked such an uproar among the Gatherers that it seemed you had spat into their fire. Mole sprang up, brandishing his adjustable wrench, and roared that he would not tolerate mockery of the ancestors&#x27; war chariots.</p>\n<p>You did not wait for their wrath: you kicked the nearest empty cart straight into the circle of scavengers — it clattered forward, knocking them off their feet — and bolted for the concrete exit ramp to the surface.</p>", "choices": [{"text": "Sprint up the ramp into the open air, where a dry dust storm is already rising", "target": "B07"}], "isEnding": false}, "B05": {"id": "B05", "title": "B05. Trade at the Stash", "body": "<p>Mole turned the glossy &quot;Club Guest&quot; card over in his calloused fingers, tested it with his teeth, and grunted in satisfaction: such a bright amulet was fit to serve as a chieftain&#x27;s emblem. The Gatherer opened a sealed steel box salvaged from an old fire extinguisher and drew out a scrap of ribbon sealed in a clear plastic pouch — the <em>Second Half of the Receipt</em>, miraculously unfaded in the dry darkness of the basement.</p>\n<p>You carefully stowed the relic in your scroll tube, bade Mole farewell, and climbed the side stairs toward the parking garage exit.</p>\n<p><em>(Item obtained: Second Half of the Receipt)</em></p>", "choices": [{"text": "Step out from under the concrete overhang onto the open lot, where the wind is already howling", "target": "B07"}], "isEnding": false}, "B06": {"id": "B06", "title": "B06. Ventilation Shaft", "body": "<p>The narrow square ventilation duct smelled of dry cement and old soot. You crawled along it on your elbows for a good fifty paces, startling bats, and kicked out a loose grate on the opposite slope of the parking structure.</p>\n<p>Fresh sea wind struck your face, carrying a thick cloud of yellow dust — a storm was rolling in from the bay.</p>", "choices": [{"text": "Wait out the first gusts by the concrete wall and set off along the edge of the wasteland", "target": "B07"}], "isEnding": false}, "B07": {"id": "B07", "title": "B07. Sandstorm in the Parking Lot", "body": "<p>The dust squall swallowed the former parking lot of Porto-Vetro Plaza within minutes, turning the hulks of rusted vans into dark shadows. You wrapped the edge of your monastic hood around your face and walked along the curb, checking your bearings by rare breaks in the clouds, until the wall of sand finally retreated toward the sea.</p>\n<p>By evening, the highway cleared once more, opening a straight path back to the monastery hills.</p>", "choices": [{"text": "Make a brief camp by a burned-out lamppost at the edge of the road", "target": "B08"}], "isEnding": false}, "B08": {"id": "B08", "title": "B08. Camp by the Lamppost", "body": "<p>At the base of a leaning metal mast, you kindled a tiny fire of dry weeds and checked the contents of your travel pack. The old world had left behind thousands of riddles, and each one — from a copper obol in a cart lock to faded discount numbers — revealed to you the astonishing, almost unbelievable simplicity of former life.</p>\n<p>With the first rays of sunrise, you stamped out the ashes and strode northward.</p>", "choices": [{"text": "Approach the familiar hills and the concrete tower of the Abbey of St. Electric", "target": "B09"}], "isEnding": false}, "B09": {"id": "B09", "title": "B09. Return to the Abbey Walls", "body": "<p>At sunset on the third day, you were greeted by the ringing of the monastery bell — an old brake disc suspended beside the blast door. During your journey, envoys from neighboring settlements had already gathered at the abbey, having heard word of the quest for the Second Fragment.</p>\n<p>Abbot Jerome threw open the doors of the council hall, and the entire brotherhood fell silent, awaiting your report.</p>", "choices": [{"text": "Enter the Chapter House of the Abbey of St. Electric", "target": "F01"}], "isEnding": false}, "C01": {"id": "C01", "title": "C01. The Grocery Department", "body": "<p>In the right gallery reigned a resonant silence, broken only by the drip of water from the ceiling. Tall metal shelving stretched in rows like the naves of an abandoned cathedral, while shards of glass jars crunched underfoot. Midway down the third aisle, inside an intact sealed display box beneath a sign reading &quot;Oils &amp; Sauces,&quot; gleamed a solitary sealed tin bearing an olive branch and the label: <em>&quot;Adriatic olive oil. First cold press.&quot;</em></p>\n<p>You carefully tucked the unbroken tin into your sack — at the abbey they would count it nothing less than a miracle of incorruptible chrism. Ahead stood a glass showcase filled with expired flyers and a lone shopping cart wedged beside a counter.</p>\n<p><em>(Item obtained: Tin of &quot;Adriatic&quot; Olive Oil)</em></p>", "choices": [{"text": "Approach the glass-fronted display of promotional flyers and study the ancient price tags", "target": "C02"}, {"text": "Inspect the lone metal cart wedged beside the overturned showcase", "target": "C03"}], "isEnding": false}, "C02": {"id": "C02", "title": "C02. Rack of Expired Flyers", "body": "<p>Behind the cracked yet tightly shut glass of the display rack survived an entire stack of glossy magazines titled <em>&quot;Spring Abundance!&quot;</em>, featuring photographs of sausages, laundry detergent, and smiling families. Beside it stood a half-open steel cash drawer holding remnants of paper rolls inside a clear plastic pouch, while beneath the glass ran a warning: <em>&quot;Promotional items non-returnable. Best before: 18.10.&quot;</em></p>\n<p>You shifted your gaze from &quot;endless abundance&quot; to the expiration date and wondered how strange it was that no one at the monastery had ever asked that question.</p>", "choices": [{"text": "Compare the dates and realize that the ancients' Abundance was just a clearance sale with a short shelf life", "target": "C04", "delta": 1}, {"text": "Inspect the half-open cash drawer and check whether the Second Fragment lies inside", "target": "C05"}], "isEnding": false}, "C03": {"id": "C03", "title": "C03. Lone Cart by the Showcase", "body": "<p>The rusted cart was wedged fast between two shelving units, yet its coin lock remained intact: a tarnished disk of metal protruded from the slot. Prying it out with your knife, you extracted an ancient cracked copper obol — some bygone shopper had plainly used it in place of a coin to unchain the cart.</p>\n<p>Nearby, on the lower shelf of the customer service desk, lay a thick old ledger titled <em>&quot;Book of Reviews and Suggestions&quot;</em> and the jammed drawer of an old cash register.</p>\n<p><em>(Item obtained: Cart Obol)</em></p>", "choices": [{"text": "Pry open the jammed cash drawer on the desk and check the surviving paper rolls", "target": "C05"}, {"text": "Open the \"Book of Reviews and Suggestions\" and read the records of the old world", "target": "C06"}], "isEnding": false}, "C04": {"id": "C04", "title": "C04. Lesson of the Expiration Date", "body": "<p>The more closely you studied the faded flyers, the clearer the comical, simple truth became: the ancients did not compose hymns on the salvation of the soul; they simply haggled over sausages on Thursdays, argued over small change, and rejoiced at discounts on laundry detergent. All the solemnity of the abbey&#x27;s commentaries crumbled before a single expiration date.</p>\n<p>Deep in the hall echoed a raspy growl — a pack of feral dogs had caught your scent from the loading bay gates.</p>", "choices": [{"text": "Extinguish your lantern and flee through the department's emergency exit toward the outer wall", "target": "C07"}], "isEnding": false}, "C05": {"id": "C05", "title": "C05. Jammed Cash Tape", "body": "<p>Beneath a layer of dried paper and dust inside the steel cash drawer, preserved inside a clear polymer pouch, lay the exact scrap you had been seeking: the <em>Second Half of the Receipt</em>, bearing the same serrated teeth along its torn edge as Abbot Jerome&#x27;s scroll. You carefully rolled up the find and stowed it in your tube.</p>\n<p>Hardly had you snapped the drawer shut when a hollow bark echoed from the dark aisle toward the warehouse — a pack of stray dogs had wandered into the ruins.</p>\n<p><em>(Item obtained: Second Half of the Receipt)</em></p>", "choices": [{"text": "Dash for the department's side exit to escape the pursuit", "target": "C07"}], "isEnding": false}, "C06": {"id": "C06", "title": "C06. Book of Complaints and Suggestions", "body": "<p>Inside a dry plastic box under the counter survived a thick ledger — amidst faded complaints about &quot;bruised tomatoes&quot; and a &quot;slow line at Register Five&quot; was pasted a copy of the receipt you knew so well. Along its right margin, someone had scrawled briskly in red editorial pencil: <em>&quot;Register error: discount applied twice, verify on site.&quot;</em> Judging by the ink and rubber stamp, the disputed receipt had never been recalculated before the Great Shutoff.</p>\n<p>You cut out the page for the abbot, but at that moment stray dogs began snarling at the department entrance.</p>\n<p><em>(Item obtained: Archivist&#x27;s Red Gloss)</em></p>", "choices": [{"text": "Bolt through the warehouse emergency door before the pack cuts off your escape", "target": "C07"}], "isEnding": false}, "C07": {"id": "C07", "title": "C07. Chase at the Loading Ramp", "body": "<p>You sprinted out onto the high concrete ramp of the former loading dock and vaulted over the rusted barrier chain straight onto the wasteland. Barking furiously, the dogs reached the edge of the platform but dared not leap down into the thorny scrub.</p>\n<p>A quarter of an hour later, you were already striding along the old bypass road, leaving Porto-Vetro Plaza behind.</p>", "choices": [{"text": "Spend the night beneath a concrete bridge and sort through your finds by the light of an oil lamp", "target": "C08"}], "isEnding": false}, "C08": {"id": "C08", "title": "C08. Night Under the Bridge", "body": "<p>Beneath the low vault of the old bridge, you spread all your gathered relics out on your cloak beside the First Half of the Receipt. The longer you gazed at them, the more clearly you understood that you held not mere paper, but the key to the abbey&#x27;s greatest mystery — even if it was far more earthly than the theologians expected.</p>\n<p>In the east, the sky flushed with dawn gold, and you set out on the road home.</p>", "choices": [{"text": "Follow the old highway toward the bunker of the Abbey of St. Electric", "target": "C09"}], "isEnding": false}, "C09": {"id": "C09", "title": "C09. Road to the Gates", "body": "<p>By noon on the third day, the familiar hill with the ventilation tower of the Abbey of St. Electric appeared in the distance. Curious novices and several guests from a neighboring settlement were already crowding by the gates, awaiting the resolution of the great theological debate.</p>\n<p>You were escorted straight into the underground Chapter House, where Abbot Jerome had already raised his hand for silence.</p>", "choices": [{"text": "Enter the Chapter House of the Abbey of St. Electric", "target": "F01"}], "isEnding": false}, "E01": {"id": "E01", "title": "E01. Ending 1: Canonization of the \"Total\"", "body": "<p>You unrolled the <em>Second Half of the Receipt</em> and carefully aligned its serrated edge with Abbot Jerome&#x27;s parchment — the teeth matched to a hair&#x27;s breadth. Brother-Mechanic Thomas wiped his spectacles and read aloud the long-awaited final line: <em>&quot;Heavy-Duty Bag — 1 pc. Total Due: 42.18. Thank you for shopping!&quot;</em></p>\n<p>&quot;<em>Fiat Lux!</em>&quot; the hall exhaled as one. No one bothered to ask what a &quot;Heavy-Duty Bag&quot; was: the theologians immediately interpreted it as a symbol of the soul&#x27;s sturdy vessel, and &quot;Thank you for shopping&quot; as a blessing from on high. The scroll was sealed in a lead reliquary, you were awarded the rank of Keeper of the Final Line, and the disputes over <em>Codex Mercatus</em> fell silent for the next three hundred years.</p>", "choices": [], "isEnding": true}, "E02": {"id": "E02", "title": "E02. Ending 2: Sermon of Common Sense", "body": "<p>Instead of a prayerful whisper, you laughed out loud and spread your evidence before the council: the plastic discount card, your notes on the &quot;-30%&quot; roadside billboard, and plain observations about cash registers, price tags, and metal carts. The ancients were not immortal gods — they simply went out for bread, cheese, and vegetables during Friday sales.</p>\n<p>The elder monks threw up their hands in horror, yet Brother-Mechanic Thomas unexpectedly burst into applause — and half a dozen young novices laughed along behind him. A month later, a secular school of crafts and mechanics opened beside the abbey: people finally stopped praying to toaster manuals and began repairing the toasters themselves.</p>", "choices": [], "isEnding": true}, "E03": {"id": "E03", "title": "E03. Ending 3: Miracle of the Incorruptible Chrism", "body": "<p>You drew the sealed tin with the olive branch from your sack and set it squarely on the oak table before the abbot. When the brother-mechanic pried open the lid with a can opener, the oil proved thick, dark, and slightly bitter from three centuries of waiting — yet Brother Thomas gasped in admiration, praising the &quot;mighty preserving chemistry of the ancients.&quot;</p>\n<p>That evening, all theological disputes were forgotten: monks, guards, and coastal visitors sat down together at one long table with hot flatbreads and bowls of greens, generously drizzled with that very chrism, squinting in reverent relish. Abbot Jerome decreed that the <em>incorruptible chrism of the Adriatic</em> be recognized as the supreme truth of the Apocrypha — far more filling, at any rate, than any cash register tape.</p>", "choices": [], "isEnding": true}, "E04": {"id": "E04", "title": "E04. Ending 4: Redacting the Apocrypha", "body": "<p>You held aloft the page bearing the note written in red editorial pencil: <em>&quot;Register error: discount applied twice, verify on site.&quot;</em> Abbot Jerome peered long at the crimson letters through a magnifying glass, then beamed as if he had discovered a new continent: so the total sum itself in the scroll had merely been a noble exercise by ancient accountants — a sacred <em>Errata</em> in correcting mistakes!</p>\n<p>You were immediately appointed Chief Editor of the Order and issued a personal red pencil from the old bunker&#x27;s stores. Ever since, whenever meaning failed to add up in the ancient manuscripts, you neatly wrote in the margins: <em>&quot;verify on site&quot;</em> — and the monastery lived in complete harmony.</p>", "choices": [], "isEnding": true}, "E05": {"id": "E05", "title": "E05. Ending 5: The Eternal Scribe", "body": "<p>You laid the travel tube upon the table and honestly confessed to the council: the Second Half of the ribbon had never been found, and the halls of Porto-Vetro Plaza had not yielded their greatest secret. Abbot Jerome sighed heavily, yet did not reproach you — few return from the wasteland with total victory.</p>\n<p>At dawn, you were once again issued a candle, a goose quill, and an old instruction manual for an electric toaster, with orders to copy it in triplicate by winter. And so you remained in the quiet scriptorium — wondering at night what had really stood after the line &quot;Card Discount: 15%&quot; and how the Great Purchase had ended.</p>", "choices": [], "isEnding": true}, "E06": {"id": "E06", "title": "E06. Ending 6: Liberator of Chariots", "body": "<p>You led the entire council out into the bunker&#x27;s inner courtyard, where against the wall stood the monastery&#x27;s chief metal relic — an old shopping cart chained to an iron post by a coin lock. For three generations, abbots had forbidden blacksmiths on pain of excommunication from touching that chain with a saw, for ancient custom demanded it be &quot;unfastened with a lawful obol.&quot; You drew the cracked coin from your pouch and calmly slipped it into the slot.</p>\n<p>A dry, crisp click sounded — and the chain slid free from the latch, liberating the wheels. The Scavenger envoys from the coast dropped to their knees, proclaiming you the Liberator of Chariots, while Abbot Jerome declared that henceforth the Order recognized not only the Word of the Receipt, but also the sacred Law of the Coin Slot.</p>", "choices": [], "isEnding": true}, "F01": {"id": "F01", "title": "F01. Chapter House of the Abbey of St. Electric", "body": "<p>In the echoing concrete hall of the Chapter House, dozens of industrial grease lamps burned brightly. Around the long table sat Abbot Jerome, old Brother-Mechanic Thomas, and envoys from neighboring settlements, including visitors from the coast who had come to witness the resolution of the age-old dispute. Upon the lectern before them lay the gilded copy of the First Half of the Receipt — torn off like a silent riddle — while outside the high courtyard window loomed the ancient metal cart chained to its post.</p>\n<p>You stepped onto the center of the stone floor and laid your travel scroll tube and sack of finds upon the table. <em>Consummatum est</em>, whispered one of the elder brothers: the time had come to reveal what you had brought back from the ruins of Porto-Vetro Plaza.</p>", "choices": [{"text": "Join both halves of the scroll and solemnly read aloud the missing \"Total\" line", "target": "E01", "req": ["fragment_two"]}, {"text": "Cast aside the reverent whisper and tell the council the sober truth about what the ancient store really was", "target": "E02", "req": ["high_heresy"]}, {"text": "Set the unopened tin of Adriatic oil upon the lectern and call everyone to a shared feast", "target": "E03", "req": ["adriatic_oil"]}, {"text": "Present the note in red pencil and declare the torn-off line an ancient scribe's error", "target": "E04", "req": ["red_gloss"]}, {"text": "Step out into the courtyard to the ritual chained cart and insert the cracked copper obol into its lock", "target": "E06", "req": ["cart_obol"]}, {"text": "Honestly admit that the Second Half of the ribbon was never found, and ask for a place in the old scriptorium", "target": "E05"}], "isEnding": false}, "N01": {"id": "N01", "title": "N01. Scriptorium of the Abbey of St. Electric", "body": "<p>Three centuries after the Great Shutoff, the underground vaults of the Abbey of St. Electric — <em>Beatus Electricus</em> — still smelled of beeswax, dry parchment, and sacred machine petroleum jelly. You, Brother Luke, junior novice-archivist, hunched over your lectern, copying in gold cinnabar the Order&#x27;s chief manuscript, <em>Codex Mercatus</em>: the <em>First Half of the Receipt</em>, discovered by the founding fathers inside a hermetically sealed steel safe. Upon it stood the words &quot;Sliced Toast Bread — 1,&quot; &quot;Processed Cheese — 2,&quot; and the mysterious incantation &quot;Card Discount: 15%.&quot;</p>\n<p>Alas, the paper tore off right before the total line. Abbot Jerome and old Brother-Mechanic Thomas summoned you to the chapter house and presented you with a tin lantern, a pilgrim&#x27;s staff, and a certified copy of the First Fragment. On your way out, you passed the inner courtyard, where an ancient metal chariot still stood chained to the wall — a silent riddle for three generations of novices.</p>\n<p>&quot;Go to the coast, Brother Luke,&quot; the abbot blessed you. &quot;To the dead sanctuary of Porto-Vetro Plaza. Let neither dusty shopfronts nor heretical thoughts that the ancients were merely buying groceries trouble your soul.&quot;</p>", "choices": [{"text": "Take the copy of the First Half of the Receipt, light the lantern, and step out of the bunker into the ash wasteland", "target": "N02"}], "isEnding": false}, "N02": {"id": "N02", "title": "N02. The Rusty Billboard on the Road", "body": "<p>By noon on the second day, you emerged onto a cracked concrete highway, where a leaning iron billboard rose amid prickly weeds. Faded paint still preserved a smiling sun and huge red figures: <em>&quot;FRIDAY ONLY: -30% OFF EVERYTHING!&quot;</em> At the foot of the sign sat a gaunt pilgrim in a tarpaulin robe, diligently tracing the magical percent symbol in the sand with a stick.</p>\n<p>&quot;<em>Beata Dies Veneris</em> — blessed be Friday,&quot; the pilgrim whispered, gazing up at you in reverent awe. &quot;They say that on this day, heaven remitted sins by three-tenths.&quot;</p>\n<p>You squinted at the faded fine-print date in the corner of the billboard and the drawing of a wheeled cart beside it: this &quot;remission of sins&quot; looked altogether too prosaic.</p>", "choices": [{"text": "Explain to the pilgrim that \"-30%\" is just a routine markdown on stale goods before closing time", "target": "N03", "delta": 1}, {"text": "Humbly bend a knee before the sign of Friday and share a sip of water with the pilgrim", "target": "N03"}], "isEnding": false}, "N03": {"id": "N03", "title": "N03. Lobby of Porto-Vetro Plaza", "body": "<p>On the third sunset, a gigantic concrete cube loomed before you, its glass doors shattered and half-erased letters crowning the pediment: <em>&quot;PORTO-VETRO PLAZA.&quot;</em> A salty wind blew in from the sea. Right by the threshold, among broken tiles, you picked up a surviving rectangle of smooth plastic with a magnetic stripe and the inscription &quot;Club Guest — No. 00419.&quot;</p>\n<p>The hall branched into three dark galleries: to the left flickered the dim campfires of a community gathered around checkout counters, straight ahead a gentle ramp descended into an underground cart parking garage, and to the right loomed the tall aisles of the former grocery department.</p>\n<p><em>(Item obtained: &quot;Club Guest&quot; Card)</em></p>", "choices": [{"text": "Enter the left gallery toward the \"Altars of Self-Service,\" where chanting can be heard", "target": "A01"}, {"text": "Descend the ramp to the underground parking garage, where the clatter of chains and carts echoes", "target": "B01"}, {"text": "Turn right into the quiet labyrinth of the former Grocery Department", "target": "C01"}], "isEnding": false}, "COVER": {"id": "COVER", "title": "Fragment II of the Clearance Apocrypha", "body": "<p>Long after the old world went dark, humanity forgot electricity—yet kept its reverence for laminated discount cards and thermal paper.</p>\n<p>In the Abbey of St. Electric, monks spend generations illuminating a fragment of a twenty-first-century shopping list in gold leaf. To complete their monumental work, you must descend into the dead galleries of a ruined seaside mall, where rusty shopping carts, scavenger clans, and the truth of what humanity treasured most still wait in the dust.</p>", "choices": [{"text": "Leave the bunker with a tin lantern", "target": "N01"}], "isEnding": false, "isCover": true}};
+const ITEM_TRIGGERS = {"N03": ["club_card"], "A03": ["adriatic_oil"], "A05": ["fragment_two"], "A06": ["red_gloss"], "B03": ["cart_obol"], "B05": ["fragment_two"], "C01": ["adriatic_oil"], "C03": ["cart_obol"], "C05": ["fragment_two"], "C06": ["red_gloss"]};
+const STAT_NODES = new Set([]);
+const INIT_ITEMS = ["fragment_one"];
+const ENDINGS_KEY = "clearance_apocrypha_endings";
+const STAT_TYPE = "heresy";
+const HIGH_KEY = "high_heresy";
+const STAT_LABEL = "Heresy of Insight";
+const INV_LABEL = "Relics";
+const ENDING_BADGE_TPL = "Ending unlocked ({found} of 6) • Steps: {steps}";
+const ENDINGS_PILL_TPL = "Endings: {found} / 6";
+const GENRE_LABEL = "Post-Apocalypse";
+const BLURB_LABEL = "Blurb";
+const COVER_SRC = "cover_postapoc.jpg";
+
+let state = {
+  current: 'COVER',
+  history: [],
+  items: new Set(INIT_ITEMS),
+  stat: 0,
+  steps: 0
+};
+
+function setLang(code) {
+  try { localStorage.setItem('library_lang', code); } catch {}
+}
+
+function loadEndings() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(ENDINGS_KEY) || '[]'));
+  } catch { return new Set(); }
+}
+
+function saveEnding(eid) {
+  const s = loadEndings();
+  s.add(eid);
+  try { localStorage.setItem(ENDINGS_KEY, JSON.stringify([...s])); } catch {}
+  return s;
+}
+
+function render() {
+  const node = NODES[state.current];
+  if (ITEM_TRIGGERS[state.current]) {
+    ITEM_TRIGGERS[state.current].forEach(it => state.items.add(it));
+  }
+
+  let endingsSet = loadEndings();
+  let endingBadge = '';
+  if (node.isEnding) {
+    endingsSet = saveEnding(node.id);
+    const msg = ENDING_BADGE_TPL.replace('{found}', endingsSet.size).replace('{steps}', state.steps);
+    endingBadge = `<div class="ending-badge">${msg}</div>`;
+  }
+
+  const statVal = STAT_TYPE === 'steps' ? state.steps : state.stat;
+  document.getElementById('stat-pill').textContent = `${STAT_LABEL}: ${statVal}`;
+  document.getElementById('items-pill').textContent = `${INV_LABEL}: ${state.items.size}`;
+  document.getElementById('endings-pill').textContent = ENDINGS_PILL_TPL.replace('{found}', endingsSet.size);
+  document.getElementById('back-btn').style.visibility = state.history.length ? 'visible' : 'hidden';
+
+  const visibleChoices = node.choices.filter(c => {
+    if (!c.req) return true;
+    return c.req.some(r => (HIGH_KEY && r === HIGH_KEY) ? state.stat >= 2 : state.items.has(r));
+  });
+
+  const choicesHtml = visibleChoices.map(c =>
+    `<button class="choice-btn" onclick="choose('${c.target}', ${c.delta || 0})">${c.text}</button>`
+  ).join('');
+
+  const headerHtml = node.isCover ? `
+    <div class="cover-wrap">
+      <img src="${COVER_SRC}" alt="${node.title}">
+      <div class="cover-title">
+        <div class="cover-subtitle">${GENRE_LABEL}</div>
+        <h1>${node.title}</h1>
+      </div>
+    </div>
+    <div class="blurb-label">${BLURB_LABEL}</div>
+  ` : `
+    ${endingBadge}
+    <h1>${node.title}</h1>
+  `;
+
+  document.getElementById('scene').innerHTML = `
+    ${headerHtml}
+    ${node.body}
+    <div class="choices">${choicesHtml}</div>
+  `;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function choose(target, extraDelta = 0) {
+  if (target === 'N01' && (NODES[state.current].isEnding || state.current === 'COVER' || state.current === 'TEA_BREAK')) {
+    restart();
+    return;
+  }
+  state.history.push({
+    current: state.current,
+    items: new Set(state.items),
+    stat: state.stat,
+    steps: state.steps
+  });
+  state.current = target;
+  if (target !== 'COVER' && target !== 'TEA_BREAK') {
+    state.steps += 1;
+  }
+  state.stat += extraDelta;
+  if (STAT_NODES.has(target)) {
+    state.stat += 1;
+  }
+  render();
+}
+
+function goBack() {
+  if (!state.history.length) return;
+  const prev = state.history.pop();
+  state.current = prev.current;
+  state.items = prev.items;
+  state.stat = prev.stat;
+  state.steps = prev.steps;
+  render();
+}
+
+function goCover() {
+  state = { current: 'COVER', history: [], items: new Set(INIT_ITEMS), stat: 0, steps: 0 };
+  render();
+}
+
+function restart() {
+  state = { current: 'N01', history: [], items: new Set(INIT_ITEMS), stat: 0, steps: 0 };
+  render();
+}
+
+render();
+</script>
+</body>
+</html>

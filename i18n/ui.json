@@ -1,5 +1,9 @@
 {
-  "langs": ["en", "ru", "uk"],
+  "langs": [
+    "en",
+    "ru",
+    "uk"
+  ],
   "default_lang": "en",
   "ui": {
     "en": {
@@ -7,18 +11,18 @@
       "site_title": "Library of Branching Stories — Art Project",
       "eyebrow": "Art Project · Interactive Fiction Collection",
       "h1": "Library of Branching Stories",
-      "subtitle": "Six classic genres — one interactive book for each. Hover a spine to inspect a volume, or pull it from the shelf.",
-      "books_count": "Volumes on shelf: 6 (6 published)",
-      "endings_total": "Endings unlocked: {n} / 36",
+      "subtitle": "Fourteen classic genres — one interactive novel per genre, illustrated by a single house artist and linked by recurring coastal relics.",
+      "books_count": "Volumes on shelf: 14 (14 published)",
+      "endings_total": "Endings unlocked: {n} / 84",
       "open_book": "Open book",
       "inspect_desk": "Inspect on desk",
       "return_shelf": "Return to shelf",
       "go_to_book": "Start reading",
       "footer_note": "Art project · Unlocked endings are saved locally in your browser.",
       "reset_btn": "Reset all progress",
-      "reset_confirm": "Reset unlocked endings across all six books?",
+      "reset_confirm": "Reset unlocked endings across all fourteen books?",
       "og_title": "Library of Branching Stories",
-      "og_desc": "Six classic genres — one interactive book per genre. 222 nodes and 36 endings.",
+      "og_desc": "Fourteen classic genres — one interactive book per genre. 518+ nodes and 84 endings.",
       "not_found_code": "Error 404 · Empty Spine",
       "not_found_title": "No such volume on the shelf",
       "not_found_desc": "Perhaps this book hasn't been written yet, or someone moved it to another shelf.",
@@ -37,18 +41,18 @@
       "site_title": "Библиотека интерактивных книг — Арт-проект",
       "eyebrow": "Арт-проект · Коллекция интерактивной прозы",
       "h1": "Библиотека ветвящихся историй",
-      "subtitle": "Шесть классических жанров — по одной интерактивной книге на каждый. Наведите на корешок, чтобы рассмотреть том, или снимите с полки.",
-      "books_count": "Томов на полке: 6 (издано 6)",
-      "endings_total": "Открыто финалов: {n} / 36",
+      "subtitle": "Четырнадцать классических жанров — по одной интерактивной книге на каждый, в единой иллюстрации издательства и со сквозными пасхалками.",
+      "books_count": "Томов на полке: 14 (издано 14)",
+      "endings_total": "Открыто концовок: {n} / 84",
       "open_book": "Открыть книгу",
       "inspect_desk": "Рассмотреть на столе",
       "return_shelf": "Вернуть на полку",
       "go_to_book": "Перейти в книгу",
       "footer_note": "Арт-проект · Прогресс открытых финалов сохраняется локально в вашем браузере.",
       "reset_btn": "Сбросить весь прогресс",
-      "reset_confirm": "Сбросить открытые финалы во всех шести книгах?",
+      "reset_confirm": "Сбросить открытые концовки во всех четырнадцати книгах?",
       "og_title": "Библиотека ветвящихся историй",
-      "og_desc": "Шесть классических жанров — по одной интерактивной книге на каждый. 222 узла и 36 финалов.",
+      "og_desc": "Четырнадцать классических жанров — по одной интерактивной книге на каждый. 518+ узлов и 84 концовки.",
       "not_found_code": "Ошибка 404 · Пустой корешок",
       "not_found_title": "Такого тома на полке нет",
       "not_found_desc": "Возможно, эту книгу ещё не дописали, или кто-то переставил её на другую полку.",
@@ -67,18 +71,18 @@
       "site_title": "Бібліотека інтерактивних книг — Артпроєкт",
       "eyebrow": "Артпроєкт · Колекція інтерактивної прози",
       "h1": "Бібліотека розгалужених історій",
-      "subtitle": "Шість класичних жанрів — по одній інтерактивній книзі на кожен. Наведіть на корінець, щоб роздивитися том, або зніміть із полиці.",
-      "books_count": "Томів на полиці: 6 (видано 6)",
-      "endings_total": "Відкрито фіналів: {n} / 36",
+      "subtitle": "Чотирнадцять класичних жанрів — по одній інтерактивній книжці на кожен, в єдиній ілюстрації видавництва та з наскрізними пасхалками.",
+      "books_count": "Томів на полиці: 14 (видано 14)",
+      "endings_total": "Відкрито фіналів: {n} / 84",
       "open_book": "Відкрити книгу",
       "inspect_desk": "Роздивитися на столі",
       "return_shelf": "Повернути на полицю",
       "go_to_book": "Перейти до книги",
       "footer_note": "Артпроєкт · Прогрес відкритих фіналів зберігається локально у вашому браузері.",
       "reset_btn": "Скинути весь прогрес",
-      "reset_confirm": "Скинути відкриті фінали в усіх шести книгах?",
+      "reset_confirm": "Скинути відкриті фінали в усіх чотирнадцяти книжках?",
       "og_title": "Бібліотека розгалужених історій",
-      "og_desc": "Шість класичних жанрів — по одній інтерактивній книзі на кожен. 222 вузли та 36 фіналів.",
+      "og_desc": "Чотирнадцять класичних жанрів — по одній інтерактивній книжці на кожен. 518+ вузлів і 84 фінали.",
       "not_found_code": "Помилка 404 · Порожній корінець",
       "not_found_title": "Такого тому на полиці немає",
       "not_found_desc": "Можливо, цю книгу ще не дописали, або хтось переставив її на іншу полицю.",
@@ -266,6 +270,238 @@
         "status": "Видано · 37 вузлів · 6 фіналів",
         "blurb": "Справжній Обраний поїхав одружуватися, залишивши записку «у мене посівна». Старий маг бере на заміну тихого столичного палітурника Томаса — без співучого меча, зате із записником і підозрою, що темного володаря просто ніхто не слухав.",
         "desk_note": "Повне видання зі шкалою Здорового глузду, спорядженням і 6 фіналами."
+      }
+    },
+    "gothic": {
+      "url": "gothic.html",
+      "cover": "cover_gothic.jpg",
+      "endings_key": "salt_lighthouse_endings",
+      "en": {
+        "genre": "Gothic Horror",
+        "shortGenre": "Gothic",
+        "title": "The Case of the Unreturned Key (Room IV)",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "In a quiet coastal hotel off-season, nobody raises their voice — they simply refuse to accept your room key at checkout. According to the ledger, you have occupied Room IV since November 1921.",
+        "desk_note": "Full edition in Lovecraftian archival style with Registry Entries, clues, and 6 endings."
+      },
+      "ru": {
+        "genre": "Хоррор · Готика",
+        "shortGenre": "Готика",
+        "title": "Дело о невыписанном ключе (Комната IV)",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "В глухой приморской гостинице никто не повышает голос — здесь просто вежливо отказываются принять ваш ключ при выезде. Согласно архиву, вы живёте в комнате № 4 с ноября 1921 года.",
+        "desk_note": "Полное издание в архивной стилистике Лавкрафта со счётчиком Записей в реестре и 6 финалами."
+      },
+      "uk": {
+        "genre": "Горор · Готика",
+        "shortGenre": "Готика",
+        "title": "Справа про незданий ключ (Кімната IV)",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "У глухому приморському готелі ніхто не підвищує голос — тут просто ввічливо відмовляються прийняти ваш ключ при виїзді. Згідно з архівом, ви мешкаєте в кімнаті № 4 із листопада 1921 року.",
+        "desk_note": "Повне видання в архівній стилістиці Лавкрафта з лічильником Записів у реєстрі та 6 фіналами."
+      }
+    },
+    "spy": {
+      "url": "spy.html",
+      "cover": "cover_spy.jpg",
+      "endings_key": "southern_meridian_endings",
+      "en": {
+        "genre": "Spy Thriller",
+        "shortGenre": "Spy",
+        "title": "License to Expense",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "Waking up in a luxury sleeper car with two conflicting passports and a napkin warning \"Don't trust anyone who says the password\", you must bluff with style, order the right martini, and file an expense report before the border.",
+        "desk_note": "Full edition in Ian Fleming style with Cover meter, spy gadgets, and 6 endings."
+      },
+      "ru": {
+        "genre": "Шпионский триллер",
+        "shortGenre": "Шпионаж",
+        "title": "Лицензия на командировочные",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "Проснувшись в спальном вагоне с парой противоположных паспортов и запиской «Не верь тому, кто назовёт пароль», вам предстоит блефовать со вкусом и сдать авансовый отчёт раньше таможни.",
+        "desk_note": "Полное издание в стиле Яна Флеминга со шкалой Прикрытия, гаджетами и 6 финалами."
+      },
+      "uk": {
+        "genre": "Шпигунський трилер",
+        "shortGenre": "Шпигунство",
+        "title": "Ліцензія на відрядні",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "Прокинувшись у спальному вагоні з парою протилежних паспортів і запискою «Не вір тому, хто назве пароль», вам доведеться блефувати зі смаком і здати авансовий звіт раніше за митницю.",
+        "desk_note": "Повне видання у стилі Яна Флемінга зі шкалою Прикриття, ґаджетами та 6 фіналами."
+      }
+    },
+    "cyberpunk": {
+      "url": "cyberpunk.html",
+      "cover": "cover_cyberpunk.jpg",
+      "endings_key": "new_version_endings",
+      "en": {
+        "genre": "Cyberpunk",
+        "shortGenre": "Cyberpunk",
+        "title": "Your Nostalgia Trial Has Expired",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "In the franchise megacity New Version, even childhood warmth runs on a monthly Mnemo-Lux subscription. With four hours left before factory reset, you must crack the gateway or trade analog relics in the neon rain.",
+        "desk_note": "Full edition in Neal Stephenson style with Digital Trace meter, cyber-items, and 6 endings."
+      },
+      "ru": {
+        "genre": "Киберпанк",
+        "shortGenre": "Киберпанк",
+        "title": "Срок действия ностальгии истёк",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "В мегаполисе «Новая Версия» даже чувство детства работает по подписке «Мнемо-Люкс». У вас есть четыре часа до сброса памяти, чтобы взломать шлюз или продать аналоговые реликвии.",
+        "desk_note": "Полное издание в стиле Нила Стивенсона со шкалой Цифрового следа, кибер-предметами и 6 финалами."
+      },
+      "uk": {
+        "genre": "Кіберпанк",
+        "shortGenre": "Кіберпанк",
+        "title": "Термін дії ностальгії вичерпано",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "У мегаполісі «Нова Версія» навіть відчуття дитинства працює за підпискою «Мнемо-Люкс». У вас є чотири години до скидання пам'яті, щоб зламати шлюз або продати аналогові реліквії.",
+        "desk_note": "Повне видання у стилі Ніла Стівенсона зі шкалою Цифрового сліду, кіберпредметами та 6 фіналами."
+      }
+    },
+    "adventure": {
+      "url": "adventure.html",
+      "cover": "cover_adventure.jpg",
+      "endings_key": "neptune_bis_endings",
+      "en": {
+        "genre": "Maritime Adventure",
+        "shortGenre": "Adventure",
+        "title": "Twelve Knots to Reckoning",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "Hired to ferry an old auxiliary-steam schooner out of Porto-Vetro, you discover its former captain owes half the sea. Navigate by sextant, boiler pressure, and forged bills of lading.",
+        "desk_note": "Full edition in Jules Verne style with Steam Pressure meter, nautical gear, and 6 endings."
+      },
+      "ru": {
+        "genre": "Морские приключения",
+        "shortGenre": "Приключения",
+        "title": "Двенадцать узлов до расплаты",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "Вас наняли перегнать из Порто-Ветро старую шхуну с бронзовым винтом, но прежний капитан задолжал и флоту, и корсарам. Ведите судно по звёздам, давлению в котлах и чужим векселям.",
+        "desk_note": "Полное издание в стиле Жюля Верна со шкалой Давления пара, приборами и 6 финалами."
+      },
+      "uk": {
+        "genre": "Морські пригоди",
+        "shortGenre": "Пригоди",
+        "title": "Дванадцять вузлів до розплати",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "Вас найняли перегнати з Порто-Ветро стару шхуну з бронзовим гвинтом, але колишній капітан заборгував і флоту, і корсарам. Ведіть судно за зірками, тиском у котлах і чужими векселями.",
+        "desk_note": "Повне видання у стилі Жуля Верна зі шкалою Тиску пари, приладами та 6 фіналами."
+      }
+    },
+    "historical": {
+      "url": "historical.html",
+      "cover": "cover_historical.jpg",
+      "endings_key": "carmelite_duel_endings",
+      "en": {
+        "genre": "Cloak & Dagger",
+        "shortGenre": "Historical",
+        "title": "A Double Bow at Swordpoint",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "Two rival ministers hire you as their secret dawn second—against each other. Fence with royal guards, Burgundy wine ledgers, and dual retainers before sunrise.",
+        "desk_note": "Full edition in Alexandre Dumas style with Court Scandal meter, duel tokens, and 6 endings."
+      },
+      "ru": {
+        "genre": "Плащ и шпага",
+        "shortGenre": "Исторический",
+        "title": "Двойной поклон при шпаге",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "Два первых министра тайно наняли вас секундантом на одну и ту же дуэль на рассвете — друг против друга. Проведите ночь между гвардейцами, винными накладными и двойными авансами.",
+        "desk_note": "Полное издание в стиле Александра Дюма со шкалой Придворного скандала, уликами чести и 6 финалами."
+      },
+      "uk": {
+        "genre": "Плащ і шпага",
+        "shortGenre": "Історичний",
+        "title": "Подвійний уклін при шпазі",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "Два перші міністри таємно найняли вас секундантом на одну й ту саму дуель на світанку — один проти одного. Проведіть ніч між гвардійцями, винними накладними й подвійними завдатками.",
+        "desk_note": "Повне видання у стилі Александра Дюма зі шкалою Придворного скандалу, знаками честі та 6 фіналами."
+      }
+    },
+    "postapoc": {
+      "url": "postapoc.html",
+      "cover": "cover_postapoc.jpg",
+      "endings_key": "clearance_apocrypha_endings",
+      "en": {
+        "genre": "Post-Apocalypse",
+        "shortGenre": "Post-Apoc",
+        "title": "Fragment II of the Clearance Apocrypha",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "Three centuries after the Great Shutoff, monks illuminate a torn supermarket receipt in gold leaf. Descend into ruined Porto-Vetro Plaza to recover the missing Total line.",
+        "desk_note": "Full edition in Walter Miller style with Heresy of Insight meter, mall relics, and 6 endings."
+      },
+      "ru": {
+        "genre": "Постапокалипсис",
+        "shortGenre": "Постапокалипсис",
+        "title": "Фрагмент №2 из Апокрифа Распродаж",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "Спустя три века после Великого Выключения монахи переписывают золотом обгоревший чек из супермаркета. Спуститесь в руины «Порто-Ветро Плаза» за недостающей строкой «Итого».",
+        "desk_note": "Полное издание в стиле Уолтера Миллера со шкалой Ереси догадки, реликвиями руин и 6 финалами."
+      },
+      "uk": {
+        "genre": "Постапокаліпсис",
+        "shortGenre": "Постапокаліпсис",
+        "title": "Фрагмент №2 з Апокрифа Розпродажів",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "Через три століття після Великого Вимкнення ченці переписують золотом обгорілий чек із супермаркету. Спустіться в руїни «Порто-Ветро Плаза» по відсутній рядок «Разом».",
+        "desk_note": "Повне видання у стилі Волтера Міллера зі шкалою Єресі здогадки, реліквіями руїн і 6 фіналами."
+      }
+    },
+    "psychthriller": {
+      "url": "psychthriller.html",
+      "cover": "cover_psychthriller.jpg",
+      "endings_key": "dessert_alibi_endings",
+      "en": {
+        "genre": "Psychological Thriller",
+        "shortGenre": "Thriller",
+        "title": "Nothing Happened Before Dessert",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "An intimate dinner for three above Porto-Vetro—except a fifth glass sits half-empty, the clock is forty minutes slow, and every guest remembers the invitation differently.",
+        "desk_note": "Full edition in Agatha Christie Roger Ackroyd style with Timeline Cracks meter, dinner clues, and 6 endings."
+      },
+      "ru": {
+        "genre": "Психологический триллер",
+        "shortGenre": "Триллер",
+        "title": "Ничего не случилось к десерту",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "Камерный ужин на троих на вилле над Порто-Ветро — вот только пятый бокал уже отпит, часы отстают на сорок минут, а каждый гость помнит открытку по-своему.",
+        "desk_note": "Полное издание в духе Агаты Кристи со шкалой Нестыковок, уликами ужина и 6 финалами."
+      },
+      "uk": {
+        "genre": "Психологічний трилер",
+        "shortGenre": "Трилер",
+        "title": "Нічого не трапилося до десерту",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "Камерна вечеря на трьох на віллі над Порто-Ветро — та п’ятий келих уже надпитий, годинник відстає на сорок хвилин, а кожен гість пам’ятає листівку по-своєму.",
+        "desk_note": "Повне видання у стилі Агати Крісті зі шкалою Розбіжностей, доказами вечері та 6 фіналами."
+      }
+    },
+    "magicrealism": {
+      "url": "magicrealism.html",
+      "cover": "cover_magicrealism.jpg",
+      "endings_key": "porto_vetro_alley_endings",
+      "en": {
+        "genre": "Magical Realism",
+        "shortGenre": "Magic Realism",
+        "title": "The Book Where Someone Turned in Time",
+        "status": "Published · 37 nodes · 6 endings",
+        "blurb": "In Porto-Vetro, the notary floats two inches off the stones and olive oil ages backward. Bring your red-marked notebook to an unmarked bookbinder before sunset.",
+        "desk_note": "Full edition in Gabriel García Márquez style with Ink Memory meter, Porto-Vetro keepsakes, and 6 endings."
+      },
+      "ru": {
+        "genre": "Магический реализм",
+        "shortGenre": "Притча",
+        "title": "Книга, в которой вовремя свернули",
+        "status": "Издано · 37 узлов · 6 финалов",
+        "blurb": "В Порто-Ветро нотариус парит над брусчаткой, а масло молодеет в бутылках. Принесите старую тетрадь с красной правкой переплётчику в конце переулка.",
+        "desk_note": "Полное издание в стиле Габриэля Гарсиа Маркеса со шкалой Памяти чернил, символами города и 6 финалами."
+      },
+      "uk": {
+        "genre": "Магічний реалізм",
+        "shortGenre": "Притча",
+        "title": "Книжка, в якій вчасно звернули",
+        "status": "Видано · 37 вузлів · 6 фіналів",
+        "blurb": "У Порто-Ветро нотаріус ширяє над бруківкою, а олія молодшає у пляшках. Принесіть старий зошит із червоною правкою палітурнику в кінці провулка.",
+        "desk_note": "Повне видання у стилі Габріеля Гарсіа Маркеса зі шкалою Пам’яті чорнила, символами міста та 6 фіналами."
       }
     }
   }

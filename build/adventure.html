@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Twelve Knots to Reckoning | Maritime Adventure</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<meta name="description" content="Hired to ferry an old auxiliary-steam schooner out of Porto-Vetro, you discover its former captain owes half the sea. Navigate by sextant, boiler pressure, and forged bills of lading.">
+<meta property="og:type" content="book">
+<meta property="og:title" content="Twelve Knots to Reckoning">
+<meta property="og:description" content="Hired to ferry an old auxiliary-steam schooner out of Porto-Vetro, you discover its former captain owes half the sea. Navigate by sextant, boiler pressure, and forged bills of lading.">
+<meta property="og:image" content="cover_adventure.jpg">
+<style>
+  :root {
+    --bg: #121d24;
+    --card: #f8f3e8;
+    --ink: #1e2428;
+    --muted: #a9bac2;
+    --accent: #b8732a;
+    --border: #d8cdb8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    background: radial-gradient(ellipse at top, #1b2f3b 0%, #121d24 72%);
+    color: var(--ink);
+    font-family: Georgia, "Palatino Linotype", serif;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 740px; margin: 0 auto; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 12px; padding-bottom: 14px; margin-bottom: 22px;
+    border-bottom: 1px solid rgba(248,243,232,0.2);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px; color: #c8d6dc;
+  }
+  .brand { font-weight: 700; color: #f8f3e8; font-size: 15px; letter-spacing: 0.02em; }
+  .stats { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .pill {
+    background: rgba(248,243,232,0.1); border: 1px solid rgba(248,243,232,0.2);
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .lang-switch {
+    display: inline-flex; gap: 3px; padding: 2px; border-radius: 999px;
+    border: 1px solid rgba(248,243,232,0.2); font-size: 11px;
+  }
+  .lang-pill { padding: 2px 8px; border-radius: 999px; color: inherit; text-decoration: none; font-weight: 600; opacity: 0.75; }
+  .lang-pill:hover { opacity: 1; }
+  .lang-pill.active { background: var(--accent); color: #fff; opacity: 1; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 32px 34px; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+  }
+  h1 {
+    margin-top: 0; font-size: 25px; line-height: 1.3; color: var(--ink);
+    border-bottom: 1px solid var(--border); padding-bottom: 12px;
+  }
+  p { margin: 0 0 15px; font-size: 18px; }
+  p.bullet { padding-left: 14px; }
+  ol { margin: 0 0 16px; padding-left: 24px; font-size: 17px; }
+  li { margin-bottom: 6px; }
+  .ending-badge {
+    display: inline-block; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 8px;
+  }
+  .choices {
+    margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--border);
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  button.choice-btn {
+    text-align: left; background: #fdfaf2; border: 1px solid var(--border);
+    border-radius: 8px; padding: 13px 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 15px; line-height: 1.45; color: var(--ink); cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  button.choice-btn:hover {
+    background: var(--accent); border-color: var(--accent); color: #fff;
+    transform: translateY(-1px);
+  }
+  .toolbar {
+    margin-top: 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px; color: #c8d6dc;
+  }
+  .link-btn { background: none; border: none; color: inherit; cursor: pointer; padding: 4px 0; text-decoration: underline; }
+  .link-btn:hover { color: var(--accent); }
+  .cover-wrap {
+    position: relative; margin: -32px -34px 24px; border-radius: 12px 12px 0 0;
+    overflow: hidden; border-bottom: 1px solid var(--border);
+  }
+  .cover-wrap img { display: block; width: 100%; max-height: 460px; object-fit: cover; object-position: center 25%; }
+  .cover-title {
+    position: absolute; top: 0; left: 0; right: 0; padding: 26px 28px 38px;
+    background: linear-gradient(to bottom, rgba(18,29,36,0.84), transparent); color: #f8f3e8;
+  }
+  .cover-title h1 { margin: 0; padding: 0; border: none; color: #f8f3e8; font-size: 28px; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+  .cover-subtitle {
+    margin-top: 6px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #e6b873;
+  }
+  .blurb-label {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 10px;
+  }
+  @media (max-width: 600px) {
+    .card { padding: 22px 18px; }
+    .cover-wrap { margin: -22px -18px 20px; }
+    .cover-title h1 { font-size: 22px; }
+    p { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Twelve Knots to Reckoning</div>
+    <div class="stats">
+      <span class="pill" id="stat-pill"></span>
+      <span class="pill" id="items-pill"></span>
+      <span class="pill" id="endings-pill"></span>
+      <nav class="lang-switch" aria-label="Language"><a class="lang-pill active" href="adventure.html" onclick="setLang('en')">EN</a><a class="lang-pill" href="ru/adventure.html" onclick="setLang('ru')">RU</a><a class="lang-pill" href="uk/adventure.html" onclick="setLang('uk')">UK</a></nav>
+    </div>
+  </header>
+
+  <main class="card" id="scene"></main>
+
+  <div class="toolbar">
+    <a class="link-btn" href="index.html">← Library</a>
+    <button class="link-btn" id="back-btn" onclick="goBack()">← Step back</button>
+    <button class="link-btn" onclick="goCover()">Cover & Blurb</button>
+    <button class="link-btn" onclick="restart()">Restart</button>
+  </div>
+</div>
+
+<script>
+const NODES = {"A01": {"id": "A01", "title": "A01. Inspection Abeam of *Triton*", "body": "<p>You ordered the mainsail lowered and hove to two cables off <em>Triton</em>. The eighteen-gun frigate of the Royal Hydrographic Service looked immaculate: fresh white planking, polished copper running lights, and sixteen seamen drawn up in a straight line at the waist. Ten minutes later a whaleboat pulled alongside bearing a young lieutenant in a uniform with a golden sextant on his lapel.</p>\n<p>&quot;Lieutenant Sébastien Duval,&quot; he introduced himself, stepping over the bulwark with a leather portfolio under his arm. &quot;The schooner <em>Neptune-Bis</em> is listed among vessels with unsettled hydrographic dues. The former owner, Captain Krest, submitted to the Admiralty a chart of a nonexistent reef, collected a bounty, and sailed away without returning either the government chronometer or the advance.&quot;</p>\n<p>Behind your back, Mateo gave a meaningful cough. Duval cast an eye over the retractable propeller drive and requested either to step into the cabin to verify the ship&#x27;s papers, or to open the hatch of the third hold immediately.</p>", "choices": [{"text": "Invite the lieutenant into the wardroom and check the ship's commission against his warrant", "target": "A02"}, {"text": "Descend with the inspection party into the third hold and examine the mysterious cargo", "target": "A03"}], "isEnding": false}, "A02": {"id": "A02", "title": "A02. Cabin of Copper Tables", "body": "<p>In the cramped wardroom, Duval spread out his logarithmic tables and scrutinized your commission through a magnifying glass. Judging by his expression, the signature of the Porto-Vetro port notary was genuine, yet appended to it in fine script was a postscript: <em>&quot;All prior obligations of the vessel transfer to the bearer for the duration of the voyage.&quot;</em></p>\n<p>&quot;You see, Captain,&quot; Duval said dryly, snapping his portfolio shut, &quot;by the letter of maritime law I am bound to escort <em>Neptune-Bis</em> to the naval harbor for impoundment. Unless you prove right here that Captain Krest&#x27;s reef coordinates are accurate—or prefer to answer me from cannon-shot range.&quot;</p>\n<p>Outside the porthole, thick twilight was already settling; the pressure gauge in the stokehold held a steady four atmospheres, and the slide valve was warmed and ready for action.</p>", "choices": [{"text": "Dash onto the deck, give full steam to the screw, and outrun the frigate in the gathering dusk", "target": "A04", "delta": 1}, {"text": "Bring out the brass sextant and offer Duval a joint latitude check against the twilight horizon", "target": "A05"}], "isEnding": false}, "A03": {"id": "A03", "title": "A03. The Third Hold and the Adriatic Seal", "body": "<p>When the seamen lifted the heavy hatch cover, the third hold smelled not of gunpowder or contraband silk, but of warm southern Adriatic olive oil. In the center of the bare decking, lashed with hemp rope to a beam, stood a massive tin canister labeled <em>&quot;Adriatica. First Pressing&quot;</em> with a neat lead seal. Beside it lay a bill of lading made out to some tavernkeeper and a note from Krest: <em>&quot;If pirates ask—tell them it&#x27;s lubricant for precision chronometers.&quot;</em></p>\n<p>Lieutenant Duval sniffed the lead seal, shrugged, and jotted in his notebook: <em>&quot;Cargo culinary, non-taxable, though raises questions as to the sanity of the previous owner.&quot;</em> As you climbed the companionway, one of <em>Triton</em>&#x27;s sailors slipped on an oil slick, and boatswain Mateo managed to whisper that it would be wiser to bring the tin up on deck.</p>\n<p><em>(Item received: Tin of Adriatic olive oil)</em></p>", "choices": [{"text": "Offer to let Duval check your navigational calculations instead of seizing the vessel", "target": "A05"}, {"text": "Stage a \"minor breakdown\" of the windlass and distract the boarding party until dark", "target": "A06"}], "isEnding": false}, "A04": {"id": "A04", "title": "A04. Dash on the Bronze Screw", "body": "<p>You slammed the cabin door, shouted the order down the speaking tube, and forty seconds later white foam churned beneath <em>Neptune-Bis</em>&#x27;s stern. The bronze screw, rated for sixty revolutions per minute, spun up to eighty-five. The schooner practically leaped forward, leaving <em>Triton</em>&#x27;s whaleboat bobbing in her wake.</p>\n<p>A blank warning shot boomed from the frigate, but your light two-masted rig and steam propulsion swiftly carried you out into open water toward the eastern cape. The stokehold reeked of superheated copper, and the pressure needle clung stubbornly near the red line.</p>", "choices": [{"text": "Hold course along the rocky cape, where a fresh gale squall was already sweeping in from the south", "target": "A07"}], "isEnding": false}, "A05": {"id": "A05", "title": "A05. Duel of Two Sextants", "body": "<p>You brought the brass sextant onto the quarterdeck and stood shoulder to shoulder with Lieutenant Duval while the twilight horizon still cleanly parted sea from sky. Above the southern rim, bright Altair and Polaris had just kindled. Measuring angles to half a minute of arc, you worked the figures on a slate and pointed out an error in the old Admiralty almanac: the eastern current set all vessels three and two-tenths miles south of their reckoned parallel.</p>\n<p>Duval checked the logarithms twice, pushed his cap back, and smiled for the first time all evening. He carefully copied your figures into his field book and hailed his whaleboat:</p>\n<p>&quot;We&#x27;ll meet in San Marco roadstead, Captain, and compare almanacs before the board. Meanwhile, watch yourself: a fresh squall is already drawing off the cape.&quot;</p>\n<p><em>(Item received: Current calculation)</em></p>", "choices": [{"text": "Take the helm and meet the storm gust alongside the crew", "target": "A07"}], "isEnding": false}, "A06": {"id": "A06", "title": "A06. Windlass Ruse", "body": "<p>While Duval examined the logbook on the poop, Mateo innocently pulled the cotter pin from the bow windlass pawl. The heavy anchor chain thundered overboard, throwing up a plume of spray right under the whaleboat&#x27;s bow. All six seamen from <em>Triton</em> rushed to help haul it back, and while the lieutenant sorted out the rigging in the dark, you quietly severed the towline and slipped under sail into the coastal surf belt.</p>\n<p>By midnight the frigate&#x27;s lights lay far astern, but the barometer plunged sharply to 744 millimeters.</p>", "choices": [{"text": "Prepare the schooner to meet the storm squall off the eastern cape", "target": "A07"}], "isEnding": false}, "A07": {"id": "A07", "title": "A07. Squall off Cape Arrow", "body": "<p>The wind struck from the northeast at forty knots, hurling salty crests straight onto the forecastle. <em>Neptune-Bis</em> groaned through every rib, yet rode the swell remarkably steady. Suddenly a stoker&#x27;s shout rang out of the speaking tube: the pitching had blown the copper gasket on the bypass cock, and steam was venting into the engine room.</p>\n<p>Mateo shut off the main valve of the auxiliary boiler, dived down the hatch with a wrench, and fitted a fresh copper washer in three minutes flat. While he was at it, inside a sealed tool locker behind the boiler he discovered an untouched spare bronze valve stamped with the Porto-Vetro shipyard mark—someone had stashed it for a rainy day. By morning the gale blew itself out, leaving a clean, scrubbed swell astern.</p>\n<p><em>(Item received: Spare valve)</em></p>", "choices": [{"text": "Take a morning sun sight and refine your drift after the storm", "target": "A08"}], "isEnding": false}, "A08": {"id": "A08", "title": "A08. Nocturnal Latitude Sight", "body": "<p>When the clouds parted, the sky above the ocean opened in crystal clarity, like a draft on blue paper. You stepped onto the bridge with the chronometer, checking Greenwich time with a correction for mainspring temperature. The calculation showed that storm drift had carried the schooner four cables south, yet now you were running squarely in the deep-water channel and could enter on the predawn tide without risking a sandbank.</p>\n<p>Boatswain Mateo checked the rigging and nodded toward the dark notch on the eastern horizon: within an hour the coastal shoals would begin.</p>", "choices": [{"text": "Pilot the schooner toward the morning strait by refined dead reckoning", "target": "A09"}], "isEnding": false}, "A09": {"id": "A09", "title": "A09. Rendezvous in the Morning Mist", "body": "<p>Scarcely had gray dawn broken over the water when the white revolving beam of the San Marco lighthouse blinked dead ahead—once every twenty seconds, just as the pilot book promised. That very minute, out of the mist to starboard emerged the tall topsails of <em>Triton</em>, while from the southern flank the low-slung privateer brigantine under a black pennant was closing on the same harbor.</p>\n<p>It seemed all of Captain Krest&#x27;s creditors had arranged to meet at a single point just as the harbor gates opened.</p>", "choices": [{"text": "Enter the narrow harbor mouth between the two sails", "target": "F01"}], "isEnding": false}, "B01": {"id": "B01", "title": "B01. Interception in the Southern Strait", "body": "<p>No sooner had <em>Neptune-Bis</em> laid onto the southern tack than the swift brigantine <em>Swallow</em> darted out from behind the basalt crags. At her topsail fluttered the pennant of the coastal privateers&#x27; guild, and two bow swivel guns were pointed ostentatiously your way—though with the air of pieces that had not seen a cleaning rod in ages.</p>\n<p>While you slackened speed, boatswain Mateo went down into the third hold and a minute later hauled a sealed tin canister onto the deck. Its label read <em>&quot;Adriatica. First Pressing&quot;</em>, and on the reverse Krest had penciled: <em>&quot;For Clara: finest grade for navigational chronometers.&quot;</em> Clearly, the former captain had been paying off the pirates with ordinary Adriatic olive oil passed off as an ultra-rare technical lubricant.</p>\n<p><em>(Item received: Tin of Adriatic olive oil)</em></p>", "choices": [{"text": "Receive Captain Clara's boat and open parley on the quarterdeck", "target": "B02"}, {"text": "Slip down to the engine room for a minute and inspect the boiler before bargaining", "target": "B03"}], "isEnding": false}, "B02": {"id": "B02", "title": "B02. Parley with Captain Clara", "body": "<p>Captain Clara &quot;Storm Flag&quot; came aboard in a long salt-stained frock coat with two bronze pistols tucked into her sash, yet without the slightest inclination toward needless gunfire. She briskly unfolded a grease-stained promissory note signed by Arnold Krest exactly six months ago.</p>\n<p>&quot;Krest owes the guild four hundred piastres in freight, or that secret gear-lubricant formula of his,&quot; Clara said, squinting at your copper smokestack. &quot;I can see you&#x27;re not Krest himself—just a delivery skipper with a piece of paper. Still, the debt clings to the hull. Either you put the cargo on the barrelhead, or settle for passage peaceably—well, or try bolting through the reef channel on that steam rattletrap of yours.&quot;</p>", "choices": [{"text": "Shout full ahead down the speaking tube, yank the regulator lever, and burst through the reefs under screw", "target": "B04", "delta": 1}, {"text": "Produce the ship's commission and offer Clara a sober reckoning on the old promissory notes", "target": "B05"}], "isEnding": false}, "B03": {"id": "B03", "title": "B03. Engine Room Inspection", "body": "<p>You climbed down the steep iron ladder into the stuffy stokehold, where the cylinder of the auxiliary engine hummed steadily. The stoker pointed to a weeping stuffing box and fished a spare bronze valve stamped with the Porto-Vetro shipyard mark out of the tool locker.</p>\n<p>While you examined the slide valve, footsteps sounded overhead: <em>Swallow</em>&#x27;s crew were already throwing gangplanks across to your bulwark. There was no time for lengthy preparations, yet a sound spare valve lent considerable confidence in the machinery.</p>\n<p><em>(Item received: Spare valve)</em></p>", "choices": [{"text": "Return to the deck and steer the dispute onto commercial ground", "target": "B05"}, {"text": "Prepare a signal flare to distract the privateers with a false shore light", "target": "B06"}], "isEnding": false}, "B04": {"id": "B04", "title": "B04. Passage Through the Reefs", "body": "<p>You yanked the steam regulator lever all the way to the stop. The boiler boomed in a deep baritone, the pressure gauge jumped to five and a half atmospheres, and <em>Neptune-Bis</em> surged into the narrow corridor between basalt fangs. From <em>Swallow</em>&#x27;s stern came an admiring whistle: no sailing brigantine would ever dare run straight through the surf-lashed passage in such a boil of breakers.</p>\n<p>The bronze screw chopped water like clockwork, and twelve minutes later you shot out into clear deep water—at the very instant a plume of smoke from a customs cutter appeared on the southern horizon.</p>", "choices": [{"text": "Bleed off excess steam and watch the outer fairway, where foreign sails have appeared again", "target": "B07"}], "isEnding": false}, "B05": {"id": "B05", "title": "B05. Bargaining over Promissory Notes", "body": "<p>You spread the ship&#x27;s commission across the hatch and proved to Clara with figures in hand that a delivery captain is liable only for hull preservation, whereas the previous owner had mortgaged the hold three times over. Better still, you showed her the sea chart: to the north, <em>Triton</em>&#x27;s sails already loomed, and from the west a customs cutter was closing in.</p>\n<p>&quot;If you start boarding now,&quot; you observed calmly, &quot;instead of profit you&#x27;ll get an eighteen-gun frigate. On the other hand, we can sail in column to San Marco and settle accounts inside the harbor.&quot;</p>\n<p>Clara gave a wry smile, folded the promissory note, and ordered her seamen to slacken the lines.</p>", "choices": [{"text": "Agree on a signal and slip away together from the approaching customs cutter", "target": "B07"}], "isEnding": false}, "B06": {"id": "B06", "title": "B06. False Signal Light", "body": "<p>At your order, Mateo lashed an oakum-soaked torch to the stern dinghy and lowered it onto the water while the schooner slipped into the shadow of a tall sea cliff. For a minute the privateers aboard <em>Swallow</em> mistook the flame for a shore beacon or a patrol cutter and put their helm to port, giving you a half-mile lead.</p>\n<p>Before long, however, Clara saw through the trick and gave chase—more out of stubborn pride now, especially since the smoke of a real customs vessel had indeed appeared on the horizon.</p>", "choices": [{"text": "Use the general confusion to slip past the customs cutter along the shoal", "target": "B07"}], "isEnding": false}, "B07": {"id": "B07", "title": "B07. Evading the Customs Cutter", "body": "<p><em>Swallow</em> rounded the reef ridge by the outer fairway and caught up with you just as the customs steam cutter <em>Dragonfly</em> hove into view. The cutter bore down on an intercept angle of three points, aiming to pin both vessels against the shoal. You checked the depth from the tide tables: forty minutes remained until dead low water, and a schooner drawing eight feet could skim over the sandbank where the cutter would inevitably run aground.</p>\n<p><em>Neptune-Bis</em> glided across the pale-green strip of water, her keel barely grazing the sand, and <em>Swallow</em> followed half a cable astern. The customs officers blew a belated whistle and sheered off toward the deep channel.</p>", "choices": [{"text": "Inspect the stuffing boxes and slide valve in the engine room before entering port", "target": "B08"}], "isEnding": false}, "B08": {"id": "B08", "title": "B08. Slide-Valve Repair in Open Water", "body": "<p>No sooner had the danger passed than the steam engine&#x27;s slide-valve chest answered with a dry metallic knock. You stopped the screw for ten minutes, unbolted the cover, and together with the stoker overhauled the linkage, truing the clearance with a brass feeler gauge. The engine resumed its even whisper, and <em>Neptune-Bis</em> laid onto a night course along the coastal shoal.</p>\n<p><em>Swallow</em> held station two cables to leeward—Clara clearly had no intention of letting her promissory note slip away on the final leg.</p>", "choices": [{"text": "Set all sail and steer for the morning strait on the reckoned compass point", "target": "B09"}], "isEnding": false}, "B09": {"id": "B09", "title": "B09. Approaching San Marco", "body": "<p>A predawn land breeze carried the scent of salt docks and bituminous coal. Ahead in the morning mist flashed the white intermittent beam of the San Marco lighthouse, while to port, from the open sea, the tall topsails of the royal frigate <em>Triton</em> were already taking shape.</p>\n<p>The fate of the delivery voyage would be decided in the narrow entrance strait: here converged naval hydrography, the privateers&#x27; guild, and your own reliance on the steam engine.</p>", "choices": [{"text": "Enter the narrow harbor mouth between the two sails", "target": "F01"}], "isEnding": false}, "C01": {"id": "C01", "title": "C01. Entering the Nameless Lagoon", "body": "<p>You turned southwest strictly along the dotted line drawn in red editorial pencil in the margins of the old pilot chart beside the note: <em>&quot;verify on site.&quot;</em> At thirty-nine degrees forty-eight minutes north latitude and thirteen degrees fifty-two minutes east longitude, where official charts promised only an empty abyss two hundred fathoms deep, a horseshoe-shaped ridge of black basalt rose abruptly from the sea.</p>\n<p>Sounding the depth with a lead line, you carefully piloted <em>Neptune-Bis</em> through a narrow breach into a quiet circular lagoon. The water here had a curious turquoise hue and steamed in the sunset air like a giant copper vat. Above a coastal ledge loomed a half-ruined wooden watchtower.</p>\n<p><em>(Item received: Red-penciled pilot chart)</em></p>", "choices": [{"text": "Take a water sample overside and investigate the underwater thermal spring", "target": "C02"}, {"text": "Lower a boat to shore and inspect Captain Krest's abandoned station", "target": "C03"}], "isEnding": false}, "C02": {"id": "C02", "title": "C02. Submarine Geyser and Compass Anomaly", "body": "<p>A thermometer lowered on a line read thirty-six degrees Celsius right at the keel, while the binnacle compass needle began swinging slowly eighteen degrees to the west—the basalt seabed was rich in magnetite.</p>\n<p>Boatswain Mateo, however, peered into the steam engine&#x27;s condenser and grinned: the warm seawater made it possible to preheat the boiler feed tank virtually for free, saving a good third of the coal—though pressure would climb faster than reckoned.</p>", "choices": [{"text": "Feed the warm lagoon water into the boiler tank and build steam for the return dash", "target": "C04", "delta": 1}, {"text": "Measure the magnetic declination and carry out a precise triangulation of the shoreline", "target": "C05"}], "isEnding": false}, "C03": {"id": "C03", "title": "C03. Abandoned Observatory", "body": "<p>On the basalt terrace stood a tidy shack of ship&#x27;s planking with a hinged roof, a theodolite on a tripod, and a stack of faded barograms. This was no pirate lair at all, but Captain Krest&#x27;s secret weather station: judging by the logs, the old adventurer had spent years trying to prove to the Admiralty the existence of a new volcanic islet, only to lose his money at cards on every return voyage and sell shares in nonexistent treasure.</p>\n<p>On an oak table, weighted down with a stone, lay a rough notebook of coordinates—and beneath it an unpaid bill to a Porto-Vetro carpenter for three pounds of copper nails for this very &quot;secret observatory.&quot;</p>", "choices": [{"text": "Check sights with the theodolite and plot the exact contours of the atoll on paper", "target": "C05"}, {"text": "Examine the rough ship's log with its red-pencil marginalia", "target": "C06"}], "isEnding": false}, "C04": {"id": "C04", "title": "C04. Volcanic Steam Pressure", "body": "<p>The feed pipe rumbled as it drew in the warmed, mineral-rich water of the lagoon, and the pressure needle crept steadily past the five-atmosphere mark. The auxiliary screw churned the turquoise water with a deep bass hum, testing its thrust.</p>\n<p>You now had enough range to cross the strait before dawn on the steam engine alone, even if the wind dropped to a dead calm. Off toward the shoal, Mateo spotted an old buoy with a line made fast to it.</p>", "choices": [{"text": "Haul the buoy alongside and see what Captain Krest left on the bottom", "target": "C07"}], "isEnding": false}, "C05": {"id": "C05", "title": "C05. Triangulation of the Atoll", "body": "<p>You spent two hours surveying the shoreline, pacing off a baseline with a measuring rope and checking angles with the brass sextant. The figures fell onto the graph paper flawlessly: the island proved to be the summit of a submarine volcano four cables across, displaced relative to old pilot charts by exactly three and a half miles due to a steady eastern current.</p>\n<p>Such a draft would be worth more to the Admiralty than any pirate hoard—if you could bring it to port before the vessel was impounded for debt. At the edge of the shoal you noticed a sunken wooden chest bound in copper.</p>\n<p><em>(Item received: Current calculation)</em></p>", "choices": [{"text": "Examine the sunken chest right at the water's edge", "target": "C07"}], "isEnding": false}, "C06": {"id": "C06", "title": "C06. Margin Notes", "body": "<p>Krest&#x27;s rough log contained not a single word about gold: instead, every page recorded deep-current temperatures, formulas for calculating the pitch of a bronze propeller, and caustic remarks in red editorial pencil—the former captain seemed to have been arguing with some unseen editor of a nautical almanac. On the final page stood an exact tide table for the lagoon and a sketch of a buoy off the southern reef.</p>", "choices": [{"text": "Head to the southern reef and raise the chest marked by the buoy", "target": "C07"}], "isEnding": false}, "C07": {"id": "C07", "title": "C07. Chest of Instruments", "body": "<p>Using tackle, you hauled from the shallows a sealed copper box wrapped in tarred canvas. Inside lay neither doubloons nor pearls—only a perfectly preserved spare bronze valve, a sealed oilcan, a packet of original blueprints for <em>Neptune-Bis</em>&#x27;s auxiliary screw, and a note from Krest on a port tavern billhead: <em>&quot;In case of my demise, consider all of the above the property of innkeeper Luigi toward my outstanding macaroni tab.&quot;</em></p>\n<p>It seemed the former captain had hidden here the one truly valuable thing he still possessed: the engineering documentation for his finest invention.</p>\n<p><em>(Item received: Spare valve)</em></p>", "choices": [{"text": "Wait for the ebb tide and pilot the schooner out through the narrow breach in the reef", "target": "C08"}], "isEnding": false}, "C08": {"id": "C08", "title": "C08. Out on the Ebb", "body": "<p>At three o&#x27;clock sharp in the morning, the ebb current swept water from the lagoon into the ocean at four knots. You aligned the schooner dead along the breach axis, gripping the wheel with both hands as the basalt walls slid past two fathoms from the rail. The moment <em>Neptune-Bis</em>&#x27;s bow broke out onto the open swell, Mateo let fly the sheets, and the wind caught the vessel toward the mainland.</p>\n<p>Through the night the deck rode smooth, and by the predawn hour the approach fairway to the mainland coast opened on the horizon.</p>", "choices": [{"text": "Pilot the schooner into the morning strait on the refined course", "target": "C09"}], "isEnding": false}, "C09": {"id": "C09", "title": "C09. Course for San Marco", "body": "<p>The sun was just rising over the sea, tinting the sails the color of old copper, as <em>Neptune-Bis</em> approached the outer roadstead of San Marco. To starboard the royal frigate <em>Triton</em> was heaving to, to port the privateer brigantine <em>Swallow</em> rocked on the swell, and dead ahead gleamed the white granite tower of the lighthouse.</p>\n<p>Every thread of other men&#x27;s promissory notes, pilot charts, and old accounts had drawn tight to a single point on the map—and now everything hinged on which argument you laid on the deck first.</p>", "choices": [{"text": "Enter the narrow harbor mouth between the two sails", "target": "F01"}], "isEnding": false}, "E01": {"id": "E01", "title": "E01. Ending 1: The Hydrographer's Triumph", "body": "<p>You hoisted the white parley pennant to the gaff, awaited Lieutenant Duval&#x27;s boat right by the entrance buoy, and spread across the hatch the sheet of angular sightings taken with your brass sextant. Figures accurate to a tenth of a minute confirmed the correction for the eastern current—and explained why the old charts erred by more than three miles.</p>\n<p>Two hours later the San Marco port commission officially credited the discovery toward the royal bounty in the name of the schooner <em>Neptune-Bis</em>. Captain Krest&#x27;s old debt was written off into the Admiralty archives, Duval personally shook your hand on the embankment, and at the bottom of the sextant&#x27;s velvet case there remained the cracked copper obol—still the most reliable counterweight in the world.</p>", "choices": [], "isEnding": true}, "E02": {"id": "E02", "title": "E02. Ending 2: Full Steam Through the Gale", "body": "<p>You shouted the maximum order down the speaking tube and shoved the steam regulator lever hard against the stop—the pressure needle pinned itself against the limiter at six atmospheres. The bronze screw churned the water astern, <em>Neptune-Bis</em> stretched taut as a bowstring, and charged down the channel at an honest twelve knots—faster than frigate and privateer brigantine alike.</p>\n<p>No one had time to fire a shot or throw a grappling hook: the schooner skimmed past the granite breakwater, blew off steam right beside the customs wharf, and dropped anchor on the exact minute stipulated in the shipping contract. The port notary could only throw up his hands, pay you a double fee for punctuality, and advise you to sign on with a steam express next time.</p>", "choices": [], "isEnding": true}, "E03": {"id": "E03", "title": "E03. Ending 3: Contract on a Tin of Oil", "body": "<p>You ordered the boarding ladder lowered on <em>Swallow</em>&#x27;s side and solemnly carried out onto the deck the sealed tin labeled <em>&quot;Adriatica. First Pressing.&quot;</em> Captain Clara inspected the lead seal, sniffed the stopper, and nodded with the air of a connoisseur: the guild had long awaited the &quot;secret lubricant&quot; for its boarding chronometers.</p>\n<p>Right on the lid of the tin, Clara crossed out Krest&#x27;s old promissory note, scrawled a receipt of full settlement underneath, and fired a salute into the air from a bronze pistol. While <em>Triton</em> was still coming about in the narrow fairway, <em>Neptune-Bis</em> glided calmly into harbor free of a single debt—and boatswain Mateo chuckled for a week afterward whenever he looked at the salads in the local tavern.</p>", "choices": [], "isEnding": true}, "E04": {"id": "E04", "title": "E04. Ending 4: Patent on the Bronze Screw", "body": "<p>Mooring at the San Marco repair quay, you first invited the senior dockyard engineer aboard. The spare bronze valve, trued slide valve, and blueprints of the retractable shaft impressed him far more than any naval exploit: in those days, sailing schooners with an auxiliary steam engine were still a daring rarity.</p>\n<p>The dockyard immediately bought out the mortgage on <em>Neptune-Bis</em> from the client in order to test the mechanism. Instead of a humble delivery skipper, you received the post of chief engineer of the new coastal line between San Marco and Porto-Vetro—complete with your own office, drafting tables, and the right never to answer Captain Krest&#x27;s old letters.</p>", "choices": [], "isEnding": true}, "E05": {"id": "E05", "title": "E05. Ending 5: Impoundment by the Book", "body": "<p>You stood at the helm, holding the ship&#x27;s commission high, and demanded a strict hearing under the maritime commercial code. The hearing proved brief and immaculate: forty minutes later in San Marco roadstead, a court bailiff affixed an official seal to the mast as security for the former owner&#x27;s debts, and the crew were politely asked to step ashore with their personal valises.</p>\n<p>You were paid the contractually stipulated per diem for three days of coastal sailing—just enough to cover a ticket on the return mail steamer to Porto-Vetro. In farewell, boatswain Mateo gifted you a brass button from his jacket and remarked that men drown faster in a sea of paper than in a real one.</p>", "choices": [], "isEnding": true}, "E06": {"id": "E06", "title": "E06. Ending 6: Captain of a New Horizon", "body": "<p>When the voyage&#x27;s client learned how many creditors had gathered around the San Marco pier, he hastened to renounce all claims to the troublesome schooner. Taking advantage of the commotion, you and boatswain Mateo pooled your savings and bought <em>Neptune-Bis</em> at public auction for the price of an old anchor and two tons of coal.</p>\n<p>At dawn the schooner put out into the strait once more—this time without anyone else&#x27;s commission, but with the red-penciled pilot chart on the navigator&#x27;s table. Astern remained both frigates and promissory notes, while ahead, at thirty-nine degrees forty-eight minutes north latitude and thirteen degrees fifty-two minutes east longitude, waited a nameless turquoise lagoon not marked on any map in the world.</p>", "choices": [], "isEnding": true}, "F01": {"id": "F01", "title": "F01. Mouth of San Marco Harbor", "body": "<p>The entrance to San Marco harbor resembled a clockwork mechanism in which three gears had meshed at once. To windward, the royal frigate <em>Triton</em> had already hoisted the signal flag &quot;Heave to&quot;; from the south, the privateer brigantine <em>Swallow</em> had come abeam of the breakwater; and from the shore post blinked the customs lantern.</p>\n<p>In your hands were <em>Neptune-Bis</em>, eight feet of draft, twelve possible knots under screw and sail, and a sheaf of other men&#x27;s obligations that nobody but you meant to settle. Boatswain Mateo quietly laid his palm on the wheel and looked at you: the time had come to choose how you would close this voyage.</p>", "choices": [{"text": "Take a morning sun sight with the sextant and present *Triton*'s officers with the exact current calculation", "target": "E01", "req": ["survey"]}, {"text": "Drive boiler pressure past the red line and burst into port at twelve knots", "target": "E02", "req": ["high_steam"]}, {"text": "Set the tin of Adriatic olive oil on the bulwark and settle the old promissory note with the privateers", "target": "E03", "req": ["adriatic_oil"]}, {"text": "Hand the harbor master the spare valve and prove the engineering value of the screw", "target": "E04", "req": ["valve"]}, {"text": "Moor at the merchant quay, play on the client's panic, and sail west by the red-penciled pilot chart", "target": "E06", "req": ["red_chart"]}, {"text": "Present only the ship's commission and demand an impoundment inventory by the letter of the law", "target": "E05"}], "isEnding": false}, "N01": {"id": "N01", "title": "N01. Pier No. 4 in Porto-Vetro", "body": "<p>On the morning of October 14, the harbor of Porto-Vetro smelled of pitch, bituminous coal, and fresh printer&#x27;s ink—shipyard No. 4 was just loading another batch of pilot charts. Over your left shoulder creaked the bowsprit of the two-masted schooner <em>Neptune-Bis</em>, and in your right hand you held a stiff sheet of parchment with a wax seal: a standard delivery commission to sail the vessel to the port of San Marco, one hundred and eighty miles to the southeast.</p>\n<p>The former owner, the legendary Captain Arnold Krest, had vanished three days earlier, leaving behind a brass pressure gauge on the counting-house desk in lieu of instructions, along with a note: <em>&quot;Retractable screw, eight-foot draft, no smoking in the hold.&quot;</em> On deck you were met by boatswain Mateo—a man with the face of an old mooring bitt and a habit of speaking only of things that could be measured in fathoms.</p>\n<p>&quot;Boiler&#x27;s warmed to two atmospheres, Captain,&quot; Mateo reported, nodding toward the low copper smokestack abaft the mainmast. &quot;The old skipper fitted the schooner with an auxiliary steam engine and a bronze propeller. Said in a dead calm it could outrun even a customs frigate. And he asked that nobody look into the third hold without dire necessity.&quot;</p>\n<p>You checked the aneroid barometer in the wheelhouse: the needle rested at 758 millimeters and trembled almost imperceptibly toward a drop. Fifteen minutes remained before the harbor gates closed.</p>", "choices": [{"text": "Cast off the mooring lines, set the jib, and leave the harbor under sail and low steam", "target": "N02"}], "isEnding": false}, "N02": {"id": "N02", "title": "N02. Fog on the 41st Parallel", "body": "<p>By noon, when <em>Neptune-Bis</em> had passed forty-one degrees twenty-two minutes north latitude and fourteen degrees eighteen minutes east longitude, the sea turned into a thick pewter platter. Fog settled upon the water so densely that from the stern one could barely make out the foresail. Boatswain Mateo pressed his ear to the copper bell of the speaking tube and gave a low whistle: somewhere abeam to port, no more than five cables off, foreign blocks creaked and the muffled toll of a ship&#x27;s bell carried across the water.</p>\n<p>Astern, from the direction of Porto-Vetro, a thin plume of brown coal smoke rose above the gray veil—someone was following in your wake under steam, without slackening speed. The pressure gauge in the stokehold showed a calm three and a half atmospheres, though the slide valve was squeaking.</p>\n<p>&quot;If we give full steam to the bronze screw,&quot; Mateo remarked, resting his hand on the steam regulator lever, &quot;we&#x27;ll shake the pursuer in twenty minutes. Mind you, the boiler&#x27;s old, and the gauges will start dancing. Or we can douse all lights and slip into the fog under a single staysail—though then that oncoming sail will pass mighty close.&quot;</p>", "choices": [{"text": "Raise boiler pressure to five atmospheres and drive the bronze screw at full revolutions", "target": "N03", "delta": 1}, {"text": "Bank the furnace and glide silently into the fog bank under a single staysail", "target": "N03"}], "isEnding": false}, "N03": {"id": "N03", "title": "N03. Fork of Three Courses", "body": "<p>An hour later the fog lifted as abruptly as it had blanketed the strait, and you finally opened Captain Krest&#x27;s locked navigator&#x27;s chest. Inside lay a superb brass sextant in a velvet case—and beneath its mirror, as an improvised counterweight, someone had affixed with sealing wax a cracked copper obol of unknown minting. There too lay three folded documents: an Admiralty summons in Krest&#x27;s name, a promissory note from the coastal privateers&#x27; guild, and a faded pilot chart with coordinates corrected in red editorial pencil and a margin note: <em>&quot;verify on site.&quot;</em></p>\n<p>At that very instant the lookout hailed from the crosstrees: dead ahead, a mile to the east, the royal frigate <em>Triton</em> was bowling along under all topsails; from the south, around a rocky cape, a low-slung brigantine flying a black pennant was rounding into view; and ahead to the southwest the horizon was clear—yet that was precisely where the dotted line ran, drawn in red editorial pencil past every known shoal.</p>\n<p><em>(Item received: Brass sextant)</em></p>", "choices": [{"text": "Close with the frigate *Triton* and present the ship's commission by the book", "target": "A01"}, {"text": "Turn into the southern strait and find out what the privateer brigantine wants", "target": "B01"}, {"text": "Set a southwest course and investigate the uncharted atoll from the red-penciled pilot chart", "target": "C01"}], "isEnding": false}, "COVER": {"id": "COVER", "title": "Twelve Knots to Reckoning", "body": "<p>You were hired for one short coastal run — to deliver the weathered yet remarkably nimble schooner <em>Neptune-Bis</em>, fitted with a bronze auxiliary propeller, from Porto-Vetro to the neighboring port under a standard power of attorney.</p>\n<p>Scarcely has the shore vanished in fog when strange sails rise on the horizon: its former captain has managed to chart an unmapped archipelago, offend the Royal Hydrographic Office, and pledge half the hold to privateers. Now every degree of latitude is a choice between celestial bearings, boiler pressure, and someone else&#x27;s bills.</p>", "choices": [{"text": "Cast off from Pier 4 in Porto-Vetro", "target": "N01"}], "isEnding": false, "isCover": true}};
+const ITEM_TRIGGERS = {"N03": ["sextant"], "A03": ["adriatic_oil"], "A05": ["survey"], "A07": ["valve"], "B01": ["adriatic_oil"], "B03": ["valve"], "C01": ["red_chart"], "C05": ["survey"], "C07": ["valve"]};
+const STAT_NODES = new Set([]);
+const INIT_ITEMS = ["poa"];
+const ENDINGS_KEY = "neptune_bis_endings";
+const STAT_TYPE = "steam";
+const HIGH_KEY = "high_steam";
+const STAT_LABEL = "Steam Pressure";
+const INV_LABEL = "Gear";
+const ENDING_BADGE_TPL = "Ending unlocked ({found} of 6) • Steps: {steps}";
+const ENDINGS_PILL_TPL = "Endings: {found} / 6";
+const GENRE_LABEL = "Maritime Adventure";
+const BLURB_LABEL = "Blurb";
+const COVER_SRC = "cover_adventure.jpg";
+
+let state = {
+  current: 'COVER',
+  history: [],
+  items: new Set(INIT_ITEMS),
+  stat: 0,
+  steps: 0
+};
+
+function setLang(code) {
+  try { localStorage.setItem('library_lang', code); } catch {}
+}
+
+function loadEndings() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(ENDINGS_KEY) || '[]'));
+  } catch { return new Set(); }
+}
+
+function saveEnding(eid) {
+  const s = loadEndings();
+  s.add(eid);
+  try { localStorage.setItem(ENDINGS_KEY, JSON.stringify([...s])); } catch {}
+  return s;
+}
+
+function render() {
+  const node = NODES[state.current];
+  if (ITEM_TRIGGERS[state.current]) {
+    ITEM_TRIGGERS[state.current].forEach(it => state.items.add(it));
+  }
+
+  let endingsSet = loadEndings();
+  let endingBadge = '';
+  if (node.isEnding) {
+    endingsSet = saveEnding(node.id);
+    const msg = ENDING_BADGE_TPL.replace('{found}', endingsSet.size).replace('{steps}', state.steps);
+    endingBadge = `<div class="ending-badge">${msg}</div>`;
+  }
+
+  const statVal = STAT_TYPE === 'steps' ? state.steps : state.stat;
+  document.getElementById('stat-pill').textContent = `${STAT_LABEL}: ${statVal}`;
+  document.getElementById('items-pill').textContent = `${INV_LABEL}: ${state.items.size}`;
+  document.getElementById('endings-pill').textContent = ENDINGS_PILL_TPL.replace('{found}', endingsSet.size);
+  document.getElementById('back-btn').style.visibility = state.history.length ? 'visible' : 'hidden';
+
+  const visibleChoices = node.choices.filter(c => {
+    if (!c.req) return true;
+    return c.req.some(r => (HIGH_KEY && r === HIGH_KEY) ? state.stat >= 2 : state.items.has(r));
+  });
+
+  const choicesHtml = visibleChoices.map(c =>
+    `<button class="choice-btn" onclick="choose('${c.target}', ${c.delta || 0})">${c.text}</button>`
+  ).join('');
+
+  const headerHtml = node.isCover ? `
+    <div class="cover-wrap">
+      <img src="${COVER_SRC}" alt="${node.title}">
+      <div class="cover-title">
+        <div class="cover-subtitle">${GENRE_LABEL}</div>
+        <h1>${node.title}</h1>
+      </div>
+    </div>
+    <div class="blurb-label">${BLURB_LABEL}</div>
+  ` : `
+    ${endingBadge}
+    <h1>${node.title}</h1>
+  `;
+
+  document.getElementById('scene').innerHTML = `
+    ${headerHtml}
+    ${node.body}
+    <div class="choices">${choicesHtml}</div>
+  `;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function choose(target, extraDelta = 0) {
+  if (target === 'N01' && (NODES[state.current].isEnding || state.current === 'COVER' || state.current === 'TEA_BREAK')) {
+    restart();
+    return;
+  }
+  state.history.push({
+    current: state.current,
+    items: new Set(state.items),
+    stat: state.stat,
+    steps: state.steps
+  });
+  state.current = target;
+  if (target !== 'COVER' && target !== 'TEA_BREAK') {
+    state.steps += 1;
+  }
+  state.stat += extraDelta;
+  if (STAT_NODES.has(target)) {
+    state.stat += 1;
+  }
+  render();
+}
+
+function goBack() {
+  if (!state.history.length) return;
+  const prev = state.history.pop();
+  state.current = prev.current;
+  state.items = prev.items;
+  state.stat = prev.stat;
+  state.steps = prev.steps;
+  render();
+}
+
+function goCover() {
+  state = { current: 'COVER', history: [], items: new Set(INIT_ITEMS), stat: 0, steps: 0 };
+  render();
+}
+
+function restart() {
+  state = { current: 'N01', history: [], items: new Set(INIT_ITEMS), stat: 0, steps: 0 };
+  render();
+}
+
+render();
+</script>
+</body>
+</html>

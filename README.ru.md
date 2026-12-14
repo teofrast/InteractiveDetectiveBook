@@ -2,45 +2,42 @@
 
 **Языки:** [English](README.md) | **Русский** | [Українська](README.uk.md)
 
-> **Статус:** Изданы все **6 книг** в шести классических жанрах (более 220 интерактивных узлов и 36 финалов) на **английском**, **русском** и **украинском** языках. Проект оформлен как готовый статический сайт в папке [build/](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build).
+> **Статус:** Все **14 книг** в четырнадцати классических жанрах изданы (более 518 интерактивных узлов и 84 концовки) на **английском**, **русском** и **украинском** языках. Проект собран в готовый статический сайт в [build/](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build).
 
 ## Концепция
-Интерактивная библиотека в виде книжной полки-диорамы: по одной книге на каждый классический жанр, в едином оформлении «одного художника издательства», с частичной деконструкцией жанровых канонов, собственными игровыми механиками в каждом томе и сквозными пасхалками (*Порто-Ветро*, *«адриатическое масло»*, *медный обол*, *красный карандаш/грифель* и др.).
+Интерактивная книжная полка-диорама: по одной ветвящейся книге на каждый классический жанр, проиллюстрированной в едином стиле издательства, со стилизацией под классиков жанра, мягкой деконструкцией, индивидуальной механикой и сквозными пасхалками (*Порто-Ветро*, *адриатическое оливковое масло*, *надтреснутый медный обол*, *красный редакторский карандаш* и др.).
 
-Главный вход сайта — **[build/index.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/index.html)** (английская версия по умолчанию с автоопределением языка браузера для `ru/` и `uk/`).
+Точка входа — **[build/index.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/index.html)** (по умолчанию английский, с автоопределением языка браузера при первом визите и перенаправлением на `ru/` или `uk/`).
 
 ---
 
 ## Каталог книг
 
-| № | Жанр | Название | Фишка в ридере | Сборка | Страница (RU) |
-|---|------|----------|----------------|--------|---------------|
-| 1 | Детектив · Абсурд | **«Осторожно: за углом — я!»** | Отвлечения и улики | [build_book.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/build_book.py) | [ru/detective.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/detective.html) |
-| 2 | Эллинистический миф | **«Тень на солнечных часах»** | Сдвиги Рока и знаки | [build_myth.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/books/02_hellenistic_myth/build_myth.py) | [ru/myth.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/myth.html) |
-| 3 | Вестерн | **«Человек с пустой кобурой»** | Накал города и предметы | [build_western.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/books/03_western/build_western.py) | [ru/western.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/western.html) |
-| 4 | Любовная мелодрама | **«Справочник по разбитым сердцам (издание исправленное)»** | Откровенность и заметки | [build_romance.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/books/04_romance/build_romance.py) | [ru/romance.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/romance.html) |
-| 5 | Научная фантастика | **«Сдвиг по фазе на сорок две минуты»** | Парадокс и артефакты | [build_scifi.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/books/05_scifi/build_scifi.py) | [ru/scifi.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/scifi.html) |
-| 6 | Фэнтези | **«Запасной Избранный»** | Здравый смысл и снаряжение | [build_fantasy.py](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/books/06_fantasy/build_fantasy.py) | [ru/fantasy.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/fantasy.html) |
+| № | Жанр | Название | Механика | Страница |
+|---|------|----------|----------|----------|
+| 1 | Детектив · Абсурд | **Осторожно, я за углом!** | Отвлечения и улики | [detective.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/detective.html) |
+| 2 | Эллинистический миф | **Тень на солнечных часах** | Сдвиги Рока и знаки | [myth.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/myth.html) |
+| 3 | Вестерн | **Человек с пустой кобурой** | Накал города и предметы | [western.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/western.html) |
+| 4 | Любовная мелодрама | **Справочник разбитых сердец (изд. испр.)** | Искренность и записки | [romance.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/romance.html) |
+| 5 | Научная фантастика | **Сорок две минуты не в фазе** | Парадокс и артефакты | [scifi.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/scifi.html) |
+| 6 | Фэнтези | **Запасной Избранный** | Здравый смысл и снаряжение | [fantasy.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/fantasy.html) |
+| 7 | Готический хоррор | **Дело о невыписанном ключе (Комната IV)** | Тревога / Регистр и улики | [gothic.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/gothic.html) |
+| 8 | Шпионский триллер | **Лицензия на командировочные** | Легенда и чеки | [spy.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/spy.html) |
+| 9 | Киберпанк | **Срок действия ностальгии истёк** | Цифровой след и предметы | [cyberpunk.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/cyberpunk.html) |
+| 10 | Морские приключения | **Двенадцать узлов до расплаты** | Давление пара и приборы | [adventure.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/adventure.html) |
+| 11 | Плащ и шпага | **Двойной поклон при шпаге** | Придворный скандал и улики | [historical.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/historical.html) |
+| 12 | Постапокалипсис | **Фрагмент №2 из Апокрифа Распродаж** | Ересь догадки и реликвии | [postapoc.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/postapoc.html) |
+| 13 | Психологический триллер | **Ничего не случилось к десерту** | Нестыковки и улики | [psychthriller.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/psychthriller.html) |
+| 14 | Магический реализм | **Книга, в которой вовремя свернули** | Память чернил и символы | [magicrealism.html](file:///c:/Users/Vladimir/Documents/InteractiveDetectiveBook/build/ru/magicrealism.html) |
 
 ---
 
-## Издательский пайплайн
-Каждая книга прошла полный цикл:
-1. **Название и аннотация** (`01_title_and_blurb/`)
-2. **Мир, механика и схема сюжета** (`02_schema/`)
-3. **Наполнение глав в Markdown** (`v1_draft/`)
-4. **Редактура и критика** (`v1_review.md`)
-5. **Исправление и финальная редакция** (`v2_revised/`, `v1_changelog.md`)
-6. **Обложки и переводы** (`cover*.jpg`, `i18n/en/`, `i18n/uk/`)
-
----
-
-## Локальный запуск и пересборка (EN / RU / UK)
+## Локальный просмотр и пересборка (EN / RU / UK)
 ```powershell
-# Локальный предпросмотр сайта
+# Локальный сервер
 python -m http.server 8000 --directory build
 
-# Пересборка полок и всех 18 страниц книг (EN / RU / UK)
+# Пересборка всех полок и 42 страниц книг
 python i18n/build_shelf.py
 python i18n/build_books.py
 ```

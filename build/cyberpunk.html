@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Nostalgia Trial Has Expired | Cyberpunk</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<meta name="description" content="In the franchise megacity New Version, even childhood warmth runs on a monthly Mnemo-Lux subscription. With four hours left before factory reset, you must crack the gateway or trade analog relics in the neon rain.">
+<meta property="og:type" content="book">
+<meta property="og:title" content="Your Nostalgia Trial Has Expired">
+<meta property="og:description" content="In the franchise megacity New Version, even childhood warmth runs on a monthly Mnemo-Lux subscription. With four hours left before factory reset, you must crack the gateway or trade analog relics in the neon rain.">
+<meta property="og:image" content="cover_cyberpunk.jpg">
+<style>
+  :root {
+    --bg: #120c1c;
+    --card: #1a1326;
+    --ink: #efe8f7;
+    --muted: #a898bd;
+    --accent: #e84a98;
+    --border: #36274d;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    background: radial-gradient(ellipse at top, #251538 0%, #120c1c 72%);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 740px; margin: 0 auto; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 12px; padding-bottom: 14px; margin-bottom: 22px;
+    border-bottom: 1px solid #36274d;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px; color: #a898bd;
+  }
+  .brand { font-weight: 700; color: #efe8f7; font-size: 15px; letter-spacing: 0.02em; }
+  .stats { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .pill {
+    background: #1a1326; border: 1px solid #36274d;
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .lang-switch {
+    display: inline-flex; gap: 3px; padding: 2px; border-radius: 999px;
+    border: 1px solid #36274d; font-size: 11px;
+  }
+  .lang-pill { padding: 2px 8px; border-radius: 999px; color: inherit; text-decoration: none; font-weight: 600; opacity: 0.75; }
+  .lang-pill:hover { opacity: 1; }
+  .lang-pill.active { background: var(--accent); color: #120c1c; opacity: 1; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 32px 34px; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+  }
+  h1 {
+    margin-top: 0; font-size: 25px; line-height: 1.3; color: var(--ink);
+    border-bottom: 1px solid var(--border); padding-bottom: 12px;
+  }
+  p { margin: 0 0 15px; font-size: 18px; }
+  p.bullet { padding-left: 14px; }
+  ol { margin: 0 0 16px; padding-left: 24px; font-size: 17px; }
+  li { margin-bottom: 6px; }
+  .ending-badge {
+    display: inline-block; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 8px;
+  }
+  .choices {
+    margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--border);
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  button.choice-btn {
+    text-align: left; background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+    border-radius: 8px; padding: 13px 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 15px; line-height: 1.45; color: var(--ink); cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  button.choice-btn:hover {
+    background: var(--accent); border-color: var(--accent); color: #120c1c;
+    transform: translateY(-1px);
+  }
+  .toolbar {
+    margin-top: 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px; color: #a898bd;
+  }
+  .link-btn { background: none; border: none; color: inherit; cursor: pointer; padding: 4px 0; text-decoration: underline; }
+  .link-btn:hover { color: var(--accent); }
+  .cover-wrap {
+    position: relative; margin: -32px -34px 24px; border-radius: 12px 12px 0 0;
+    overflow: hidden; border-bottom: 1px solid var(--border);
+  }
+  .cover-wrap img { display: block; width: 100%; max-height: 460px; object-fit: cover; object-position: center 25%; }
+  .cover-title {
+    position: absolute; top: 0; left: 0; right: 0; padding: 26px 28px 38px;
+    background: linear-gradient(to bottom, rgba(18,12,28,0.86), transparent); color: #f5efff;
+  }
+  .cover-title h1 { margin: 0; padding: 0; border: none; color: #f5efff; font-size: 28px; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+  .cover-subtitle {
+    margin-top: 6px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #e84a98;
+  }
+  .blurb-label {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 10px;
+  }
+  @media (max-width: 600px) {
+    .card { padding: 22px 18px; }
+    .cover-wrap { margin: -22px -18px 20px; }
+    .cover-title h1 { font-size: 22px; }
+    p { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Your Nostalgia Trial Has Expired</div>
+    <div class="stats">
+      <span class="pill" id="stat-pill"></span>
+      <span class="pill" id="items-pill"></span>
+      <span class="pill" id="endings-pill"></span>
+      <nav class="lang-switch" aria-label="Language"><a class="lang-pill active" href="cyberpunk.html" onclick="setLang('en')">EN</a><a class="lang-pill" href="ru/cyberpunk.html" onclick="setLang('ru')">RU</a><a class="lang-pill" href="uk/cyberpunk.html" onclick="setLang('uk')">UK</a></nav>
+    </div>
+  </header>
+
+  <main class="card" id="scene"></main>
+
+  <div class="toolbar">
+    <a class="link-btn" href="index.html">← Library</a>
+    <button class="link-btn" id="back-btn" onclick="goBack()">← Step back</button>
+    <button class="link-btn" onclick="goCover()">Cover & Blurb</button>
+    <button class="link-btn" onclick="restart()">Restart</button>
+  </div>
+</div>
+
+<script>
+const NODES = {"A01": {"id": "A01", "title": "A01. *Gray Cache* Workshop", "body": "<p>Ziggy &quot;Solder&quot;&#x27;s basement workshop is tucked behind a neon sign reading <em>Toaster &amp; Karma Repair</em>. Inside, it smells of rosin, ozone, and old corrugated cardboard. Ziggy himself sits at his bench beneath three magnifying lamps, delicately resoldering a circuit board from a coffeemaker.</p>\n<p>&quot;Ah, Max,&quot; he says, not even glancing up from his soldering iron. &quot;Let me guess: the red <em>Mnemo-Lux</em> banner just blinked on? Congratulations. Yesterday they updated the Terms of Service—now an unpaid trial also revokes your right to dream in anything above 480p.&quot;</p>\n<p>On the edge of the bench sit two items: a matte-black chip with a hand-lettered sticker, and a thick paper notebook in an oilcloth cover.</p>", "choices": [{"text": "Ask Ziggy for the *Blank Slate* pirate firmware to bypass billing", "target": "A02"}, {"text": "Ask why a neuro-hacker keeps an ordinary paper notebook", "target": "A03"}], "isEnding": false}, "A02": {"id": "A02", "title": "A02. Pirate Build", "body": "<p>Ziggy pinches the black chip between two fingers as if it were a priceless truffle.</p>\n<p>&quot;<em>Blank Slate</em> firmware, version 0.9. Nukes the corporate billing daemon straight to hell, strips ads out of your dreams, and restores your right to remember where you left your socks. Granted, there&#x27;s one tiny side effect from the legacy codec—every cat in the city may temporarily render as a chrome toaster. No big deal, right?&quot;</p>\n<p>He hands over the <strong>pirate firmware</strong> in exchange for a promise to grab him a fresh relay access key from the roof—or just for old times&#x27; sake.</p>\n<p><em>(Item acquired: </em>*<em>Blank Slate</em> pirate firmware*<em>)</em></p>", "choices": [{"text": "Jack into Ziggy's old cable and slice out the trial timer right now", "target": "A04"}, {"text": "Grab the paper notebook off the bench first to jot down your key memories by hand", "target": "A03"}], "isEnding": false}, "A03": {"id": "A03", "title": "A03. Analog Medium", "body": "<p>&quot;This isn&#x27;t just any notebook, kid,&quot; Ziggy says solemnly, patting the oilcloth cover. &quot;This is the only data storage medium in the Sector that <em>Mnemo-Lux</em> can&#x27;t slap a subscription on. No licenses, no battery—just graphite and pulp.&quot;</p>\n<p>He gifts you this <strong>battery-free paper notebook</strong> just in case: if you fail to crack the server, you can at least write down your loved ones&#x27; names and a scrambled-eggs recipe before 07:00.</p>\n<p><em>(Item acquired: <strong>Battery-free paper notebook</strong>)</em></p>", "choices": [{"text": "Jack into Ziggy's old cable and try to punch straight through the gateway", "target": "A04"}, {"text": "Ask about the weird corporate error database people have been whispering about on the net", "target": "A05"}], "isEnding": false}, "A04": {"id": "A04", "title": "A04. Signal Intercept", "body": "<p>You plug your interface into Ziggy&#x27;s cable. The script slips neatly past <em>Mnemo-Lux</em>&#x27;s first firewall—and then a remote auditor&#x27;s alert flares in the system log: an unauthorized breach attempt has been traced to this local node.</p>\n<p>&quot;Pull the plug!&quot; Ziggy hisses, yanking the cord. &quot;They triangulated us! If you want to flash that implant before 07:00, you&#x27;ll have to climb up to the open relay on the roof of Business Tower.&quot;</p>\n<p><em>(Digital Trace +1: corporate gateway alarm triggered)</em></p>", "choices": [{"text": "Ask Ziggy how to slip past security at Business Tower", "target": "A05"}, {"text": "Grab an old courier pass from the tinker and bolt for the elevators", "target": "A06"}], "isEnding": false}, "A05": {"id": "A05", "title": "A05. Billing Loophole", "body": "<p>Ziggy rummages through an ancient drawer and pulls out a continuous-feed roll of dot-matrix printout.</p>\n<p>&quot;Here, take this. A sysadmin buddy of mine leaked the **<em>Mnemo-Lux</em> billing error log** right before they canned him. It says in black and white that their bot accidentally double-bills clients&#x27; memory during leap years and hides it from the auditors. Wave this in front of their tech support, and they&#x27;ll hand you lifetime VIP just to keep it out of Franchise Court!&quot;</p>\n<p><em>(Item acquired: </em>*<em>Mnemo-Lux</em> billing error log*<em>)</em></p>", "choices": [{"text": "Tuck the printout inside your jacket and head for the freight elevator", "target": "A06"}, {"text": "Slip out the back door onto the overpass toward Business Tower", "target": "A07"}], "isEnding": false}, "A06": {"id": "A06", "title": "A06. Freight Airlock", "body": "<p>Beneath the overpass, sticky acid rain is still drizzling. At the old freight entrance to Business Tower, a badge reader blinks—your expired courier card triggers a snide chime: <em>&quot;Pass expired. Please renew your tier.&quot;</em> Meanwhile, the red banner in your head is already counting down the final two hours to wipe.</p>\n<p>Down the empty street, another collector drone glides along with a soft hum, though it hasn&#x27;t spotted you behind the steam pipe yet.</p>", "choices": [{"text": "Dart beneath the overpass toward the service stairs to the roof", "target": "A07"}, {"text": "Pick the freight elevator panel with a pin and ride up (+1 Digital Trace)", "target": "A08", "delta": 1}], "isEnding": false}, "A07": {"id": "A07", "title": "A07. Service Stairs", "body": "<p>The iron staircase bolted to the tower&#x27;s exterior is slick with warm acid rain eating away at your jacket&#x27;s cheap synth-weave, yet there isn&#x27;t a single camera in sight—the corporation cheaped out on external surveillance, outsourcing everything to drones. Every landing bears a faded sticker: <em>&quot;This floor sponsored by Whiteness-3000 Toothpaste.&quot;</em></p>\n<p>Twelve minutes before seven in the morning, you reach the roof maintenance hatch, where <em>Mnemo-Lux</em>&#x27;s main relay hums beneath low gray clouds.</p>", "choices": [{"text": "Push open the heavy roof door beneath the roar of the exhaust fans", "target": "M01"}], "isEnding": false}, "A08": {"id": "A08", "title": "A08. Freight Elevator", "body": "<p>The elevator&#x27;s cables whisper as it hauls you to the fortieth floor past dark offices and glowing glass partitions where server racks sleep. In the corner of the cab, a holographic meter spins silently, billing half a credit per floor ascended <em>&quot;on loan against future memory.&quot;</em></p>\n<p>Reflected in the brushed steel, the red banner in your eye blinks with particular urgency. One more flight up the fire stairs, and you&#x27;ll be right next to the rooftop relay.</p>", "choices": [{"text": "Step out onto the roof toward *Mnemo-Lux*'s main antenna", "target": "M01"}], "isEnding": false}, "B01": {"id": "B01", "title": "B01. *Mnemo-Lux Premium* Office", "body": "<p>The twenty-four-hour support center gleams with sterile white light and smells of artificial peppermint. Behind a curved plastic counter sits Miss Lin—an immaculate Level-Three Senior Specialist with flawless hair and a smile that looks like it also gets pushed via corporate firmware updates.</p>\n<p>&quot;Good night, valued customer!&quot; she sings, not looking up from her holographic terminal. &quot;Your trial expires at 07:00. We have already curated a selection of your favorite memories for deletion: your first bicycle, the taste of strawberries, and the name of your former cat. Would you like to pay for renewal or sign a waiver of claims?&quot;</p>", "choices": [{"text": "Demand a full billing breakdown—why did the balance drop to zero?", "target": "B02"}, {"text": "Request a manual application for the subsidized tier before the bot closes the window", "target": "B03"}], "isEnding": false}, "B02": {"id": "B02", "title": "B02. Leap-Year Glitch", "body": "<p>Miss Lin snaps her fingers in irritation, swiveling a translucent transaction ledger toward you. While she turns aside to answer an internal line, you spot a red debugger line at the bottom of the screen: <em>&quot;ERROR 402: double charge for leap-year cache. Status: hide from user.&quot;</em></p>\n<p>While the specialist chats with an automated menu, you manage to dump a screen capture to your local buffer—yielding a pristine **<em>Mnemo-Lux</em> billing error log**.</p>\n<p><em>(Item acquired: </em>*<em>Mnemo-Lux</em> billing error log*<em>)</em></p>", "choices": [{"text": "Peek covertly at the terminal behind Lin—an old list of promo codes is blinking there (+1 Digital Trace)", "target": "B04", "delta": 1}, {"text": "Put on an innocent face and move on to filling out the subsidized-tier form", "target": "B03"}], "isEnding": false}, "B03": {"id": "B03", "title": "B03. Live Captcha", "body": "<p>&quot;Very well,&quot; Miss Lin smiles even wider, &quot;you may apply for the <em>Social Sleep</em> plan. First, prove you are human and not a collector bot. Answer three questions: 1) How many traffic lights were at the intersection of your childhood? 2) Why did you pay for nostalgia? 3) Do you consent to seeing toothpaste banners in your dreams?&quot;</p>\n<p>While you fill out the absurd questionnaire, the corner of an old <strong>battery-free paper notebook</strong> peeks out of Miss Lin&#x27;s desk drawer—apparently even corporate staff don&#x27;t trust their own cloud memory and jot passwords down on paper! You smoothly swap it for a blank promotional flyer while Lin verifies your captcha.</p>\n<p><em>(Item acquired: <strong>Battery-free paper notebook</strong>)</em></p>", "choices": [{"text": "Check what notes Lin actually left in the notebook", "target": "B04"}, {"text": "Say a polite goodbye and head for the elevators before security inspects the drawer", "target": "B05"}], "isEnding": false}, "B04": {"id": "B04", "title": "B04. The 2049 Promo Code", "body": "<p>While Miss Lin turns to a cabinet for blank forms, you manage to glance at an open staff window on her terminal. At the very bottom of the admin key list glows a forgotten yet still active <strong>2049 beta-tester promo code</strong> tagged: <em>&quot;Perpetual access for founding fathers. Do not disable, or the entire billing stack will crash.&quot;</em></p>\n<p>You copy the string in an instant—and that very second, Miss Lin&#x27;s terminal lets out a thin beep: security has logged a query to the restricted database. The office door clicks locked.</p>\n<p><em>(Item acquired: <strong>2049 beta-tester promo code</strong>)</em></p>", "choices": [{"text": "Convince Lin you're from Internal Audit and walk calmly into the hall", "target": "B05"}, {"text": "Bolt through the fire door behind the counter onto the service stairs (+1 Digital Trace)", "target": "B06", "delta": 1}], "isEnding": false}, "B05": {"id": "B05", "title": "B05. Bluffing the Auto-Responder", "body": "<p>&quot;Relax, Miss Lin,&quot; you say in the tone of someone carrying shares of the entire arcology in his pocket. &quot;This is a scheduled night-shift leak audit. You just passed with a D-minus. I advise against hitting the panic button if you&#x27;d like to keep your quarterly bonus.&quot;</p>\n<p>Miss Lin freezes with her finger hovering over the console. Corporate dread of Internal Audit proves stronger than protocol—she slowly unlocks the door and nods you toward the exit.</p>", "choices": [{"text": "Climb the service stairs to the rooftop relay", "target": "B06"}, {"text": "Step out by the freight elevator for a smoke break and check comms", "target": "B07"}], "isEnding": false}, "B06": {"id": "B06", "title": "B06. Server Riser", "body": "<p>You find yourself in a narrow utility shaft where thick bundles of fiber-optic cable and ventilation ducts climb all the way to the fortieth floor. It smells of hot dust and ozone.</p>\n<p>Just over an hour remains until 07:00. The red banner in your eye insistently demands you renew <em>Nostalgia Plus</em>, while somewhere below the siren of a patrol collector drone already begins to wail.</p>", "choices": [{"text": "Climb the maintenance rungs toward the roof", "target": "B07"}, {"text": "Take the technician service elevator", "target": "B08"}], "isEnding": false}, "B07": {"id": "B07", "title": "B07. Before the Roof", "body": "<p>At the top landing stands a junction box bearing a sign: <em>&quot;Roof access without a hard hat and altitude license is punishable by a 500-credit fine. In case of a fall, please pay for sidewalk cleanup.&quot;</em> Max snorts: in this city, even plummeting forty stories without a license isn&#x27;t cost-effective.</p>\n<p>Through a narrow window in the door, you can see the wet tar of the roof bathed in the bluish glare of holographic billboards. Beyond the door, wind howls and acid rain hisses.</p>", "choices": [{"text": "Push open the heavy roof door beneath the roar of the exhaust fans", "target": "M01"}], "isEnding": false}, "B08": {"id": "B08", "title": "B08. Service Elevator", "body": "<p>The service elevator doors slide open straight onto the fortieth-floor mechanical deck. Through the glass canopy of the skybridge, you see the megacity&#x27;s neon spires and the blinking lights of passing ad-blimps promising <em>&quot;immortality in installments with zero down.&quot;</em></p>\n<p>In your earpiece, one of the corporate bots is already reading you the terms for an early farewell to your childhood memories. Only minutes remain until the memory wipe.</p>", "choices": [{"text": "Step out onto the roof toward *Mnemo-Lux*'s main antenna", "target": "M01"}], "isEnding": false}, "C01": {"id": "C01", "title": "C01. *Lee's Stall* Beneath the Overpass", "body": "<p>The market beneath the concrete overpass looks like a giant anthill of tarpaulins, neon tubes, and plastic awnings. In the end stall, piled high with vintage consoles, cables, and paper junk, sits a short merchant named Lee, eating noodles straight out of a cardboard carton.</p>\n<p>On a separate glass-fronted shelf bearing the proud placard <em>&quot;ARTIFACTS OF THE PRE-ELECTRONIC ERA&quot;</em> sit a dog-eared paperback titled <em>Handbook for Broken Hearts (Revised Edition)</em> and a green tin with a faded label: <em>Porto-Vetro, Adriatic</em>.</p>\n<p>&quot;No cash, Max,&quot; Lee says without looking up. &quot;Either we barter, or you sell me your summer-camp dream. I&#x27;ve got a client looking for non-GMO pine-needle scent.&quot;</p>", "choices": [{"text": "Check the price on the green tin from Porto-Vetro and offer a barter", "target": "C02"}, {"text": "Ask Lee if any fences of cracked firmware or promo codes came by tonight", "target": "C03"}], "isEnding": false}, "C02": {"id": "C02", "title": "C02. Antique Tin", "body": "<p>&quot;That&#x27;s not just oil,&quot; Lee whispers reverently, wiping the tin with his sleeve. &quot;Genuine Adriatic olive oil, back from when olives grew in dirt instead of an <em>Agro-Max</em> Corporation hydroponic vat. Over at <em>Mnemo-Lux</em>, collectors on the high board pay five thousand credits for analog rarities like this—just to sniff the old world without a neuro-subscription!&quot;</p>\n<p>You trade your old pocket flashlight and two hours of useless memories about high-school geometry for the tin—Lee is grinning ear to ear at the deal.</p>\n<p><em>(Item acquired: <strong>Tin of Adriatic olive oil</strong>)</em></p>", "choices": [{"text": "Head to the shadow terminal behind the market to see where to download a trial bypass", "target": "C04"}, {"text": "Duck into the neighboring booth where they sell pirate firmware and keys", "target": "C03"}], "isEnding": false}, "C03": {"id": "C03", "title": "C03. Gray-Key Booth", "body": "<p>In the neighboring booth, behind a curtain of shattered fiber-optic cables, sits a hooded fence. Spread across a velvet rag before him are stolen chips, lockpicks, and paper printouts of old passwords.</p>\n<p>&quot;<em>Mnemo-Lux</em> promo code? Got one,&quot; the dealer rasps. &quot;An old <strong>2049 beta-tester promo code</strong>, left over from the network&#x27;s first launch. But I want your word you won&#x27;t rat me out to the drones. You can also swing by the terminal behind the market for cracked firmware—though cats glitch out a little on that build.&quot;</p>\n<p>You give a curt nod of agreement, and the fence hands over the slip of paper with the code.</p>\n<p><em>(Item acquired: <strong>2049 beta-tester promo code</strong>)</em></p>", "choices": [{"text": "Head to the shadow terminal behind the market and download the pirate firmware", "target": "C04"}, {"text": "Pocket the promo code and ask Lee for the route to Business Tower's airlock", "target": "C05"}], "isEnding": false}, "C04": {"id": "C04", "title": "C04. Illegal Terminal", "body": "<p>In the back alleys of the market blinks an old street terminal where smugglers pull down their builds. You jack a thin neuro-interface cable into the port and punch a query into the shadow net—ten seconds later, the screen flashes: <em>&quot;Fresh pirate build &#x27;Blank Slate&#x27; downloaded.&quot;</em></p>\n<p>Of course, that exact second, a patrol drone&#x27;s red spotlight flicks on somewhere above the overpass—your rig just left a fat footprint on the local grid.</p>\n<p><em>(Item acquired: </em>*<em>Blank Slate</em> pirate firmware*<em> · Digital Trace +1)</em></p>", "choices": [{"text": "Slip into the underpass beneath the highway and grab the paper notebook from Lee", "target": "C05"}, {"text": "Sprint for Business Tower's freight entrance while the drone scans the market", "target": "C06"}], "isEnding": false}, "C05": {"id": "C05", "title": "C05. Lee's Paper Archive", "body": "<p>Lee slides an old <strong>battery-free paper notebook</strong> across the counter—on the first page someone once sketched the floor plan of an old seaside hotel, while the rest is blank.</p>\n<p>&quot;Take it, Max. If <em>Mnemo-Lux</em> still wipes your brain at seven sharp, at least you&#x27;ll have your address and fridge password written down. Paper doesn&#x27;t charge a monthly fee, unlike your skull.&quot;</p>\n<p><em>(Item acquired: <strong>Battery-free paper notebook</strong>)</em></p>", "choices": [{"text": "Thank Lee and sneak toward Business Tower's service entrance", "target": "C06"}, {"text": "Take the storm drain leading straight to the tower's elevators", "target": "C07"}], "isEnding": false}, "C06": {"id": "C06", "title": "C06. Underpass Entrance", "body": "<p>At the foot of Business Tower, wind chases empty synth-coffee cups across wet concrete. On the wall, a massive ticker reminds you: <em>&quot;25 minutes left on your trial! Don&#x27;t deprive yourself of the memory of your first kiss!&quot;</em></p>\n<p>To rewrite your subscription, zero out the bill, or push a promo code through directly, you need to reach the main transmitter on the fortieth floor.</p>", "choices": [{"text": "Hack the service entrance panel and slip through to the stairs (+1 Digital Trace)", "target": "C07", "delta": 1}, {"text": "Slip through the open loading dock behind the sleepy guard's back", "target": "C08"}], "isEnding": false}, "C07": {"id": "C07", "title": "C07. Fire Stairs", "body": "<p>Emerging from the damp storm drain right at the tower&#x27;s foundation, you hit the bottom flight of the metal fire stairs and bound upward, taking them two at a time. With every floor, the air turns colder, and the megacity&#x27;s neon signs below dissolve into a multicolored carpet of dead pixels.</p>\n<p>On the fortieth floor, a heavy door leads straight to the rooftop relay—all that&#x27;s left is to shove the latch.</p>", "choices": [{"text": "Push open the heavy roof door beneath the roar of the exhaust fans", "target": "M01"}], "isEnding": false}, "C08": {"id": "C08", "title": "C08. Loading Dock", "body": "<p>Slipping past the drowsy guard—who is engrossed in a toothpaste commercial playing straight inside his implant—you ride the service elevator up to the mechanical floor. The cab smells of ozone and synthetic lemon: <em>Debt-Free Morning</em> corporate air freshener.</p>\n<p>The red banner in your eye already pulses every second: `06:50`. Time to decide the fate of your own memory.</p>", "choices": [{"text": "Step out onto the roof toward *Mnemo-Lux*'s main antenna", "target": "M01"}], "isEnding": false}, "E01": {"id": "E01", "title": "E01. Ending: Pirate Build", "body": "<p>You slam Ziggy&#x27;s matte-black chip straight into the relay&#x27;s open service port. For a second, the entire roof blazes with a green flash—and the red banner in your right eye shatters into tiny squares and vanishes forever.</p>\n<p>The Collector-09 drone lets out a pitiful squeak, flashes a license error, and sinks limply onto the concrete. Miss Lin drops her tablet in horror.</p>\n<p>Instantly, the sneaker knot snaps back, along with the scent of real rain and even the name of your favorite street noodle joint. True, when an old alley cat trots past along the roof parapet, your optic nerve renders it as a gleaming chrome toaster with a tail. Oh well—for an ad-free mind, you can forgive a legacy codec.</p>", "choices": [{"text": "Wake up again at three in the morning with the red banner", "target": "N01"}], "isEnding": true}, "E02": {"id": "E02", "title": "E02. Ending: Factory Reset", "body": "<p>You sigh and press the big green button reading <em>&quot;Confirm Cache Wipe.&quot;</em> Arguing with a corporation in the rain at seven in the morning just feels too exhausting.</p>\n<p>The world turns white for a second, as if someone wiped a dirty pane of glass. When you open your eyes again, a hazy morning sun is shining below. Your pockets are empty, your account carries zero debt, and you haven&#x27;t the faintest idea why you climbed onto this roof with Miss Lin and a drone.</p>\n<p>&quot;Congratulations on your clean fresh start, Mr. Ren!&quot; the drone chirps cheerfully. &quot;Would you like to activate a one-week memory trial?&quot;</p>\n<p>You shrug and head down for a breakfast of noodles—in a surprisingly good mood, for some reason.</p>", "choices": [{"text": "Wake up again at three in the morning with the red banner", "target": "N01"}], "isEnding": true}, "E03": {"id": "E03", "title": "E03. Ending: Antique Barter", "body": "<p>You set a priceless pre-crisis analog artifact down on the terminal&#x27;s damp counter—not a single chip, battery, or cloud tether in sight—and calmly offer Miss Lin a deal.</p>\n<p>The Level-Three Senior Specialist freezes. Her corporate ledger has long carried a secret bonus line for <em>&quot;acquisition of non-digital pre-crisis media&quot;</em> for the Board of Directors&#x27; private collection.</p>\n<p>Two minutes later, your trial is officially upgraded to <em>&quot;Lifetime Analog Sponsor.&quot;</em> The drone solemnly shuts off its siren, and you head downstairs as the only person on the block who can remember childhood without commercial breaks.</p>", "choices": [{"text": "Wake up again at three in the morning with the red banner", "target": "N01"}], "isEnding": true}, "E04": {"id": "E04", "title": "E04. Ending: Corporate Bug Bounty", "body": "<p>You unfurl the long <em>Mnemo-Lux</em> billing error log before the drone&#x27;s lens and Miss Lin&#x27;s eyes, complete with that damning `ERROR 402` about double-billing during leap years.</p>\n<p>&quot;If you wipe my memory at 07:00,&quot; you say calmly, &quot;a copy of this log hits Franchise Court at 07:05. And your quarterly report will burn faster than my childhood memories.&quot;</p>\n<p>For the first time, Miss Lin&#x27;s smile cracks. She frantically pings Senior Counsel—and at 06:59 sharp, your red banner gives way to a golden frame: <em>&quot;Lifetime &#x27;Silent Witness&#x27; Loyalty Program activated. Thank you for helping us improve our service!&quot;</em></p>", "choices": [{"text": "Wake up again at three in the morning with the red banner", "target": "N01"}], "isEnding": true}, "E05": {"id": "E05", "title": "E05. Ending: Hundred-Year Promo Code", "body": "<p>You lean over the relay console and briskly key in the ancient, digitally dusty 2049 beta-tester promo code.</p>\n<p>The server pauses for a beat—the rooftop fans howl as if trying to achieve liftoff—and then a solemn blue splash screen floods the entire display:</p>\n<p><em>&quot;Welcome, Honorary Founder of Nostalgia! Your subscription term: perpetual. Discount on all dreams: 100%.&quot;</em></p>\n<p>The Collector-09 drone immediately folds its manipulator arm and plays the corporate anthem in your honor, while Miss Lin walks silently toward the elevator, never figuring out how a mere courier got hold of the founders&#x27; keys.</p>", "choices": [{"text": "Wake up again at three in the morning with the red banner", "target": "N01"}], "isEnding": true}, "E06": {"id": "E06", "title": "E06. Ending: Ghost Offline", "body": "<p>You&#x27;ve racked up too many illegal queries, taps, and breaches tonight. When you route your entire accumulated Digital Trace straight back into the relay&#x27;s open port, <em>Mnemo-Lux</em>&#x27;s billing stack chokes on the contradictory records and, with a soft pop, flags your profile as <em>&quot;Corrupted Database Ghost — Purged from Registry.&quot;</em></p>\n<p>The red banner goes dark. On Miss Lin&#x27;s monitor, a blank white line sits opposite your name, as if Max Ren had never existed in the system.</p>\n<p>&quot;Excuse me, sir,&quot; she says bewilderedly, staring at the empty screen. &quot;I can&#x27;t bill you… you&#x27;re not in our franchise.&quot;</p>\n<p>You step out into <em>New Version</em>&#x27;s rainy dawn a free man—no subscription, no ads, and a head that belongs strictly to you.</p>", "choices": [{"text": "Wake up again at three in the morning with the red banner", "target": "N01"}], "isEnding": true}, "M01": {"id": "M01", "title": "M01. Rooftop Beneath the Neon Rain", "body": "<p>Above the flat roof of Business Tower, the massive dish of <em>Mnemo-Lux</em>&#x27;s main relay hums menacingly, ringed with blinking red beacons. Warm steam rises from ventilation shafts out of the skyscraper canyons below, while fine acid rain hisses against hot server housings.</p>\n<p>The elevator door behind you slides open, and Miss Lin steps onto the roof in a transparent raincoat over her corporate suit, flanked by a humming Collector-09 drone.</p>\n<p>&quot;Mr. Ren,&quot; she smiles politely over the howling wind. &quot;Eight minutes until 07:00. Our bot is already queuing the cache-wipe packet. Don&#x27;t complicate our reporting—accept factory defaults or pay for renewal.&quot;</p>", "choices": [{"text": "Jack straight into the antenna's open service port while the drone keeps its distance (+1 Digital Trace)", "target": "M02", "delta": 1}, {"text": "Stand before the relay console and size up what leverage you have to settle the dispute", "target": "M02"}], "isEnding": false}, "M02": {"id": "M02", "title": "M02. 06:54 on the Internal Timer", "body": "<p>The Collector-09 drone hovers two meters from your face, blinking a yellow smiley icon and playing an upbeat hold jingle from tech support.</p>\n<p>&quot;Fair warning,&quot; Miss Lin announces, glancing at her tablet, &quot;any unauthorized modification to your profile constitutes a breach of Clause 14-G of the User Agreement and carries a fine payable to the <em>New Version</em> franchise.&quot;</p>\n<p>Only five minutes remain in your eye. Either you break into the antenna console with whatever you&#x27;ve cobbled together tonight, or you accept the inevitable.</p>", "choices": [{"text": "Check your inventory and trial status before the final minute", "target": "M03"}, {"text": "Step straight up to the main relay console", "target": "M04"}], "isEnding": false}, "M03": {"id": "M03", "title": "M03. Final Thirty Seconds of Cache", "body": "<p>Rain runs down the terminal&#x27;s plastic visor. You run a quick mental tally of everything you managed to scrape together on this lunatic night: pirate kludges, paper artifacts, forgotten promo codes, or accumulated digital noise. For a split second it strikes you that this entire colossal neon empire isn&#x27;t some sinister tyrant—it&#x27;s just an overgrown sales department trying to sell you your own past on an installment plan.</p>\n<p>Miss Lin waits with her tablet. The drone clicks its counter softly. The relay console stands open before you.</p>", "choices": [{"text": "Choose how this night ends", "target": "M04"}], "isEnding": false}, "M04": {"id": "M04", "title": "M04. 06:59 at the Main Antenna", "body": "<p>The red banner in your eye begins flashing rapidly like an emergency beacon: less than a minute until 07:00. The Collector-09 drone extends its reset plug, and Miss Lin raises her stylus above the confirmation screen. Time to act.</p>", "choices": [{"text": "Jam the *Blank Slate* pirate firmware chip straight into the relay port", "target": "E01", "req": ["pirate_firmware"]}, {"text": "Give up and tap \"Accept Factory Defaults\" on the drone's screen", "target": "E02"}, {"text": "Offer Miss Lin a barter: a rare pre-crisis analog artifact in exchange for a perpetual license", "target": "E03", "req": ["analog_tin", "analog_notebook"]}, {"text": "Unfurl the billing error log printout before the drone's lens and threaten Franchise Court", "target": "E04", "req": ["blackmail_log"]}, {"text": "Enter the forgotten 2049 beta-tester promo code into the console", "target": "E05", "req": ["vip_promo"]}, {"text": "Overload the server with your accumulated Digital Trace and burn your profile out of the database", "target": "E06", "req": ["high_trace"]}], "isEnding": false}, "N01": {"id": "N01", "title": "N01. Three in the Morning on the Optic Nerve", "body": "<p>At three in the morning, the <em>New Version</em> franchise megacity looks like an overheated motherboard someone forgot to unplug. Outside the smudged window of your capsule apartment, warm acid rain drizzles through the neon glow of signs reading <em>Pizza in 12 Seconds</em> and <em>Neuro-Sleep on Installment</em>.</p>\n<p>Max Ren opens his eyes—and right in the middle of his right field of vision pops a bright red translucent banner:</p>\n<p><em>&quot;WARNING! Your Mnemo-Lux Premium trial expires at 07:00. Account balance: 0.04 credits. Background archiving of secondary memories has begun.&quot;</em></p>\n<p>Max tries to recall how to tie a double knot on his sneakers and feels, with a jolt of horror, a smooth, formatted blank space where that knowledge used to live. A minute later, the smell of wet asphalt vanishes too.</p>", "choices": [{"text": "Grab your jacket and bolt into the street before the bot reaches the multiplication table", "target": "N02"}], "isEnding": false}, "N02": {"id": "N02", "title": "N02. Collector-09 Drone", "body": "<p>The seventh-level landing smells of fried onions and cheap solder. The moment Max steps across the threshold, a boxy collector drone with a yellow beacon and a smiling emoji on its screen floats out of the ventilation shaft with a polite hum.</p>\n<p>&quot;Good night, Mr. Ren!&quot; it synthesizes in the voice of a morning-news anchor. &quot;<em>Mnemo-Lux</em> Corporation values your loyalty! As a reminder, for delinquencies exceeding four hours, we reserve the right to replace your childhood memories with thirty-second toothpaste commercials. Would you like to apply for a microloan right now?&quot;</p>", "choices": [{"text": "Pry open the drone's diagnostics panel with a screwdriver and reroute its beacon to the next block (+1 Digital Trace)", "target": "N03", "delta": 1}, {"text": "Politely decline the microloan and take the elevator down to the Lower Sector", "target": "N03"}], "isEnding": false}, "N03": {"id": "N03", "title": "N03. Three Levels Beneath the Rain", "body": "<p>On the lower platform beneath the overpass, twenty-four-hour life boils over: delivery mopeds roar, street-stall griddles hiss, and on a giant holographic billboard the corporation advertises: <em>&quot;Nostalgia Plus Plan: reclaim the taste of Grandma&#x27;s pies for just 19.99 a month!&quot;</em></p>\n<p>Less than four hours remain until the memory wipe. Three options are already spinning in your head: duck over to underground neuro-tinker Ziggy &quot;Solder&quot; for pirate firmware, march straight into <em>Mnemo-Lux</em>&#x27;s night support office to hunt for a billing loophole, or comb the night market at <em>Lee&#x27;s Stall</em> for analog antiques to trade.</p>", "choices": [{"text": "Duck into the alley toward Ziggy \"Solder\"'s underground workshop", "target": "A01"}, {"text": "Head to the neon-drenched 24/7 *Mnemo-Lux Premium* office", "target": "B01"}, {"text": "Hit the night market beneath the overpass—straight to *Lee's Stall*", "target": "C01"}], "isEnding": false}, "COVER": {"id": "COVER", "title": "Your Nostalgia Trial Has Expired", "body": "<p>In the <em>New Version</em> megacity, even the warm glow of childhood comes on a monthly <em>Mnemo-Lux Premium</em> subscription. When a red banner pops up across your optic nerve at three in the morning—<em>&quot;Memory Trial Expires in 4 Hours&quot;</em>—you discover your account balance is zero, and a corporate bot has already started deleting how to tie your shoelaces and what rain smells like. To avoid waking up at dawn reset to factory defaults, you have one neon-soaked night to either crack <em>Mnemo-Lux</em>&#x27;s main gateway or fence a few other people&#x27;s secrets on the black market.</p>", "choices": [{"text": "Wake up at 3:00 AM with a red banner in your eye", "target": "N01"}], "isEnding": false, "isCover": true}};
+const ITEM_TRIGGERS = {"A02": ["pirate_firmware"], "A03": ["analog_notebook"], "A05": ["blackmail_log"], "B02": ["blackmail_log"], "B03": ["analog_notebook"], "B04": ["vip_promo"], "C02": ["analog_tin"], "C03": ["vip_promo"], "C04": ["pirate_firmware"], "C05": ["analog_notebook"]};
+const STAT_NODES = new Set(["A04", "C04"]);
+const INIT_ITEMS = ["trial_banner"];
+const ENDINGS_KEY = "new_version_endings";
+const STAT_TYPE = "trace";
+const HIGH_KEY = "high_trace";
+const STAT_LABEL = "Digital Trace";
+const INV_LABEL = "Items";
+const ENDING_BADGE_TPL = "Ending unlocked ({found} of 6) • Steps: {steps}";
+const ENDINGS_PILL_TPL = "Endings: {found} / 6";
+const GENRE_LABEL = "Cyberpunk";
+const BLURB_LABEL = "Blurb";
+const COVER_SRC = "cover_cyberpunk.jpg";
+
+let state = {
+  current: 'COVER',
+  history: [],
+  items: new Set(INIT_ITEMS),
+  stat: 0,
+  steps: 0
+};
+
+function setLang(code) {
+  try { localStorage.setItem('library_lang', code); } catch {}
+}
+
+function loadEndings() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(ENDINGS_KEY) || '[]'));
+  } catch { return new Set(); }
+}
+
+function saveEnding(eid) {
+  const s = loadEndings();
+  s.add(eid);
+  try { localStorage.setItem(ENDINGS_KEY, JSON.stringify([...s])); } catch {}
+  return s;
+}
+
+function render() {
+  const node = NODES[state.current];
+  if (ITEM_TRIGGERS[state.current]) {
+    ITEM_TRIGGERS[state.current].forEach(it => state.items.add(it));
+  }
+
+  let endingsSet = loadEndings();
+  let endingBadge = '';
+  if (node.isEnding) {
+    endingsSet = saveEnding(node.id);
+    const msg = ENDING_BADGE_TPL.replace('{found}', endingsSet.size).replace('{steps}', state.steps);
+    endingBadge = `<div class="ending-badge">${msg}</div>`;
+  }
+
+  const statVal = STAT_TYPE === 'steps' ? state.steps : state.stat;
+  document.getElementById('stat-pill').textContent = `${STAT_LABEL}: ${statVal}`;
+  document.getElementById('items-pill').textContent = `${INV_LABEL}: ${state.items.size}`;
+  document.getElementById('endings-pill').textContent = ENDINGS_PILL_TPL.replace('{found}', endingsSet.size);
+  document.getElementById('back-btn').style.visibility = state.history.length ? 'visible' : 'hidden';
+
+  const visibleChoices = node.choices.filter(c => {
+    if (!c.req) return true;
+    return c.req.some(r => (HIGH_KEY && r === HIGH_KEY) ? state.stat >= 2 : state.items.has(r));
+  });
+
+  const choicesHtml = visibleChoices.map(c =>
+    `<button class="choice-btn" onclick="choose('${c.target}', ${c.delta || 0})">${c.text}</button>`
+  ).join('');
+
+  const headerHtml = node.isCover ? `
+    <div class="cover-wrap">
+      <img src="${COVER_SRC}" alt="${node.title}">
+      <div class="cover-title">
+        <div class="cover-subtitle">${GENRE_LABEL}</div>
+        <h1>${node.title}</h1>
+      </div>
+    </div>
+    <div class="blurb-label">${BLURB_LABEL}</div>
+  ` : `
+    ${endingBadge}
+    <h1>${node.title}</h1>
+  `;
+
+  document.getElementById('scene').innerHTML = `
+    ${headerHtml}
+    ${node.body}
+    <div class="choices">${choicesHtml}</div>
+  `;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function choose(target, extraDelta = 0) {
+  if (target === 'N01' && (NODES[state.current].isEnding || state.current === 'COVER' || state.current === 'TEA_BREAK')) {
+    restart();
+    return;
+  }
+  state.history.push({
+    current: state.current,
+    items: new Set(state.items),
+    stat: state.stat,
+    steps: state.steps
+  });
+  state.current = target;
+  if (target !== 'COVER' && target !== 'TEA_BREAK') {
+    state.steps += 1;
+  }
+  state.stat += extraDelta;
+  if (STAT_NODES.has(target)) {
+    state.stat += 1;
+  }
+  render();
+}
+
+function goBack() {
+  if (!state.history.length) return;
+  const prev = state.history.pop();
+  state.current = prev.current;
+  state.items = prev.items;
+  state.stat = prev.stat;
+  state.steps = prev.steps;
+  render();
+}
+
+function goCover() {
+  state = { current: 'COVER', history: [], items: new Set(INIT_ITEMS), stat: 0, steps: 0 };
+  render();
+}
+
+function restart() {
+  state = { current: 'N01', history: [], items: new Set(INIT_ITEMS), stat: 0, steps: 0 };
+  render();
+}
+
+render();
+</script>
+</body>
+</html>

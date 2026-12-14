@@ -7,6 +7,14 @@
   <url><loc>romance.html</loc></url>
   <url><loc>scifi.html</loc></url>
   <url><loc>fantasy.html</loc></url>
+  <url><loc>gothic.html</loc></url>
+  <url><loc>spy.html</loc></url>
+  <url><loc>cyberpunk.html</loc></url>
+  <url><loc>adventure.html</loc></url>
+  <url><loc>historical.html</loc></url>
+  <url><loc>postapoc.html</loc></url>
+  <url><loc>psychthriller.html</loc></url>
+  <url><loc>magicrealism.html</loc></url>
   <url><loc>ru/index.html</loc></url>
   <url><loc>ru/detective.html</loc></url>
   <url><loc>ru/myth.html</loc></url>
@@ -14,6 +22,14 @@
   <url><loc>ru/romance.html</loc></url>
   <url><loc>ru/scifi.html</loc></url>
   <url><loc>ru/fantasy.html</loc></url>
+  <url><loc>ru/gothic.html</loc></url>
+  <url><loc>ru/spy.html</loc></url>
+  <url><loc>ru/cyberpunk.html</loc></url>
+  <url><loc>ru/adventure.html</loc></url>
+  <url><loc>ru/historical.html</loc></url>
+  <url><loc>ru/postapoc.html</loc></url>
+  <url><loc>ru/psychthriller.html</loc></url>
+  <url><loc>ru/magicrealism.html</loc></url>
   <url><loc>uk/index.html</loc></url>
   <url><loc>uk/detective.html</loc></url>
   <url><loc>uk/myth.html</loc></url>
@@ -21,4 +37,12 @@
   <url><loc>uk/romance.html</loc></url>
   <url><loc>uk/scifi.html</loc></url>
   <url><loc>uk/fantasy.html</loc></url>
+  <url><loc>uk/gothic.html</loc></url>
+  <url><loc>uk/spy.html</loc></url>
+  <url><loc>uk/cyberpunk.html</loc></url>
+  <url><loc>uk/adventure.html</loc></url>
+  <url><loc>uk/historical.html</loc></url>
+  <url><loc>uk/postapoc.html</loc></url>
+  <url><loc>uk/psychthriller.html</loc></url>
+  <url><loc>uk/magicrealism.html</loc></url>
 </urlset>
