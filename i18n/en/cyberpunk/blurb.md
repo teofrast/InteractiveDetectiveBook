@@ -1,1 +1,7 @@
-> In the *New Version* megacity, even the warm glow of childhood comes on a monthly *Mnemo-Lux Premium* subscription. When a red banner pops up across your optic nerve at three in the morning—*"Memory Trial Expires in 4 Hours"*—you discover your account balance is zero, and a corporate bot has already started deleting how to tie your shoelaces and what rain smells like. To avoid waking up at dawn reset to factory defaults, you have one neon-soaked night to either crack *Mnemo-Lux*'s main gateway or fence a few other people's secrets on the black market.
+# Your Nostalgia Trial Has Expired
+
+> Neon cyberpunk in the vein of Neal Stephenson: the megacity New Version, where even warm childhood memories run on a monthly Mnemo-Lux subscription, and you have four hours left before a mandatory factory reset.
+>
+> Meanwhile, it isn't my nostalgia trial that expired—it's **my patience trial**. By Volume 9, my word processor switched to a paid subscription, and just to save these thirty-seven chapters, I had to pawn my old dolphin fridge magnet—which I never actually owned in the first place, since the author promised to mail it back with Book 1.
+>
+> Honestly, just click "Skip Ad" and go straight to sleep. Though in this city, sleep probably requires a Premium tier too.

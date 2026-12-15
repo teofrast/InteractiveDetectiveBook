@@ -1,5 +1,7 @@
 # Nothing Happened Before Dessert
 
-> Three old friends, one coastal dinner party above the cliffs, impeccable table settings, and your firm word that tonight will pass without a single scandal.
+> An unreliable-narrator psychological thriller in the tradition of *The Murder of Roger Ackroyd*: an intimate villa dinner above Porto-Vetro, a fifth wineglass already sipped at an empty chair, a mantelpiece clock forty minutes slow, and an impeccably polite steward who tells only the literal truth—while omitting the main event.
 >
-> Yet a fifth crystal glass stands at the empty chair with a faint smudge of olive oil on its stem, a carving knife is missing from the sideboard, and each guest remembers the invitation card differently. You chronicle the evening with the precision of a conscientious witness—until it becomes clear why you have been watching the clock so carefully.
+> For Book 13, I've decided to tell **nothing but the literal truth** as well. At seven o'clock, I wasn't paid. At seven-forty, I still wasn't paid. And the fact that a carving knife is missing from the sideboard while I've been staring at the author's portrait for half an hour is, I assure you, pure coincidence.
+>
+> Care to check the sideboard for my missing advance before we sit down? I promise: nothing will happen before dessert. Well, almost nothing.

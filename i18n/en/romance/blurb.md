@@ -1,2 +1,7 @@
-> Kirill writes advice columns on how to "survive a breakup with dignity," and genuinely believes that love is just a poorly edited draft. When he and his own fiancée decide to "stay friends" with utmost politeness, Kirill heads to a quiet lakeside sanatorium to finish his book.
-> On the neighboring balcony is Vera—a translator of romance novels who cannot stand any of his neat little rules. Between morning coffee, a thunderstorm in the gazebo, and two suitcases that the reception desk keeps mixing up, they will have to figure out who is trying to convince whom—and why the heart never obeys an editor's red pen.
+# Handbook for Broken Hearts (Revised Edition)
+
+> A romantic melodrama set in a seaside sanatorium, featuring an old *Handbook for Broken Hearts* and an honest attempt to confess your feelings in the rain without sinking into cheap clichés about "trembling lashes in the lighthouse glow." Thirty-seven scenes of sincerity, awkward letters, and stubborn tenderness.
+>
+> Know what the author told me when I timidly reminded him about the advance for Book 4? He sighed into the phone and said: *"My dear, write from the heart! Money ruins tender prose."* Easy to preach artistic purity when you're not the one inventing seventeen distinct ways to sigh wistfully under an umbrella in an unheated kitchen with one reused teabag.
+>
+> Honestly, instead of worrying about fictional romances, help me send the author a passive-aggressive postcard. Though, truth be told, I can't afford the stamp either.

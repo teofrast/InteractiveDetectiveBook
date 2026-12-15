@@ -1,1 +1,7 @@
-> In novels about great spies, chases end with a leap from a helicopter; in real life, they end with a thirty-line incident report explaining a broken umbrella-pistol. Waking up in someone else's sleeper compartment with a pair of contradictory passports and a cryptic note in your pocket, you discover that two intelligence services are trailing you at once—and both are convinced you are the finest operative of the decade. To walk off the platform alive and without a formal reprimand, you will have to bluff with panache, order the right cocktails, and deduce your own safehouses from scraps of restaurant menus.
+# License to Expense
+
+> An Ian Fleming-style spy thriller: a secret agent, a glamorous seaside casino, a blown cover, three suitcases of dubious receipts, and an intelligence accountant far deadlier than any assassin with a poisoned umbrella.
+>
+> As you might guess, the accounting theme in Book 8 wasn't plucked out of thin air. When I asked the author for enough money to buy breakroom coffee (now up eighty cents), he calmly suggested I **"expense it to MI-6."** Hilarious—especially when you're describing dry martinis at a grand hotel while stirring instant coffee with last year's pencil stub.
+>
+> By all means, head out on the mission—or try filing an expense report for your own wasted evening first. Spoiler: Accounting will reject it with the note *"Reading fiction does not qualify as official travel."*

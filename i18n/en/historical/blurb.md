@@ -1,5 +1,7 @@
 # A Double Bow at Swordpoint
 
-> Being a second to a nobleman is an honor; being second to both opponents at once is mortally dangerous—and twice as profitable.
+> An Alexandre Dumas cloak-and-dagger tale: two rival ministers secretly hire you as their dawn second for the very same duel behind the Carmelite abbey wall—against each other, with two gold retainers and strict orders to keep mum.
 >
-> When Chancellor de Verne and Finance Superintendent de Montal arrange a secret dawn duel behind the Carmelite abbey wall, you are the only soul in Paris who knows all the rules, both terms of peace, and the exact address of the best Burgundy wine merchant. A classic cloak-and-dagger tale where the real duel is won before a single blade leaves its scabbard.
+> Appreciate the irony: on Book 11, *two* parties hired me too—the author and common sense—and both forgot to hand over a single purse of pistoles. I spent half the night learning the difference between a *battement* and a *pavane* on an empty stomach while guardsmen laughed outside my window.
+>
+> Unseal both envelopes and race across Paris rooftops if you like. Or challenge the author to a dawn duel with me instead. Not that he'll show—he'll just send a red-penciled note: *"check on site."*

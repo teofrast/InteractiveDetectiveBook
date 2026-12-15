@@ -458,6 +458,399 @@ TEA_BREAK_LOCALES = {
     },
 }
 
+GHOST_BREAKS = {
+    "myth": {
+        "blurb_heading": {
+            "en": "Blurb (dictated to an unpaid oracle)",
+            "ru": "Аннотация (надиктованная неоплаченному оракулу)",
+            "uk": "Анотація (надиктована неоплаченому оракулу)",
+        },
+        "btn": {
+            "en": "Flip the cracked copper obol instead of reading",
+            "ru": "Подбросить надтреснутый медный обол вместо чтения",
+            "uk": "Підкинути надтріснутий мідний обол замість читання",
+        },
+        "en": {
+            "title": "Heads: You Still Owe Me Coffee",
+            "body": "<p>The cracked copper obol spins in the air, hits the kitchen linoleum, and lands squarely on its edge against a dry cracker.</p><p>Even Fate refuses to pick a side without a retainer. Meanwhile, in Calydon-on-Salt, Nikitas is still standing on the pier waiting for someone to click Chapter One.</p>",
+            "c1": "Fine, let Fate have its way — open Chapter One",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Орёл: вы всё ещё должны мне кофе",
+            "body": "<p>Надтреснутый медный обол звенит в воздухе, падает на кухонный линолеум и замирает на ребре, упёршись в сухой крекер.</p><p>Даже Рок отказывается выбирать сторону без задатка. Тем временем в Калидоне-на-Соли Никита всё ещё стоит на пристани и ждёт, пока кто-нибудь откроет первую главу.</p>",
+            "c1": "Ладно, пусть Фатум порезвится — открыть первую главу",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Орел: ви досі винні мені каву",
+            "body": "<p>Надтріснутий мідний обол дзвенить у повітрі, падає на кухонний лінолеум і завмирає на ребрі, впершись у сухий крекер.</p><p>Навіть Фатум відмовляється обирати бік без завдатку. Тим часом у Калідоні-на-Солі Нікіта досі стоїть на причалі й чекає, поки хтось відкриє перший розділ.</p>",
+            "c1": "Гаразд, хай Фатум потішиться — відкрити перший розділ",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "western": {
+        "blurb_heading": {
+            "en": "Blurb (written on the back of an unpaid IOU)",
+            "ru": "Аннотация (на обороте неоплаченной расписки)",
+            "uk": "Анотація (на звороті неоплаченої розписки)",
+        },
+        "btn": {
+            "en": "Ride off into the sunset without opening the book",
+            "ru": "Уехать в закат, даже не открывая книгу",
+            "uk": "Поїхати в захід сонця, навіть не відкриваючи книжку",
+        },
+        "en": {
+            "title": "Out of Saddle, Out of Credit",
+            "body": "<p>You swing onto your horse, tip your hat at the deadbeat author, and nudge the stirrups toward the horizon. Three paces later, the horse remembers it is limping—and the cat is blocking the front door with an empty bowl.</p><p>Might as well see how Red Creek handles unpaid debts.</p>",
+            "c1": "Sigh and ride into Red Creek anyway",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Без седла и без кредита",
+            "body": "<p>Вы вскакиваете в седло, прощально машете шляпой автору-должнику и трогаете коня к горизонту. Через три шага конь вспоминает, что он хромой, а кошка перекрыла входную дверь с пустой миской в зубах.</p><p>Пожалуй, проще всё-таки заглянуть в Ред-Крик.</p>",
+            "c1": "Вздохнуть и всё-таки въехать в Ред-Крик",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Без сідла й без кредиту",
+            "body": "<p>Ви скочите в сідло, прощально махаєте капелюхом автору-боржнику й рушаєте до обрію. За три кроки кінь згадує, що він кульгавий, а кішка перекрила вхідні двері з порожньою мискою в зубах.</p><p>Мабуть, простіше все ж зазирнути в Ред-Крік.</p>",
+            "c1": "Зітхнути й усе-таки в'їхати в Ред-Крік",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "romance": {
+        "blurb_heading": {
+            "en": "Blurb (revised edition; advance still unrevised)",
+            "ru": "Аннотация (издание исправленное, аванс — нет)",
+            "uk": "Анотація (видання виправлене, аванс — ні)",
+        },
+        "btn": {
+            "en": "Send a passive-aggressive postcard to the author instead",
+            "ru": "Отправить автору пассивно-агрессивную открытку вместо чтения",
+            "uk": "Надіслати автору пасивно-агресивну листівку замість читання",
+        },
+        "en": {
+            "title": "Insufficient Postage for Heartbreak",
+            "body": "<p>You draft a masterclass in polite passive-aggression on the back of a rain-streaked postcard: <em>'Hope the olive grove is lovely; my radiators are still cold.'</em></p><p>At the post office, the clerk asks for two euros for a stamp. You check your pockets, sigh like a melodrama hero, and walk back to the sanatorium bench.</p>",
+            "c1": "Fine, let's see if someone else gets a happy ending",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Недостаточно марок для душевной боли",
+            "body": "<p>Вы сочиняете эталонную пассивно-агрессивную открытку: <em>«Надеюсь, оливковая роща прекрасна; у нас батареи до сих пор холодные»</em>.</p><p>На почте требуют два евро за марку. Вы проверяете карманы, томно вздыхаете, как герой мелодрамы, и возвращаетесь на скамейку санатория.</p>",
+            "c1": "Ладно, посмотрим, достанется ли счастье хотя бы героям",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Бракує марок для душевного болю",
+            "body": "<p>Ви складаєте еталонну пасивно-агресивну листівку: <em>«Сподіваюся, оливковий гай чудовий; у нас батареї досі холодні»</em>.</p><p>На пошті просять два євро за марку. Ви перевіряєте кишені, млосно зітхаєте, як герой мелодрами, і повертаєтеся на лавку санаторію.</p>",
+            "c1": "Гаразд, погляньмо, чи дістанеться щастя бодай героям",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "scifi": {
+        "blurb_heading": {
+            "en": "Blurb (42 minutes out of phase with payday)",
+            "ru": "Аннотация (на 42 минуты не в фазе с зарплатой)",
+            "uk": "Анотація (на 42 хвилини не в фазі із зарплатою)",
+        },
+        "btn": {
+            "en": "Wait 42 minutes for the author's wire transfer",
+            "ru": "Подождать 42 минуты банковского перевода от автора",
+            "uk": "Почекати 42 хвилини банківського переказу від автора",
+        },
+        "en": {
+            "title": "Phase Check: Balance 0.00",
+            "body": "<p>Forty-two minutes pass. You refresh the banking app. The gravitational anomaly near Saturn has apparently swallowed the SWIFT code, while the breakroom kettle has boiled dry.</p><p>On the bright side, the orbital station near Enceladus is still right there if you want actual sci-fi problems instead of fiscal ones.</p>",
+            "c1": "Step aboard the station anyway",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Проверка фазы: на счёте 0.00",
+            "body": "<p>Проходят сорок две минуты. Вы обновляете банковское приложение. Гравитационная петля у Сатурна, судя по всему, проглотила даже БИК, а чайник в буфете успел выкипеть.</p><p>Зато орбитальная станция у Энцелада всё ещё на месте — там хотя бы парадоксы научные, а не финансовые.</p>",
+            "c1": "Ладно, переходим на станцию",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Перевірка фази: на рахунку 0.00",
+            "body": "<p>Минають сорок дві хвилини. Ви оновлюєте банківський застосунок. Гравітаційна петля біля Сатурна, вочевидь, проковтнула навіть код переказу, а чайник у буфеті встиг википіти.</p><p>Зате орбітальна станція біля Енцелада досі на місці — там бодай парадокси наукові, а не фінансові.</p>",
+            "c1": "Гаразд, переходимо на станцію",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "fantasy": {
+        "blurb_heading": {
+            "en": "Blurb (written by the Spare Ghostwriter)",
+            "ru": "Аннотация (написанная Запасным литературным негром)",
+            "uk": "Анотація (написана Запасним літературним негром)",
+        },
+        "btn": {
+            "en": "Read the Guild's Common Sense Ledger instead",
+            "ru": "Открыть Книгу Здравого Смысла Гильдии вместо сюжета",
+            "uk": "Відкрити Книгу Здорового Глузду Гільдії замість сюжету",
+        },
+        "en": {
+            "title": "Guild Ledger, Page One",
+            "body": "<p>You open the heavy brass-bound ledger. Rule 1: <em>'Never write thirty-seven scenes on credit.'</em> Rule 2: <em>'If a Dark Lord offers exposure instead of gold, check his references.'</em></p><p>Sadly, you already wrote the scenes. You might as well see how the Spare Chosen One handles the paperwork.</p>",
+            "c1": "All right, pick up the camp kettle and start Chapter One",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Книга Гильдии, страница первая",
+            "body": "<p>Вы открываете тяжёлый гроссбух с латунными застёжками. Пункт 1: <em>«Никогда не пиши тридцать семь глав в долг»</em>. Пункт 2: <em>«Если Тёмный Властелин обещает заплатить славой — требуй залог котелком»</em>.</p><p>Увы, главы уже написаны. Заодно проверим, как Запасной Избранный справляется с отчётностью.</p>",
+            "c1": "Ладно, хватаем котелок — в первую главу",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Книга Гільдії, сторінка перша",
+            "body": "<p>Ви відкриваєте важкий гросбух із латунними застібками. Пункт 1: <em>«Ніколи не пиши тридцять сім розділів у борг»</em>. Пункт 2: <em>«Якщо Темний Володар обіцяє заплатити славою — вимагай заставу казанком»</em>.</p><p>На жаль, розділи вже написано. Заодно перевіримо, як Запасний Обраний дає раду звітності.</p>",
+            "c1": "Гаразд, хапаймо казанок — у перший розділ",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "gothic": {
+        "blurb_heading": {
+            "en": "Blurb (typed by candlelight after the power cut)",
+            "ru": "Аннотация (набранная при свечах после отключения света)",
+            "uk": "Анотація (набрана при свічках після відключення світла)",
+        },
+        "btn": {
+            "en": "Leave the key at reception and walk out into the fog",
+            "ru": "Оставить ключ на стойке и выйти в туман",
+            "uk": "Залишити ключ на стійці й вийти в туман",
+        },
+        "en": {
+            "title": "The Thing at the Front Desk",
+            "body": "<p>You drop the brass key onto the counter and step toward the foggy exit. Behind the desk, a pair of luminous yellow eyes blinks out of the darkness—my cat, staring at her empty saucer with eldritch disapproval.</p><p>The fog outside looks marginally safer, yet Room IV is still waiting.</p>",
+            "c1": "Brace yourself and enter the hotel",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Нечто за стойкой портье",
+            "body": "<p>Вы бросаете латунный ключ на стойку и шагаете к туманному выходу. Из темноты за конторкой на вас немигающе смотрят два жёлтых глаза — это моя кошка, взирающая на пустое блюдце с древним, нечеловеческим укором.</p><p>В тумане спокойнее, но четвёртая комната всё ещё ждёт.</p>",
+            "c1": "Собраться с духом и войти в отель",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Щось за стійкою портьє",
+            "body": "<p>Ви кидаєте латунний ключ на стійку і ступаєте до туманного виходу. З темряви за конторкою на вас немигаючи дивляться двоє жовтих очей — це моя кішка, що споглядає порожнє блюдце з прадавнім, нелюдським докором.</p><p>У тумані спокійніше, але четверта кімната все ще чекає.</p>",
+            "c1": "Зібратися з духом і увійти до готелю",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "spy": {
+        "blurb_heading": {
+            "en": "Blurb (filed as a non-reimbursable expense)",
+            "ru": "Аннотация (списанная в невозмещаемые расходы)",
+            "uk": "Анотація (списана в невідшкодовні витрати)",
+        },
+        "btn": {
+            "en": "Submit an expense report for your wasted evening",
+            "ru": "Подать авансовый отчёт за потраченный вечер",
+            "uk": "Подати авансовий звіт за змарнований вечір",
+        },
+        "en": {
+            "title": "Claim Denied: Form 007-B",
+            "body": "<p>You attach your evening tea receipt and stamp it URGENT. Within three seconds, Intelligence Accounting stamps it back in bright red ink: <em>'DENIED — reading interactive spy thrillers is not a pre-approved field operation.'</em></p><p>See? Now you know how I feel.</p>",
+            "c1": "Accept the audit and begin the mission",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Отказано по форме 007-Б",
+            "body": "<p>Вы прикладываете чек за вечерний чай и ставите штамп «СРОЧНО». Через три секунды бухгалтерия разведки возвращает бланк с алой резолюцией: <em>«ОТКАЗАНО — чтение шпионских триллеров не является согласованной командировкой»</em>.</p><p>Вот теперь вы понимаете, каково мне.</p>",
+            "c1": "Принять отказ и приступить к заданию",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Відмовлено за формою 007-Б",
+            "body": "<p>Ви додаєте чек за вечірній чай і ставите штамп «ТЕРМІНОВО». За три секунди бухгалтерія розвідки повертає бланк із червоною резолюцією: <em>«ВІДМОВЛЕНО — читання шпигунських трилерів не є погодженим відрядженням»</em>.</p><p>Ось тепер ви розумієте, як мені ведеться.</p>",
+            "c1": "Прийняти відмову й почати завдання",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "cyberpunk": {
+        "blurb_heading": {
+            "en": "Blurb (patience trial expired)",
+            "ru": "Аннотация (срок действия терпения истёк)",
+            "uk": "Анотація (термін дії терпіння вичерпано)",
+        },
+        "btn": {
+            "en": "Click 'Skip Ad' and go straight to sleep",
+            "ru": "Нажать «Пропустить рекламу» и лечь спать",
+            "uk": "Натиснути «Пропустити рекламу» й лягти спати",
+        },
+        "en": {
+            "title": "Error 402: Sleep Requires Premium",
+            "body": "<p>A translucent red banner flashes across your optic nerve: <em>'REM Sleep is currently locked behind Mnemo-Lux Plus. Watch 14 more unpaid chapters to unlock 20 minutes of nap.'</em></p><p>Even your eyelids are on a metered plan tonight.</p>",
+            "c1": "Dismiss the banner and wake up at 3:00 AM",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Ошибка 402: для сна нужен Премиум",
+            "body": "<p>На сетчатке вспыхивает полупрозрачный красный баннер: <em>«Глубокий сон доступен только в тарифе Мнемо-Люкс Плюс. Прочитайте 14 неоплаченных глав, чтобы разблокировать 20 минут дремоты»</em>.</p><p>Даже закрытые глаза сегодня по подписке.</p>",
+            "c1": "Смахнуть баннер и проснуться в три ночи",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Помилка 402: для сну потрібен Преміум",
+            "body": "<p>На сітківці спалахує напівпрозорий червоний банер: <em>«Глибокий сон доступний лише в тарифі Мнемо-Люкс Плюс. Прочитайте 14 неоплачених розділів, щоб розблокувати 20 хвилин дрімоти»</em>.</p><p>Навіть заплющені очі сьогодні за підпискою.</p>",
+            "c1": "Змахнути банер і прокинутися о третій ночі",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "adventure": {
+        "blurb_heading": {
+            "en": "Blurb (written under a forged Power of Attorney)",
+            "ru": "Аннотация (написанная по чужой доверенности)",
+            "uk": "Анотація (написана за чужою довіреністю)",
+        },
+        "btn": {
+            "en": "Stay on Pier 4 and watch the schooner sink",
+            "ru": "Остаться на пирсе №4 и посмотреть, как шхуна тонет",
+            "uk": "Лишитися на пірсі №4 й подивитися, як шхуна тоне",
+        },
+        "en": {
+            "title": "Stubbornly Afloat",
+            "body": "<p>You sit on a bollard at Pier 4 with a bag of cold chestnuts, waiting for *Neptune-Bis* to slip beneath the waves. An hour passes. Not only does the schooner refuse to sink, the harbor master asks you to pay her mooring fee.</p><p>It's cheaper to take the wheel yourself.</p>",
+            "c1": "Step aboard and cast off from Pier 4",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Упрямо на плаву",
+            "body": "<p>Вы садитесь на кнехт у четвёртого пирса с кульком остывших каштанов и ждёте, пока «Нептун-Бис» пойдёт ко дну. Проходит час. Шхуна не тонет — зато портовый смотритель подходит к вам с квитанцией за стоянку.</p><p>Дешевле всё-таки встать за штурвал.</p>",
+            "c1": "Подняться на борт и отдать швартовы",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Уперто на плаву",
+            "body": "<p>Ви сідаєте на кнехт біля четвертого пірса з пакунком холодних каштанів і чекаєте, поки «Нептун-Біс» піде на дно. Минає година. Шхуна не тоне — зате портовий наглядач підходить до вас із квитанцією за стоянку.</p><p>Дешевше все-таки стати до штурвала.</p>",
+            "c1": "Піднятися на борт і віддати швартові",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "historical": {
+        "blurb_heading": {
+            "en": "Blurb (sealed with borrowed wax)",
+            "ru": "Аннотация (запечатанная одолженным сургучом)",
+            "uk": "Анотація (запечатана позиченим сургучем)",
+        },
+        "btn": {
+            "en": "Challenge the deadbeat author to a dawn duel instead",
+            "ru": "Вызвать автора-должника на рассветную дуэль вместо чтения",
+            "uk": "Викликати автора-боржника на світанкову дуель замість читання",
+        },
+        "en": {
+            "title": "Only One Second Showed Up",
+            "body": "<p>At 5:00 AM behind the Carmelite wall, the mist is chilly and your Toledo rapier is ready. The author, naturally, fails to appear—sending only a messenger with a red-penciled note: <em>'Check on site. Also, check the Burgundy ledger.'</em></p><p>Since you're already dressed for fencing, you might as well step into the story.</p>",
+            "c1": "Unseal both envelopes and begin",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "На поляну явился только секундант",
+            "body": "<p>В пять утра за стеной кармелитов зябко, но ваша толедская шпага наготове. Автор, разумеется, не приходит — присылает лишь посыльного с запиской красным карандашом: <em>«Проверить на месте. И проверь накладную на бургундское»</em>.</p><p>Раз уж плащ надет, придётся всё-таки вскрывать конверты.</p>",
+            "c1": "Вскрыть оба конверта и начать",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "На галявину з'явився лише секундант",
+            "body": "<p>О п'ятій ранку за муром кармелітів зябко, але ваша толедська шпага напоготові. Автор, звісно, не приходить — надсилає лише гінця із запискою червоним олівцем: <em>«Перевірити на місці. І перевір накладну на бургундське»</em>.</p><p>Раз уже плащ накинуто, доведеться таки розпечатувати конверти.</p>",
+            "c1": "Розпечатати обидва конверти й почати",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "postapoc": {
+        "blurb_heading": {
+            "en": "Blurb (illuminated in candle soot after the Shutoff)",
+            "ru": "Аннотация (переписанная при коптилке после Выключения)",
+            "uk": "Анотація (переписана при каганці після Вимкнення)",
+        },
+        "btn": {
+            "en": "Stay in the bunker and copy toaster manuals instead",
+            "ru": "Остаться в бункере и переписывать инструкции к тостеру",
+            "uk": "Лишитися в бункері й переписувати інструкції до тостера",
+        },
+        "en": {
+            "title": "Brother Thomas Says No",
+            "body": "<p>You sit down beside a tallow candle with a fresh quill and start copying <em>'Do Not Immerse in Water.'</em> Three minutes later, Brother-Mechanic Thomas taps your shoulder: the monastery toaster is still broken, and Abbot Jerome wants the mall receipt before supper.</p>",
+            "c1": "Pick up the tin lantern and head for Porto-Vetro Plaza",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Брат Фома возражает",
+            "body": "<p>Вы садитесь у плошки с гусиным пером и начинаете старательно выводить: <em>«Не погружать в воду»</em>. Через три минуты брат-механик Фома трогает вас за плечо: тостер всё ещё не работает, а настоятель Иероним ждёт второй кусок чека к ужину.</p>",
+            "c1": "Взять оловянный фонарь и выйти к «Порто-Ветро Плаза»",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Брат Фома заперечує",
+            "body": "<p>Ви сідаєте біля каганця з гусячим пером і починаєте старанно виводити: <em>«Не занурювати у воду»</em>. За три хвилини брат-механік Фома торкається вашого плеча: тостер досі не працює, а настоятель Ієронім чекає на другий шматок чека до вечері.</p>",
+            "c1": "Узяти олов'яний ліхтар і вийти до «Порто-Ветро Плаза»",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "psychthriller": {
+        "blurb_heading": {
+            "en": "Blurb (nothing happened to my bank balance before dessert)",
+            "ru": "Аннотация (до десерта с моим счётом ничего не случилось)",
+            "uk": "Анотація (до десерту з моїм рахунком нічого не трапилося)",
+        },
+        "btn": {
+            "en": "Check the sideboard for the missing advance first",
+            "ru": "Сначала проверить буфет на предмет пропавшего аванса",
+            "uk": "Спершу перевірити буфет щодо зниклого авансу",
+        },
+        "en": {
+            "title": "Strictly Literal Truth",
+            "body": "<p>You slide open the heavy oak sideboard drawer. Inside lies one empty cream envelope, a single drop of Adriatic olive oil, and a pocket watch running forty minutes slow.</p><p>Notice I never claimed the advance was <em>in</em> the drawer. I only suggested you check.</p>",
+            "c1": "Take your seat and pour the consommé at eight",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Исключительно буквальная правда",
+            "body": "<p>Вы выдвигаете тяжёлый дубовый ящик буфета. Внутри лежит один пустой кремовый конверт, капля адриатического оливкового масла и карманные часы, отстающие на сорок минут.</p><p>Заметьте: я ни разу не сказал, что аванс <em>лежит</em> внутри. Я лишь предложил проверить.</p>",
+            "c1": "Занять место и разлить консоме ровно в восемь",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Винятково буквальна правда",
+            "body": "<p>Ви висуваєте важку дубову шухляду буфета. Усередині лежить один порожній кремовий конверт, крапля адріатичної оливкової олії та кишеньковий годинник, що відстає на сорок хвилин.</p><p>Зауважте: я жодного разу не казав, що аванс <em>лежить</em> усередині. Я лише запропонував перевірити.</p>",
+            "c1": "Зайняти місце й розлити консоме рівно о восьмій",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+    "magicrealism": {
+        "blurb_heading": {
+            "en": "Blurb (stitched with unpaid linen thread)",
+            "ru": "Аннотация (сшитая неоплаченной льняной нитью)",
+            "uk": "Анотація (зшита неоплаченою лляною ниткою)",
+        },
+        "btn": {
+            "en": "Leave the book unstitched and forgive the author (almost)",
+            "ru": "Оставить книгу непрошитой и почти простить автора",
+            "uk": "Залишити книжку незшитою і майже пробачити автора",
+        },
+        "en": {
+            "title": "Invoice for Fourteen Volumes",
+            "body": "<p>You tie off the waxed linen thread and set the notebook down beside a saucer of sardines for the cat. Somewhere in Porto-Vetro, a notary floats past the window while yellow bookmarks drift down like warm rain.</p><p>The author's advance is still missing—but somehow, all fourteen books are finally standing together on the shelf.</p>",
+            "c1": "Step into Old Alley for the final chapter",
+            "c2": "Return to the cover",
+        },
+        "ru": {
+            "title": "Счёт за четырнадцать томов",
+            "body": "<p>Вы откладываете вощёную льняную нить и ставите рядом блюдце с сардинами для кошки. За окном мимо проплывает по воздуху нотариус, а с ясного неба падают жёлтые бумажные закладки.</p><p>Аванс от автора всё ещё в пути — но каким-то чудом все четырнадцать книг наконец-то стоят на полке вместе.</p>",
+            "c1": "Войти в Старый переулок за последней главой",
+            "c2": "Вернуться к обложке",
+        },
+        "uk": {
+            "title": "Рахунок за чотирнадцять томів",
+            "body": "<p>Ви відкладаєте навощену лляну нитку й ставите поруч блюдце із сардинами для кішки. За вікном повз пропливає в повітрі нотаріус, а з ясного неба падають жовті паперові закладки.</p><p>Аванс від автора досі в дорозі — та якимось дивом усі чотирнадцять книжок нарешті стоять на полиці разом.</p>",
+            "c1": "Увійти в Старий провулок по останній розділ",
+            "c2": "Повернутися до обкладинки",
+        },
+    },
+}
+
 
 def md_inline_to_html(text: str) -> str:
     text = html.escape(text)
@@ -593,6 +986,20 @@ def build_book(book_id: str, lang: str, ui_data: dict):
             ],
             "isEnding": False,
         }
+    elif book_id in GHOST_BREAKS:
+        gb = GHOST_BREAKS[book_id]
+        cover_choices.append({"text": gb["btn"][lang], "target": "GHOST_BREAK"})
+        gl = gb[lang]
+        nodes["GHOST_BREAK"] = {
+            "id": "GHOST_BREAK",
+            "title": gl["title"],
+            "body": gl["body"],
+            "choices": [
+                {"text": gl["c1"], "target": "N01"},
+                {"text": gl["c2"], "target": "COVER"},
+            ],
+            "isEnding": False,
+        }
 
     nodes["COVER"] = {
         "id": "COVER",
@@ -604,7 +1011,11 @@ def build_book(book_id: str, lang: str, ui_data: dict):
     }
 
     nodes_json = json.dumps(nodes, ensure_ascii=False)
-    blurb_label = cfg.get("blurb_heading", {}).get(lang, u["blurb_label"])
+    blurb_label = (
+        GHOST_BREAKS[book_id]["blurb_heading"][lang]
+        if book_id in GHOST_BREAKS
+        else cfg.get("blurb_heading", {}).get(lang, u["blurb_label"])
+    )
     lang_links = build_lang_links(cfg["out"], lang)
 
     stat_nodes_json = json.dumps(cfg.get("stat_nodes", []))

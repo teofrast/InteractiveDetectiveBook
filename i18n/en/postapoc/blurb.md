@@ -1,5 +1,7 @@
 # Fragment II of the Clearance Apocrypha
 
-> Long after the old world went dark, humanity forgot electricity—yet kept its reverence for laminated discount cards and thermal paper.
+> Post-apocalyptic satire in the spirit of Walter Miller: three centuries after the Great Shutoff, bunker monks illuminate a charred supermarket receipt in gold leaf like Holy Scripture—and send you into the ruins of Porto-Vetro Plaza to recover the missing "Total" line.
 >
-> In the Abbey of St. Electric, monks spend generations illuminating a fragment of a twenty-first-century shopping list in gold leaf. To complete their monumental work, you must descend into the dead galleries of a ruined seaside mall, where rusty shopping carts, scavenger clans, and the truth of what humanity treasured most still wait in the dust.
+> Frankly, by Volume 12, I barely care anymore: civilization has collapsed, the grid is dead, and the author **still** hasn't wired my advance. I only joined the Order of Scribes because the bunker hands out free broth and never asks when layout is due.
+>
+> Take the tin lantern into the ash wastes if you must—or stay in the scriptorium copying toaster manuals with me. At least there are no scavengers or faded thermal paper in here.
